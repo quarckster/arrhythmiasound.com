@@ -18,7 +18,7 @@ COPYRIGHT = "© 2008–2026 Arrhythmia Sound"
 PATH = "content"
 ARTICLE_PATHS = ["posts"]
 PAGE_PATHS = ["pages", "redirects"]
-STATIC_PATHS = ["uploads", "extra"]
+STATIC_PATHS = ["uploads", "extra", "standalone"]
 EXTRA_PATH_METADATA = {
     "extra/favicon.ico": {"path": "favicon.ico"},
     "extra/robots.txt": {"path": "robots.txt"},
@@ -37,7 +37,8 @@ DEFAULT_CATEGORY = "Разное"
 
 THEME = "themes/papyrus"
 THEME_STATIC_PATHS = ["static"]
-THEME_TEMPLATES_OVERRIDES = ["templates_overrides"]
+# templates_custom/ is hand-written; templates_overrides/ is wiped by `make overrides`
+THEME_TEMPLATES_OVERRIDES = ["templates_custom", "templates_overrides"]
 PLUGINS = ["readtime", "neighbors", "search", "sitemap"]  # all installed from PyPI
 
 # --- URL layout: identical to the old WordPress permalinks -------------------
