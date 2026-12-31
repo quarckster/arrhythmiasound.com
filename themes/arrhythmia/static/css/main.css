@@ -7,7 +7,7 @@
   --round: #dce1e1; --on-round: #222729;
   --pill: transparent; --knob: #fff;
   --art-0: #4a5f66; --art-1: #555d65; --art-2: #606f73; --on-art: #f2f3f1;
-  --vinyl: url(../img/vinyl-light.webp); --vinyl-opacity: .2; --vinyl-ink: #4b4b49;
+  --vinyl: url(../img/vinyl-light.webp); --vinyl-opacity: .2;
   --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: 'Manrope', system-ui, sans-serif;
   --gutter: clamp(20px, 6.94vw, 100px);
@@ -22,7 +22,7 @@
   --round: #594657; --on-round: #f1e9ef;
   --pill: #352536; --knob: #b896ac;
   --art-0: #867887; --art-1: #776f84; --art-2: #554455; --on-art: #f1e9ef;
-  --vinyl: url(../img/vinyl-dark.webp); --vinyl-opacity: .1; --vinyl-ink: #1b2c58;
+  --vinyl: url(../img/vinyl-dark.webp); --vinyl-opacity: .1;
   color-scheme: dark;
 }
 
@@ -104,11 +104,9 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
 .dark .hero__disc { background-position: -411px -145px; background-size: 1047px auto; }
 /* The featured album, printed on the blank half of the record label */
 .hero__disc p { position: absolute; top: 246px; left: 175px; width: 110px; height: 46px; display: flex; flex-direction: column; justify-content: center;
-  color: var(--vinyl-ink); font: 500 12px/1.1 var(--serif); text-align: center; }
+  color: #4b4b49; font: 500 12px/1.1 var(--serif); text-align: center; }
 .hero__disc :is(span, b) { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
 .hero__disc b { -webkit-line-clamp: 2; font-size: 14px; font-weight: 500; }
-.dark .hero__disc p { font: 600 10px/1.15 var(--sans); text-transform: uppercase; }
-.dark .hero__disc b { font-size: 12px; font-weight: 700; }
 .feature { display: flex; align-items: flex-end; gap: 80px; margin-top: 33px; }
 .feature > img { flex: none; width: 420px; height: 420px; border-radius: 8px; object-fit: cover; }
 .feature > div { max-width: 560px; }
