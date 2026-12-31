@@ -22,11 +22,12 @@
 <article>
 <header class="article-head article-head--{{ v.layout }}">
     {{ ui.crumbs([(section, article.category.url)], v.title) }}
-    <p class="eyebrow">{{ v.meta|e }}</p>
     <h1>{{ v.title|e }}</h1>
+    <p class="eyebrow">{{ v.meta|e }}</p>
     {{ byline() }}
 </header>
 
+<div class="column">
 {% if v.layout == 'review' %}
 <div class="feature feature--article">
     <img src="{{ SITEURL }}{{ v.image }}" alt="Обложка: {{ v.title|e }}" width="420" height="420">
@@ -74,22 +75,6 @@
 {% endif %}
 {{ v.comments }}
 {% if v.layout == 'podcast' %}<p class="back"><a href="{{ SITEURL }}/{{ article.category.url }}">←&ensp;{{ 'Все подкасты' if v.category == 'podcast' else article.category.name|plain }}</a></p>{% endif %}
+</div>
 </article>
-{% endblock %}
-
-{% block after %}
-{% if v.related and v.layout != 'podcast' %}
-<aside class="wrap related">
-    {% if v.layout == 'review' %}
-    {{ ui.section_head('Другие обзоры', 'Музыка, которую стоит услышать.', 'category/review/', 'Все обзоры') }}
-    {{ ui.duo(v.related) }}
-    {% else %}
-    <header class="related__head"><h2>Продолжить чтение</h2>
-        <a class="more" href="{{ SITEURL }}/{{ article.category.url }}">{{ 'Все обзоры' if v.category == 'review' else article.category.name|plain }}{{ ui.icon('link') }}</a></header>
-    <div class="related__cards">{% for a in v.related %}
-        <a href="{{ SITEURL }}/{{ a.url }}"><img src="{{ SITEURL }}{{ a.view.image }}" alt="" loading="lazy"><h3>{{ a.view.title|e }}</h3><span>{{ a.view.label|e }}</span></a>{% endfor %}
-    </div>
-    {% endif %}
-</aside>
-{% endif %}
 {% endblock %}

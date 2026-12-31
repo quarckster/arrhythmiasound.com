@@ -374,7 +374,7 @@ def build_view(article):
     view = SimpleNamespace(
         title=title, category=category, genres=genres, number=None, album=None, kinds=[],
         year=article.date.year, source=None, player="", tracks=[], downloads=[],
-        image=getattr(article, "image", None), layout="article", comments="", related=[],
+        image=getattr(article, "image", None), layout="article", comments="",
         excerpt=shorten(getattr(article, "summary", ""), 170))
     view.lead = shorten(getattr(article, "summary", ""), 240)
 
@@ -438,21 +438,10 @@ def build_view(article):
     article.view = view
 
 
-def related(article, pool):
-    tags = set(article.view.genres)
-    others = [a for a in pool if a is not article and a.category == article.category and a.view.image]
-    others.sort(key=lambda a: (a.view.layout != article.view.layout,
-                               -len(tags & set(a.view.genres)),
-                               abs((a.date - article.date).total_seconds())))
-    return others[:2]
-
-
 def prepare(generator):
     everything = generator.articles + generator.translations
     for article in everything:
         build_view(article)
-    for article in everything:
-        article.view.related = related(article, generator.articles)
 
     by_slug = {a.slug: a for a in generator.articles}
 
