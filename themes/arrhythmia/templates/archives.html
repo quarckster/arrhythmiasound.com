@@ -13,7 +13,7 @@
 <section class="year" id="y{{ year }}">
     <header><h2>{{ year }}</h2><p>{{ n }} {{ 'публикация' if n % 10 == 1 and n % 100 != 11 else 'публикации' if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else 'публикаций' }}</p></header>
     <ul class="rows">{% for a in items|sort(attribute='date', reverse=True) %}{{ ui.row(a) }}{% endfor %}</ul>
-    {% if not loop.last %}<a class="next-year" href="#y{{ years[loop.index][0] }}">Следующий год{{ ui.icon('right') }}</a>{% endif %}
+    {% if not loop.last %}<a class="next-year" href="#y{{ years[loop.index][0] }}">Предыдущий год{{ ui.icon('right') }}</a>{% endif %}
 </section>
 {% endfor %}
 {% endblock %}
