@@ -170,6 +170,15 @@ def strip_tags(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+TAG_TYPOS = {"ambietn": "ambient"}
+
+
+def tag_name(term):
+    """WordPress stores "drum&amp;bass"; left escaped, Pelican splits the tag list at the ";"."""
+    name = html.unescape(term["name"])
+    return TAG_TYPOS.get(name, name)
+
+
 def first_words(text, n=55):
     words = text.split()
     if len(words) <= n:
@@ -615,10 +624,10 @@ def main():
 
         url = permalink(p)
         cat = primary_category(p)
-        tags = [t["name"] for t in post_terms[pid] if t["taxonomy"] == "post_tag"]
+        tags = [tag_name(t) for t in post_terms[pid] if t["taxonomy"] == "post_tag"]
         for t in post_terms[pid]:
-            if t["taxonomy"] == "post_tag":
-                used_tags[t["name"]] = t["slug"]
+            if t["taxonomy"] == "post_tag" and t["name"] not in TAG_TYPOS:
+                used_tags[tag_name(t)] = t["slug"]
         used_cats[cat["name"]] = cat_path(cat)
         author = author_name(p)
         used_authors[author] = users[p["post_author"]]["user_nicename"] if p["post_author"] in users else None
