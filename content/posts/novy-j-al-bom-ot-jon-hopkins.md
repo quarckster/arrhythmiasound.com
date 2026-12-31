@@ -7,7 +7,6 @@ lang: ru
 url: news/novy-j-al-bom-ot-jon-hopkins.html
 save_as: news/novy-j-al-bom-ot-jon-hopkins.html
 author: Quarck
-wp_id: 1048
 category: Новости
 summary: Вышел новый альбом Джона Хопкинса (Jon Hopkins). Его можно купить во всех основных цифровых магазинах и сайта лейбла Domino Records.
 ---

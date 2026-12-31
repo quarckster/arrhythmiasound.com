@@ -6,7 +6,6 @@ lang: ru
 url: review/atom-programmiert-den-scheis-aus-sich-raus.html
 save_as: review/atom-programmiert-den-scheis-aus-sich-raus.html
 author: AlexanderRyzhov
-wp_id: 3970
 category: Обзоры альбомов
 tags: glitch, abstract, techno, experimental
 summary: Рассматривая одну из последних работ Уве Шмидта, в очередной раз столкнулся с новым, неожиданным витком восприятия Атом Харта, воплотившемся в данном альбоме. В общем, за многое время, проведенное в компании с Rather Interesting , а это почти то же, что и с самим Уве Шмидтом, неоднократно ловишь себя на чётком убеждении о разностороннем таланте мистера…

@@ -6,7 +6,6 @@ lang: ru
 url: misc/be-with-us.html
 save_as: misc/be-with-us.html
 author: Quarck
-wp_id: 3137
 category: Разное
 summary: Уважаемые читатели Arrhythmia Sound, меломаны и коллекционеры, музыканты и слушатели! Аритмия обращается к каждому из вас с предложением.
 image: /uploads/crowd.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: news/o-novom-albome-bena-dzhordana-benn-jordan.html
 save_as: news/o-novom-albome-bena-dzhordana-benn-jordan.html
 author: Quarck
-wp_id: 453
 category: Новости
 summary: Небольшое видео, показывающее каким будет следующий альбом музыканта.
 ---

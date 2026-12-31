@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_53.html
 save_as: podcast/ya_like_53.html
 author: no8ectu
-wp_id: 5710
 category: Подкасты
 tags: idm, ambient
 summary: Я_like_53 расскажет о новом путешествием на старом корабле вместе с Bola ; мастер коротких альбомов Mikael Fyrek , сверкая из глубин; «глубокая как Марианская впадина», ночная зарисовка от Ben Lukas Boysen ; Phe\_ с мессаджем для всех котанов; String Theory , брильянт в обойме Skam; кинематографичный эмбиент: прослушал трек музыканта Jonn Serri e — побывал…

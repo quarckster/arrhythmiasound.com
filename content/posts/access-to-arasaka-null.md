@@ -7,7 +7,6 @@ lang: ru
 url: news/access-to-arasaka-null.html
 save_as: news/access-to-arasaka-null.html
 author: Quarck
-wp_id: 905
 category: Новости
 tags: idm, ambient, cyberpunk
 summary: Access To Arasaka буквально на днях выпустил новую ep под названием == null . Релиз доступен для свободного скачивания с сайта музыканта http://accesstoarasaka.com . Эта ep вышла в преддверии будущего альбома Void () . AtA остался верен своему стилю, и как всегда нас ждёт путешествие по бескрайним киберпросторам. Если судить по этой ep, то следующая…

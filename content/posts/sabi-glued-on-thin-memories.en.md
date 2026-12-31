@@ -7,7 +7,6 @@ lang: en
 url: en/review/sabi-glued-on-thin-memories.html
 save_as: en/review/sabi-glued-on-thin-memories.html
 author: Quarck
-wp_id: 954
 category: Обзоры альбомов
 tags: idm, ambient
 summary: Japanese-British musician and designer Taro Peter Little on idm scene for almost ten years: released several EPs, has appeared on various compilations, worked with other artists, but full-length album is not reached yet. His first album «Glued On Thin Memories» was hateful quintessence of his work. The sound varies from soft idm to ambient in…

@@ -7,7 +7,6 @@ lang: ru
 url: review/danieto-2006-contemplacion-de-la-vida.html
 save_as: review/danieto-2006-contemplacion-de-la-vida.html
 author: Quarck
-wp_id: 83
 category: Обзоры альбомов
 tags: dub, ambient, idm
 summary: Чилийский вундеркинд Daniel Nieto вновь поражает нас своим оригинальным звучанием. В этом альбоме Danieto продолжает развивать идеи и находки, которые так нам понравились в Cirugia Casual . Но всё же звучание несколько отличается от предыдущей работы, композиции стали более абстрактными, айдиэмными, даб появляется только в Pipa Master и Ocaso Incierto . Не сказать, что альбом…

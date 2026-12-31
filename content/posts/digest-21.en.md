@@ -7,7 +7,6 @@ lang: en
 url: en/news/digest-21.html
 save_as: en/news/digest-21.html
 author: Quarck
-wp_id: 5441
 category: Новости
 summary: ruxpin - this time we go together Илья Лагутенко никогда был объектом внимания Аритмии, но его интервью о новых фестивалях во Влдивостоке, мне показалось интересным. Распродажа различных футболок, стикеров и прочего подобного товара от владельца ныне почившего лейбла Merck .
 image: /uploads/ruxpin-this-time-we-go-together.jpg

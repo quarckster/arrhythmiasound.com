@@ -7,7 +7,6 @@ lang: ru
 url: review/bt-nuovo-morceau-subrosa-if-the-stars-are-eternal-so-are-you-and-i.html
 save_as: review/bt-nuovo-morceau-subrosa-if-the-stars-are-eternal-so-are-you-and-i.html
 author: Quarck
-wp_id: 2841
 category: Обзоры альбомов
 tags: idm, ambient, progressive trance
 summary: До определённого времени музыка BT не интересовала меня вообще, ну прогрессив транс, ну танцевальная музыка какой полно. Не знаю, что там у Брайана Трансо (Brian Transeau) случилось, но в 2006 году он неожиданно выпускает "This Binary Universe". Этот альбом совершенно не похож на всё, что делал раньше BT, и стилистически ближе находится к той музыке, о которой рассказывает Аритмия. Спустя 6 лет Брайан снова решил отойти от коммерческого звука и представил сразу две альтернативные пластинки.

@@ -6,7 +6,6 @@ lang: ru
 url: media/yagya-tears-will-fall-feat-ellen-kristjansdottir.html
 save_as: media/yagya-tears-will-fall-feat-ellen-kristjansdottir.html
 author: Quarck
-wp_id: 3091
 category: Видео
 tags: dubtechno, female vocal
 summary: Итак, первое видео Tears Will Fall с нового альбома Yagya "Inescapable Decay Of My Heart"

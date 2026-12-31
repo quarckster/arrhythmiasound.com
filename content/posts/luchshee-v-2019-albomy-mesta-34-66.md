@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2019-albomy-mesta-34-66.html
 save_as: review/luchshee-v-2019-albomy-mesta-34-66.html
 author: Ник Завриев
-wp_id: 6589
 category: Обзоры альбомов
 tags: best2019, ambient, dreampop, dubtechno, electronic, idm, shoegaze, space, techno
 summary: Во второй части уже чуть больше моих "профильных" жанров, в первую очередь эмбиента, деконструированного техно и спейс-электроники. Но и тут по-прежнему не без попсы с человеческим лицом и даже некоторого количества рока из чартов.

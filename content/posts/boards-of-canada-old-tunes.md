@@ -7,7 +7,6 @@ lang: ru
 url: tracks/boards-of-canada-old-tunes.html
 save_as: tracks/boards-of-canada-old-tunes.html
 author: Quarck
-wp_id: 1472
 category: Треки
 summary: Если нового альбома, наверное, уже не дождаться, то давайте хотя бы послушаем их старые неизданные работы.
 ---

@@ -648,7 +648,6 @@ def main():
                 "url": lang_url,
                 "save_as": save_path(lang_url),
                 "author": author,
-                "wp_id": pid,
             }
             if not is_page:
                 md["category"] = cat["name"]

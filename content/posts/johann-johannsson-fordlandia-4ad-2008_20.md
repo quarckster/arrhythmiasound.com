@@ -7,7 +7,6 @@ lang: ru
 url: review/johann-johannsson-fordlandia-4ad-2008_20.html
 save_as: review/johann-johannsson-fordlandia-4ad-2008_20.html
 author: Quarck
-wp_id: 125
 category: Обзоры альбомов
 tags: modern classical
 summary: Этот месяц я решил полностью посвятить неоклассике. Одним из ярчайших альбомов в этом жанре в 2008 году по праву можно назвать “Fordlandia” от известного исландского музыканта Йохана Йоханнсона (Jóhann Jóhannsson). Йоханнсон личность довольно известная у себя на родине да и не только, активно принимает участие ещё и во многих других проектах, например, в группе Apparat…

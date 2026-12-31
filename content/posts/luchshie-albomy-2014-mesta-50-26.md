@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshie-albomy-2014-mesta-50-26.html
 save_as: review/luchshie-albomy-2014-mesta-50-26.html
 author: Ник Завриев
-wp_id: 6158
 category: Обзоры альбомов
 tags: best2014, acid, ambient, ambient-techno, dreampop, electronic, experimental, idm, krautrock, modern classical, shoegaze, space
 summary: Во второй части субъективноно альбомного топа за год - шугейз, неоклассика, обновленческий краут-рок и некоторое количество танцев.

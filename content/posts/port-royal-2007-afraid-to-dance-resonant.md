@@ -7,7 +7,6 @@ lang: ru
 url: review/port-royal-2007-afraid-to-dance-resonant.html
 save_as: review/port-royal-2007-afraid-to-dance-resonant.html
 author: Quarck
-wp_id: 93
 category: Обзоры альбомов
 tags: shoegaze, post-rock, ambient, idm
 summary: "Afraid To Dance", именно так озаглавили свой второй альбом Port-Royal, одна из самых интересных групп последних четырёх лет. Интересны они тем, что их звучание довольно нетипично для пост-рока, к которому их относят. Помимо привычных гитар, они с успехом заимствуют разные элементы из таких электронных стилей как ambient и idm. Конечно, подобное сочетание можно встретить сплошь…

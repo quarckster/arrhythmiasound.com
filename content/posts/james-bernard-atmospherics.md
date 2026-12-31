@@ -7,7 +7,6 @@ lang: ru
 url: review/james-bernard-atmospherics.html
 save_as: review/james-bernard-atmospherics.html
 author: no8ectu
-wp_id: 2857
 category: Обзоры альбомов
 tags: ambient, ambient-techno
 summary: Лично у меня в сознании есть образ идеальной музыки. Это синтезируемое звучание всего, что я слышал, например, в IDM, и что оставило наиболее глубокие отпечатки в сознании, плюс впечатления и мысли и образы, которые возникли при прослушивании. И вот к этой музыке я «бегу», и «бегу» за тем самым звучанием... Альбом «Atmospherics» от американца James…

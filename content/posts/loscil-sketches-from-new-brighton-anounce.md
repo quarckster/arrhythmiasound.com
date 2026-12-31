@@ -7,7 +7,6 @@ lang: ru
 url: news/loscil-sketches-from-new-brighton-anounce.html
 save_as: news/loscil-sketches-from-new-brighton-anounce.html
 author: Quarck
-wp_id: 3248
 category: Новости
 summary: Шестой альбом канадца Loscil (Скотт Морган) будет называться Sketches from New Brighton . В пресс-релизе сказано, что своё название он получил благодаря "странному маленькому парку возле океана, окруженному промышленной зоной. Считается, что это место откуда возник Ванкувер". Также Loscil говорит, что: "В некотором смысле Sketches from New Brighton - это продолжение моего диалога с внешним…
 image: /uploads/Loscil-Sketches-from-New-Brighton.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: media/ceephax-acid-crew-mediterranean-acid.html
 save_as: media/ceephax-acid-crew-mediterranean-acid.html
 author: Quarck
-wp_id: 3042
 category: Видео
 tags: acid
 summary: Видео от Ceephax в преддверии выхода семидюймовки на лейбле Waltzer. Чуть позже Дженкинсон младший обещал выложить ещё одно видео с этой пластинки.

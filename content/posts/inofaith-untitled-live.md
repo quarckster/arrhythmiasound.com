@@ -6,7 +6,6 @@ lang: ru
 url: tracks/inofaith-untitled-live.html
 save_as: tracks/inofaith-untitled-live.html
 author: Quarck
-wp_id: 2319
 category: Треки
 tags: uk garage, future garage
 summary: Хочу поделиться с вами интересным сетом от молодого нидерландского продюсера Inofaith .

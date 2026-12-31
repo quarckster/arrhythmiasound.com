@@ -6,7 +6,6 @@ lang: ru
 url: news/tympanik-audio-summer-2011.html
 save_as: news/tympanik-audio-summer-2011.html
 author: Quarck
-wp_id: 1287
 category: Новости
 summary: Сегодня в почтовой рассылке Tympanik Audio появились интересные новости. Объявлены следующие релизы этого американского лейбла. Во-первых, 9 августа выйдет давно ожидаемый сборник из серии Emerging Organisms. На двух дисках будут представлены 29 эксклюзивных треков общей продолжительностью около 140 минут. Список участников выглядит впечатляюще: Hecq, Bola, Architect, Anklebiter, Diaphane, Northcape, Access To Arasaka, c.db.sn, Frank Riggio,…
 image: /uploads/EO4_coverart.jpg

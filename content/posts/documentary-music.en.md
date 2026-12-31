@@ -7,7 +7,6 @@ lang: en
 url: en/misc/documentary-music.html
 save_as: en/misc/documentary-music.html
 author: Quarck
-wp_id: 4811
 category: Разное
 summary: In my opinion any enthusiastic music fan after some time will want to know more about favorite music. You starting to search articles, interviews, reviews, and of course documentaries. In this post I would like to share with you some movies of the electronic (and other) music. Thanks Nick Zavriev for most of the titles.
 ---

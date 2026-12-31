@@ -7,7 +7,6 @@ lang: ru
 url: news/se-epiphora-tympanik-audio-2009.html
 save_as: news/se-epiphora-tympanik-audio-2009.html
 author: Quarck
-wp_id: 130
 category: Новости
 tags: ambient, idm
 summary: Читайте мой обзор SE "Epiphora" на страницах вебзина Soundproector. Epiphora by SE

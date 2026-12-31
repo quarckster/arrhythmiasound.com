@@ -7,7 +7,6 @@ lang: ru
 url: review/moss-garden-understanding-holy-ghosts-kaico-2013.html
 save_as: review/moss-garden-understanding-holy-ghosts-kaico-2013.html
 author: Ник Завриев
-wp_id: 4952
 category: Обзоры альбомов
 tags: ambient, dubtechno, dub
 summary: Несмотря на внешнюю умиротворенность, «Understanding Holy Ghosts» оказывается довольно тревожной и нервической записью. Если сравнивать этот диск с другими проектами Норриса, Moss Garden куда ближе к Nacht Plank, чем к Autumn of Communion.

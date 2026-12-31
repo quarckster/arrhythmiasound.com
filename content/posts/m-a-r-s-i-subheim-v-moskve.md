@@ -6,7 +6,6 @@ lang: ru
 url: events/m-a-r-s-i-subheim-v-moskve.html
 save_as: events/m-a-r-s-i-subheim-v-moskve.html
 author: Quarck
-wp_id: 3584
 category: События
 summary: Государственный центр современного искусства (ГЦСИ) и промо-группа Kirti Promo представляет проект греческого математика и дизайнера Костаса Кацикаса и композитора и саунд-дизайнера Иоаниса Валасиса– Subheim.
 image: /uploads/DEtk.jpeg

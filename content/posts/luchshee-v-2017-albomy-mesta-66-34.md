@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2017-albomy-mesta-66-34.html
 save_as: review/luchshee-v-2017-albomy-mesta-66-34.html
 author: Ник Завриев
-wp_id: 6462
 category: Обзоры альбомов
 tags: best2017, ambient, acid, braindance, idm, electronic, space, krautrock, psychedelic
 summary: Во второй части списка, как обычно, много узкоспециализированных радостей – IDM, эмбиент, брейнданс и тому подобная музыка от не самых известных артистов. И как обычно, эту часть рейтинга я считаю самой важной – здесь у меня есть шансы открыть для кого-то новых артистов.

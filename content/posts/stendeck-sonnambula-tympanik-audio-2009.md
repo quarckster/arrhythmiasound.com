@@ -7,7 +7,6 @@ lang: ru
 url: review/stendeck-sonnambula-tympanik-audio-2009.html
 save_as: review/stendeck-sonnambula-tympanik-audio-2009.html
 author: Quarck
-wp_id: 109
 category: Обзоры альбомов
 tags: ebm, rhythm&noise, idm
 summary: Новая пластинка проекта Stendeсk представляет собой взрывоопасную смесь стилей и настроений. "Sonnambula" меня сразу зацепил своими мелодичными пэдами и какими-то восторженными саундскейпами, причём ритм-программинг довольно жёсткий, с элементами ритмэнднойза наподобие Somatic Responses или Synapscape. Альбом держит постоянный драйв, не давая ни секунды передышки. Нас бросает то в жар, то в холод, то в грусть, то…

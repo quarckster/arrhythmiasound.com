@@ -7,7 +7,6 @@ lang: ru
 url: events/04-04-2014-tympanik-audio-showcase.html
 save_as: events/04-04-2014-tympanik-audio-showcase.html
 author: Quarck
-wp_id: 6081
 category: События
 tags: idm, ambient, witch house
 summary: Kirti Promo при поддержке Польского культурного центра и информационной поддержке агентства Intermedia представляют. Впервые в России проходит мини-фестиваль артистов, представляющих восточноевропейское крыло американского лейбла TYMPANIK AUDIO.

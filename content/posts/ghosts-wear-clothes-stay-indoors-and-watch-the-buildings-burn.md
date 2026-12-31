@@ -7,7 +7,6 @@ lang: ru
 url: media/ghosts-wear-clothes-stay-indoors-and-watch-the-buildings-burn.html
 save_as: media/ghosts-wear-clothes-stay-indoors-and-watch-the-buildings-burn.html
 author: Quarck
-wp_id: 2256
 category: Видео
 tags: post-rock
 summary: Прослушивая ленту в миксклауде, наткнулся на интересный трек от неизвестной мне ранее пост рок группы с поэтическим названием Ghosts Wear Clothes. Поиск выдал мне вот такое видео.

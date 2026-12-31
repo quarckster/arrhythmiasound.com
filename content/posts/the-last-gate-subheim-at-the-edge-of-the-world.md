@@ -6,7 +6,6 @@ lang: ru
 url: media/the-last-gate-subheim-at-the-edge-of-the-world.html
 save_as: media/the-last-gate-subheim-at-the-edge-of-the-world.html
 author: Quarck
-wp_id: 3589
 category: Видео
 summary: Некто под именем Repaze сделал клип методом покадровой съёмки. В качестве музыкального сопровождения он выбрал трек Subheim - At The Edge Of The World .
 ---

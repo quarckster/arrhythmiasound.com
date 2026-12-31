@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-43-memories.html
 save_as: podcast/grani-podcast/grani-radioshow-43-memories.html
 author: grani
-wp_id: 3819
 category: Радиошоу "Грани"
 tags: ambient, dubstep, trip hop, abstract
 summary: Новый выпуск будет в некоторой степени лиричным, немного меланхоличным, чуток романтичным (но конечно и без жести не обойдется, кудаж без неё ) Вы услышите ambient, uk garage, 2-step, dubstep

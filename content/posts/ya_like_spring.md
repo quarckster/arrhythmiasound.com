@@ -6,7 +6,6 @@ lang: ru
 url: podcast/i_like/ya_like_spring.html
 save_as: podcast/i_like/ya_like_spring.html
 author: no8ectu
-wp_id: 4962
 category: Я_like
 tags: idm
 summary: Mузыка начала 2000-х самая весенняя. IDM второй волны в специальном выпуске-миксе от Я_like . Посвящается приходу Весны.

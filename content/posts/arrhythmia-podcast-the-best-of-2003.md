@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2003.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2003.html
 author: Quarck
-wp_id: 1086
 category: Подкасты
 summary: 2003 год. Избранные композиции по версии Arrhythmia Sound.
 image: /uploads/The-best-of-2003.jpg

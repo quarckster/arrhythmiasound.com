@@ -7,7 +7,6 @@ lang: ru
 url: tracks/lights-out-asia-psiu-puxa-subheim-remix.html
 save_as: tracks/lights-out-asia-psiu-puxa-subheim-remix.html
 author: Quarck
-wp_id: 3623
 category: Треки
 tags: ambient, downtempo, post-rock
 summary: Неожиданный подарок от Subheim. Костас сделал ремикс на трек Lights Out Asia - Psiu! Puxa!

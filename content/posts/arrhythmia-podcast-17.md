@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-17.html
 save_as: podcast/arrhythmia-podcast-17.html
 author: Quarck
-wp_id: 2244
 category: Подкасты
 summary: К сожалению (а может для кого-то и к счастью), у меня сломался микрофон, поэтому этот выпуск будет без моих комментариев. Скачать в: mp3 (vbr v2) , ogg (~192 kbps) , aac cue-файл
 image: /uploads/podcast17.jpg

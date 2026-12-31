@@ -7,7 +7,6 @@ lang: ru
 url: news/digest-15.html
 save_as: news/digest-15.html
 author: Quarck
-wp_id: 5165
 category: Новости
 summary: Главная новость недели - Arovane вернулся! Более того его уже подписали на американский лейбл n5MD. Осенью этого года ожидается пластинка Ve Palor . Также по случаю возвращения был переиздана ипишка Cycliph Японская фирма Bandai этой осенью выпустит в продажу фигурки Daft Punk Yagya поделился фотосессией своей студии. Томас Бюкер ( Bersarin Quartett ) дал интервью для fluidradio.co.uk Интервью Squarepusher для metro.co.uk . Proswell опубликовал фотографию первого альбома Machinedrum и лейбла Merck . В марте исполнилось 20 лет альбому Bytes от…
 image: /uploads/shazam.jpg

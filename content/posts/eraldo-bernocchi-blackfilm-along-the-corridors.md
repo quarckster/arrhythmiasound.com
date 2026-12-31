@@ -7,7 +7,6 @@ lang: ru
 url: review/eraldo-bernocchi-blackfilm-along-the-corridors.html
 save_as: review/eraldo-bernocchi-blackfilm-along-the-corridors.html
 author: Quarck
-wp_id: 942
 category: Обзоры альбомов
 tags: dub, dubstep, noir, trip hop
 summary: После шикарного дебютного альбома я с нетерпением ждал новых новых откровений от венгерского электронщика Blackfilm . Напомню, что его одноимённая пластинка вышла на Spectraliquid и весьма напоминала творчество Амона Тобина ( Amon Tobin ). После этого его треки появлялись на Hymen'овских релизах и сборнике Emerging Organisms 2 от Tympanik Audio . И вот в апреле…

@@ -7,7 +7,6 @@ lang: ru
 url: news/access-to-arasaka-oppidan-tympanik-audiospectraliquid-2009.html
 save_as: news/access-to-arasaka-oppidan-tympanik-audiospectraliquid-2009.html
 author: Quarck
-wp_id: 773
 category: Новости
 tags: idm, experimental, cyberpunk
 summary: Чуть не забыл. Специально для Soundproector написал обзор нового альбома Access To Arasaka "Oppidan". Ссылка внутри поста.

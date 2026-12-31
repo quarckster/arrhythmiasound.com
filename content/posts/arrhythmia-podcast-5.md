@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-5.html
 save_as: podcast/arrhythmia-podcast-5.html
 author: Quarck
-wp_id: 135
 category: Подкасты
 summary: Пятый выпуск подкаста Arrhythmia Sound, как всегда вас ждёт только лучшая электронная музыка. В прошедшем месяце вышло довольно много релизов, поэтому звучать будут в основном новинки.
 ---

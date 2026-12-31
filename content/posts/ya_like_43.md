@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_43.html
 save_as: podcast/i_like/ya_like_43.html
 author: no8ectu
-wp_id: 3633
 category: Я_like
 summary: В Я_like_43 первым делом подарит душевное спокойствие от Claro Intelecto ; странные цвета от Lonyx с почившего ChebuRec; следующий braindance корням Sint с будильником для Blinky; классик artcore Seba ; ускользающий ambient от MLO ; проснувшийся художник Global Goon ; единственное idm появление Colamm ; и прекрасная композиция из картины «Blade Runner» композитора Vangelis .…
 ---

@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-8.html
 save_as: news/digest-8.html
 author: Quarck
-wp_id: 4543
 category: Новости
 summary: Клип на Pariah - Signal Lost, новости от Yimino, свежие треки от Murcof, Ocoeur, Mint Julep, Field Rotation. Как выглядит студия Ханса Циммера, точка в истории Impulsive Art, новый лейбл Dronavirm и другие новости
 image: /uploads/Pariah-Signal-Lost.jpg

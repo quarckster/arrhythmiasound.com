@@ -7,7 +7,6 @@ lang: ru
 url: reports/siestes-electroniques-2012.html
 save_as: reports/siestes-electroniques-2012.html
 author: Ник Завриев
-wp_id: 2622
 category: Репортажи
 summary: Мероприятие в саду этнографического музея Quai Branly было частью серии Siestes Electroniques, которая в свою очередь была чем-то вроде выездной сессии одноименного фестиваля. В Париже раз в неделю выступают разнородные электронщики. Завершают эту историю Arandel и NLF3 Trio, а в этот раз играли Plapla Pinky (можно сказать, только что Сонара) и американец Кит Фулертон Уитмен (Keith Fullerton Whitman), ранее известный как Hrvatski.
 image: /uploads/siestes-electroniques.jpg

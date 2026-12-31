@@ -7,7 +7,6 @@ lang: ru
 url: interview/ben-lukas-boysen.html
 save_as: interview/ben-lukas-boysen.html
 author: Quarck
-wp_id: 2691
 category: Интервью
 summary: По случаю выхода альбома "Restive" вебзин Headphone Commute взял интервью у Бена Бойсена. Он рассказал о создании саундтрека, работе с Нильсом Фрамом и о своих планах по поводу следующей пластинки. Аритмия представляет перевод этого интервью.
 image: /uploads/ben-lukas-boysen.jpg

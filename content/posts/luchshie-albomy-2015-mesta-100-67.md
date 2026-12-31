@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshie-albomy-2015-mesta-100-67.html
 save_as: review/luchshie-albomy-2015-mesta-100-67.html
 author: Ник Завриев
-wp_id: 6309
 category: Обзоры альбомов
 tags: acid, ambient, best2015, dubtechno, idm, modern classical, space, shoegaze, techno
 summary: Нижняя треть субъективно лучшей сотни альбомов 2015-го: японская электроника на кассетах, возрождение нью-эйджа, третий альбом вчерашних героев независимой поп-музыки и еще три десятка интересных пластинок.

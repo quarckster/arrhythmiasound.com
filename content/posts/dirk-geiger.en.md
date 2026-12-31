@@ -7,7 +7,6 @@ lang: en
 url: en/interview/dirk-geiger.html
 save_as: en/interview/dirk-geiger.html
 author: Quarck
-wp_id: 2220
 category: Интервью
 summary: В преддверии фестиваля Raumklang Music Дирк Гайгер даёт небольшое интервью для Arrhythmia Sound.
 image: /uploads/Dirk-Geiger.jpg

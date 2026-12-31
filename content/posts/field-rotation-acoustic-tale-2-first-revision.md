@@ -6,7 +6,6 @@ lang: ru
 url: tracks/field-rotation-acoustic-tale-2-first-revision.html
 save_as: tracks/field-rotation-acoustic-tale-2-first-revision.html
 author: Quarck
-wp_id: 2368
 category: Треки
 tags: ambient, modern classical
 summary: Первая версия трека "Acoustic Tale 2" от Field Rotation, которая была найдена только спустя три года.

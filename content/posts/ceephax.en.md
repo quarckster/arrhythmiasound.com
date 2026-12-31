@@ -7,7 +7,6 @@ lang: en
 url: en/interview/ceephax.html
 save_as: en/interview/ceephax.html
 author: Quarck
-wp_id: 5151
 category: Интервью
 summary: Hi Andy! Thank you for agreeing to this interview. What did you do this weekend? How is your collection of jumpers ;)? It's still growing, more slowly though because firstly I have too many already and I'm running out of space, and secondly because my style of jumpers became hip and the prices have become…
 image: /uploads/Overlookin-Sizewell.jpg

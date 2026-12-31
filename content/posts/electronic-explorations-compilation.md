@@ -6,7 +6,6 @@ lang: ru
 url: news/electronic-explorations-compilation.html
 save_as: news/electronic-explorations-compilation.html
 author: Quarck
-wp_id: 2398
 category: Новости
 summary: Автор подкаста Electronic Explorations Роб Бут (Rob Booth) готовит компиляцию, посвящённую пятилетию шоу. Сборник должен вытйи 1 июля, и в него войдёт более 50 эксклюзивных треков от таких проектов как Δkkord, Distal, Neil Landstrumm, Ital Tek, Perc, Wisp, Machinedrum, Roel Funcken, AnD, Geiom, Enduser, Melanese Bong-Ra, Broken Note, Emika, Hecq, Aaron Spectre и т.д. В полном тексте новости вы можете послушать эксклюзивный трек от Access To Arasaka
 image: /uploads/electronic-explorations2.jpg

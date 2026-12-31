@@ -7,7 +7,6 @@ lang: en
 url: en/interview/interview-access-to-arasaka.html
 save_as: en/interview/interview-access-to-arasaka.html
 author: Quarck
-wp_id: 662
 category: Интервью
 summary: Hello, AtA! I am very glad that you agreed to a small interview. I really like your music so I would like to know more about you. Tell me who you are, what your occupation, where are you from? Thanks, Dmitry. I'm a bit weary of talking about myself. Sometimes I feel like the more…
 image: /uploads/access-to-arasaka.jpg

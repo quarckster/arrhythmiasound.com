@@ -6,7 +6,6 @@ lang: ru
 url: review/dajdzhest-retsenzij-4.html
 save_as: review/dajdzhest-retsenzij-4.html
 author: Ник Завриев
-wp_id: 5834
 category: Обзоры альбомов
 tags: ambient, ambient-techno, electronic, experimental, idm, modern classical, space, retro electronica
 summary: В четвертом выпуске ревью-дайджеста - фантастический камбэк Arovane, космос с диско-битом Петара Дундова и органные пьесы Джеймса Маквинни.

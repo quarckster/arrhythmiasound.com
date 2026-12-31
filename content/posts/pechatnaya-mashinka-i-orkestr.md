@@ -6,7 +6,6 @@ lang: ru
 url: media/pechatnaya-mashinka-i-orkestr.html
 save_as: media/pechatnaya-mashinka-i-orkestr.html
 author: Quarck
-wp_id: 3777
 category: Видео
 summary: Совершенно чумовое видео, как печатная машинка стала частью симфонического оркестра. Настоящий experimental в классической музыке
 ---

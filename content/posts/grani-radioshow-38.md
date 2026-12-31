@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-38.html
 save_as: podcast/grani-podcast/grani-radioshow-38.html
 author: grani
-wp_id: 2975
 category: Радиошоу "Грани"
 tags: idm, experimental
 summary: В этом выпуске вы услышите эксклюзивный микс очень интересного российского музыканта 30x.

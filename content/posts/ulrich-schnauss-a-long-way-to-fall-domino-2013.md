@@ -7,7 +7,6 @@ lang: ru
 url: review/ulrich-schnauss-a-long-way-to-fall-domino-2013.html
 save_as: review/ulrich-schnauss-a-long-way-to-fall-domino-2013.html
 author: Ник Завриев
-wp_id: 4328
 category: Обзоры альбомов
 tags: ambient, electronic, experimental, idm
 summary: Каждый трек - переплетение совершенно разных мелодических линий, каждая из которых живёт будто бы сама по себе, не очень обращая внимание на остальные, но в конце концов из них, как в фильмах Иоселиани, складывается некий общий сюжет.

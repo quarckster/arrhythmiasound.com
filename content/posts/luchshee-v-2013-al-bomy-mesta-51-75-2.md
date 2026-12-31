@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2013-al-bomy-mesta-51-75-2.html
 save_as: review/luchshee-v-2013-al-bomy-mesta-51-75-2.html
 author: Ник Завриев
-wp_id: 5995
 category: Обзоры альбомов
 tags: ambient, best2013, idm, modern classical, electronic
 summary: Главное, что случилось с музыкой в 2013-м лично для меня это конечно же новый подъем эмбиента, так что топ будет примерно наполовину состоять из этаких величественных гуделок.

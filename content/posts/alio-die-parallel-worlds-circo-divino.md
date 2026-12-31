@@ -7,7 +7,6 @@ lang: ru
 url: review/alio-die-parallel-worlds-circo-divino.html
 save_as: review/alio-die-parallel-worlds-circo-divino.html
 author: Quarck
-wp_id: 927
 category: Обзоры альбомов
 tags: ambient, experimental
 summary: Вот что случается, когда два интересных и оригинальных музыкальных проекта объединяются. «Circo Divino» стал первой совместной работой Alio Die и Parallel Worlds . Вобрав, на мой взгляд, лучшее от обоих участников, этот альбом получил уникальное в своём роде звучание. Акустические эксперименты Alio Die буквально сплавились вместе с модулярным синтезом Parallel Worlds, прибавьте к этому вкрадчивый…

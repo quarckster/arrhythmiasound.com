@@ -6,7 +6,6 @@ lang: ru
 url: media/biosphere-rimanti-in-pace.html
 save_as: media/biosphere-rimanti-in-pace.html
 author: Quarck
-wp_id: 2582
 category: Видео
 tags: ambient
 summary: Biosphere выпустил новый альбом под названием "L'incoronazione di Poppea". В основе лежит одноимённая опера, которая была написана итальянским композитором Клодом Монтеверди в период 1642-43 г. Релиз доступен в цифровом виде на Bandcamp. biosphere.bandcamp.com/album/lincoronazione-di-poppea

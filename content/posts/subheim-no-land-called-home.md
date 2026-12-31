@@ -7,7 +7,6 @@ lang: ru
 url: review/subheim-no-land-called-home.html
 save_as: review/subheim-no-land-called-home.html
 author: Quarck
-wp_id: 1022
 category: Обзоры альбомов
 tags: tribal, modern classical, ethnic, world music
 summary: «No Land Called Home» – под таким названием вышла новая работа греческого музыканта Subheim. Многим он запомнился по своему дебютному альбому «Approach», поэтому сразу хотелось бы вас предупредить: абстрагируйтесь от ваших прошлых впечатлений, здесь практически нет ничего общего с Subheim 2008 года. На мой взгляд, технический уровень проекта заметно вырос, Костас теперь не ограничивается лишь…

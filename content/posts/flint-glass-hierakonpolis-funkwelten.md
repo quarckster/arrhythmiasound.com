@@ -7,7 +7,6 @@ lang: ru
 url: review/flint-glass-hierakonpolis-funkwelten.html
 save_as: review/flint-glass-hierakonpolis-funkwelten.html
 author: Quarck
-wp_id: 639
 category: Обзоры альбомов
 tags: idm, industrial, dark ambient, tribal
 summary: Хоть и первое издание этой поистине великолепной пластинки было выпущено ещё в далёком 2002 году, послушал я её впервые совсем недавно. Французского музыканта Gwenn Tremorin, выступающего под псевдонимом Flint Glass, однозначно можно считать одним из самых интересных в промежутке с 2002 по 2006 года, то есть до выхода его второго альбома включительно. Hierakonpolis - это…

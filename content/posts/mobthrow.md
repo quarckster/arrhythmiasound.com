@@ -7,7 +7,6 @@ lang: ru
 url: interview/mobthrow.html
 save_as: interview/mobthrow.html
 author: Quarck
-wp_id: 1432
 category: Интервью
 summary: Своим дебютным альбом Ангелос Лиаррос буквально пробил себе путь на сцену. Его перфекционистский подход к созданию музыки сразу сделал меня его фанатом. Представляю вам интервью Ангелоса специально для Arrhythmia Sound.
 image: /uploads/mobthrow3.jpeg

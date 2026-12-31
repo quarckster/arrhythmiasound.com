@@ -7,7 +7,6 @@ lang: ru
 url: review/integral-the-past-is-my-shadow.html
 save_as: review/integral-the-past-is-my-shadow.html
 author: Quarck
-wp_id: 1455
 category: Обзоры альбомов
 tags: idm, industrial, ebm
 summary: Именно с Integral началось моё знакомство с Tympanik Audio . В 2008 году они своим альбомом “Rise” приковали к себе и выпустившему лейблу внимание многих фанатов техногенного idm и электроиндустриальной музыки. Так сложилось, что группа после успешного дебюта распалась, и все уже потихоньку начали забывать этот дуэт из Германии. Однако, к великой моей радости, David…

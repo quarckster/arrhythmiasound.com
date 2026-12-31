@@ -6,7 +6,6 @@ lang: ru
 url: reports/spectacular-n5md-showcase.html
 save_as: reports/spectacular-n5md-showcase.html
 author: Quarck
-wp_id: 6354
 category: Репортажи
 tags: techno, glitch, idm, live
 summary: Spectacular - это фестиваль, который уже третий год проходит в Праге. Причём он объединяет не только музыкантов, но и художников, фотографов, актёров и других творческих личностей. В 2016 году фестиваль проходил с 20 января по 12 февраля. В музыкальной части участвовали из известных мне Emika, port-royal, Ocoeur и Arovane. port-royal, Ocoeur и Vittoria Fleet представляли европейскую часть известного американского лейбла n5MD и выступали вместе на мероприятии, которые так и называлось n5MD showcase. Собственно на нём я и побывал 30 января.

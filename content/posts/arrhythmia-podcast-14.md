@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-14.html
 save_as: podcast/arrhythmia-podcast-14.html
 author: Quarck
-wp_id: 1227
 category: Подкасты
 summary: Да, вот так вот нежданно-негаданно разродился новым миксом. Он получился довольно разнородным, здесь вы услышите дабстеп, айдиэм, modern classical, даже ритмик нойз. Хотя всё-таки небольшой упор сделан на дабстеп.
 image: /uploads/arrhythmia_sound_300x300_dark.png

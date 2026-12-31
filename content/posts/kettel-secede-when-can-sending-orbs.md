@@ -7,7 +7,6 @@ lang: ru
 url: review/kettel-secede-when-can-sending-orbs.html
 save_as: review/kettel-secede-when-can-sending-orbs.html
 author: Quarck
-wp_id: 3800
 category: Обзоры альбомов
 tags: ambient, field recordings, electronic
 summary: У Kettel и Secede уже выходила в 2007 году на Merck совместная десятидюймовка "Perspeeks", но это всё-таки был сплит. На этот раз дуэт представляет полноценный альбом под названием "When Can".

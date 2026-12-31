@@ -6,7 +6,6 @@ lang: ru
 url: news/digest3.html
 save_as: news/digest3.html
 author: Quarck
-wp_id: 4319
 category: Новости
 summary: Стоит наверное начать с главной новости. Bola в этом году обещал выпустить альбом: ‎2008......2013 I figure 5 years of relative inactivity is an adequate musical absence. New music will be produced and released this year. HAPPY NEW YEAR. Кроме него сразу несколько проектов дали такие обещания: Múm , Field Rotation и Northcape . Наткнулся на…
 ---

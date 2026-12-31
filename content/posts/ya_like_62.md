@@ -7,7 +7,6 @@ lang: ru
 url: podcast/ya_like_62.html
 save_as: podcast/ya_like_62.html
 author: no8ectu
-wp_id: 6278
 category: Подкасты
 tags: idm, ambient, electronic
 summary: Я_like_vol_62 начнется с Eutechnik , «типичного образца электроники, выпущенной сегодня, но обладающей свойствами, что и 15 лет назад», восьмые заметки с чердака от The Future Sound of London , эпичная композиция от David Morley , назад в прошлое с Motionfield , Jeannot , музыка из Буэнос-Айреса, прям лонгрид про Arovane , история композиции "14:31" от…

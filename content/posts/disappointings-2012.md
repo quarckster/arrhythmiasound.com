@@ -7,7 +7,6 @@ lang: ru
 url: review/disappointings-2012.html
 save_as: review/disappointings-2012.html
 author: Ник Завриев
-wp_id: 4159
 category: Обзоры альбомов
 tags: best2012, pop, ambient, idm, nu disco, dubstep, dubtechno
 summary: Это не «самые плохие альбомы» - еще только не хватало рыться в подобном шлаке. Это именно разочарования - те диски, от которых ждал многого, а не получил, по сути, ничего.

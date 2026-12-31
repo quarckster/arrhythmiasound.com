@@ -7,7 +7,6 @@ lang: ru
 url: review/biotron-shelf-cloud-bands-and-arabesques.html
 save_as: review/biotron-shelf-cloud-bands-and-arabesques.html
 author: Quarck
-wp_id: 1281
 category: Обзоры альбомов
 tags: idm
 summary: Boltfish Recordings — маленький независимый лейбл из Великобритании, на протяжении своей семилетней истории не раз радовал любителей idm своими релизами. Стоит вспомнить тех же Infinite Scale, Preston, Cheju и Mint . За двумя последними именами скрываются владельцы лейбла Уил Болтон ( Wil Bolton ) и Мюррей Фишер ( Murray Fisher ). Помимо сольных проектов у…

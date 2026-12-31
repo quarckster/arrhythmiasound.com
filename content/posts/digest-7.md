@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-7.html
 save_as: news/digest-7.html
 author: Quarck
-wp_id: 4431
 category: Новости
 summary: В этом выпуске дайджеста анонсы от Tzolk'in, Blamstrain и Undermathic. Миксы от Майка Парадинаса и Ульриха Шнаусса. Новыми релизами отметились Kettel, Emancipator, вышли сэмплеры от Arms And Sleepers и лейбла Hibernate а также другие новости.
 image: /uploads/Tzolkin.jpg

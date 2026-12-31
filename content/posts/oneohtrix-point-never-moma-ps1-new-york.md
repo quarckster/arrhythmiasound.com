@@ -6,7 +6,6 @@ lang: ru
 url: reports/oneohtrix-point-never-moma-ps1-new-york.html
 save_as: reports/oneohtrix-point-never-moma-ps1-new-york.html
 author: Ник Завриев
-wp_id: 5899
 category: Репортажи
 tags: ambient, warp, oneohtrix point never, live, idm
 summary: С культурной жизнью в Нью-Йорке, как нетрудно догадаться, полный порядок, так что за 10 дней мне удалось посмотреть, наверное, дюжину интересных концертов. И лучшим среди них был, пожалуй, Oneohtrix Point Never в музее PS1.

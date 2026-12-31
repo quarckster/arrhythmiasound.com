@@ -7,7 +7,6 @@ lang: ru
 url: review/mobthrow-mobthrow-ad-noiseam-2011.html
 save_as: review/mobthrow-mobthrow-ad-noiseam-2011.html
 author: Quarck
-wp_id: 1183
 category: Обзоры альбомов
 tags: dubstep, drum&bass, tribal
 summary: В течение двух лет греческий продюсер Ангелос Лиаррос ( Angelos Liaros ) томил нас ожиданием. Его первое появление на электронной сцене ознаменовалось выпуском взрывной ипишки из серии Mutant Dubstep . Уже тогда было ясно, что Mobthrow – это музыка со своим уникальным характером, вобравшая в себя влияние множества других стилей. Удалось ли Ангелосу удержать планку?…

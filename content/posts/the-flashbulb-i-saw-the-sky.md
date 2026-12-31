@@ -7,7 +7,6 @@ lang: ru
 url: media/the-flashbulb-i-saw-the-sky.html
 save_as: media/the-flashbulb-i-saw-the-sky.html
 author: Quarck
-wp_id: 3389
 category: Видео
 tags: idm, future garage
 summary: Видео на трек I Saw The Sky от The Flashbulb . Он будет включен в новый альбом "Hardscrabble" , который выйдет в конце года. Интересный факт. Для создания этого клипа понадобилось сделать 30000 фотоснимков. Режиссёром, монтажёром и продюсером выступил сам Джордан.

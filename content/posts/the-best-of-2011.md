@@ -7,7 +7,6 @@ lang: ru
 url: misc/the-best-of-2011.html
 save_as: misc/the-best-of-2011.html
 author: Quarck
-wp_id: 1558
 category: Разное
 summary: 2011 год закончился, думаю уже можно подводить итоги. Топ-10 лучших альбомов по версии Arrhythmia Sound
 ---

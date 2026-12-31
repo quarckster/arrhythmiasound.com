@@ -7,7 +7,6 @@ lang: ru
 url: review/ben-lukas-boysen-restive.html
 save_as: review/ben-lukas-boysen-restive.html
 author: Quarck
-wp_id: 2604
 category: Обзоры альбомов
 tags: soundtrack, modern classical, dark ambient
 summary: После шедеврального "Night Falls" творчество Бойсена, на мой взгляд, переживает глубокий кризис. То, что он сейчас выпускает под именем Hecq, вызывает у меня лишь досаду и разочарование. На этот раз продюсер вынес на суд своих фанатов альбом Restive, который является саундтреком к одноимённому фильму. Пластинка была издана от имени Ben Lukas Boysen.

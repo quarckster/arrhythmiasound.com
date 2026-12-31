@@ -7,7 +7,6 @@ lang: ru
 url: tracks/field-rotation-zeitreise.html
 save_as: tracks/field-rotation-zeitreise.html
 author: Quarck
-wp_id: 3118
 category: Треки
 tags: ambient, electroacoustic, experimental, modern classical
 summary: Field Rotation организовал конкурс ремиксов на свой трек Zeitreise, который войдёт в саундтрек к документальному фильму "Neun Monate Winter". Zeitreise by Field Rotation

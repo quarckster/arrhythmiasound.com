@@ -7,7 +7,6 @@ lang: ru
 url: review/manual-2007-lost-days-open-skies-and.html
 save_as: review/manual-2007-lost-days-open-skies-and.html
 author: Quarck
-wp_id: 78
 category: Обзоры альбомов
 tags: ambient, electronic
 summary: Не подвело меня чутьё. Услышав всего один трек (да и тот ремикс) на альбоме port-royal - Flared Up Port-Royal Remixed, я захотел ознакомиться с творчеством музыканта и теперь нисколько не жалею. Музыка очень светлая, я бы даже сказал чистая. Обволокаивающие саундскейпы, гитарные переливы, пинанинные проигрыши и чудесные женские вокалы, всё это ждёт вас, дорогие блоггеры,…

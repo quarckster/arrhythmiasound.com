@@ -7,7 +7,6 @@ lang: ru
 url: review/eventlessplot-ikon.html
 save_as: review/eventlessplot-ikon.html
 author: Quarck
-wp_id: 628
 category: Обзоры альбомов
 tags: ambient, drone, noir, jazzy
 summary: Новый обзор на Sound Proector.

@@ -7,7 +7,6 @@ lang: ru
 url: review/jacaszek-treny-miasmah-2008.html
 save_as: review/jacaszek-treny-miasmah-2008.html
 author: Quarck
-wp_id: 126
 category: Обзоры альбомов
 tags: modern classical, ambient
 summary: Ещё один обласканный западными веб-изданиями неоклассический альбом, на который я хотел бы обратить ваше внимание. "Treny" – это третий полноформатный альбом польского исполнителя Michal Jacaszek (по-русски его фамилия не решаюсь писать). Вообще Jacaszek выпускает довольно странную музыку, по моему мнению, и его альбомы между собой очень сильно различаются. В "Lo-Fi Stories", как следует из названия,…

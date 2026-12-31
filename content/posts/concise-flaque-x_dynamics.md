@@ -7,7 +7,6 @@ lang: ru
 url: review/concise-flaque-x_dynamics.html
 save_as: review/concise-flaque-x_dynamics.html
 author: Quarck
-wp_id: 529
 category: Обзоры альбомов
 tags: idm, ambient, female vocal, electro, breaks
 summary: Да-да вот такое длинное название, а всё потому, что это трёхдисковое издание. Совсем недавно оно, наконец, попало в мою коллекцию. Собственно приобретал я его только из-за одного альбома, а именно Flaque "Mindscapes", который имелся у меня только в mp3. Поэтому сначала расскажу о нём, а потом рассмотрим остальные два. Под псевдонимом Flaque скрывается человек по…

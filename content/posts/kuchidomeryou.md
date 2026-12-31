@@ -7,7 +7,6 @@ lang: ru
 url: media/kuchidomeryou.html
 save_as: media/kuchidomeryou.html
 author: Quarck
-wp_id: 2392
 category: Видео
 summary: Subheim написал великолепный саундтрек к короткометражному фильму Kuchidomeryou. Этот фильм был снят во время путешествия по Японии спустя год после катастрофы на АЭС Фукусима.
 ---

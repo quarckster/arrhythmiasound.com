@@ -7,7 +7,6 @@ lang: ru
 url: tracks/dj-hidden-glade-festival-2012-live-podcast.html
 save_as: tracks/dj-hidden-glade-festival-2012-live-podcast.html
 author: Quarck
-wp_id: 2807
 category: Треки
 tags: hardcore, dubstep
 summary: DJ Hidden, постоянный резидент Ad Noiseam , поделился своим сетом, с которым он выступал на британском Glade Festival. Фирменный драмэндбейс, хардкор, своебразный дабстеп всё это звучало в сете голландского диджея и продюсера. Получилось весьма бодро.

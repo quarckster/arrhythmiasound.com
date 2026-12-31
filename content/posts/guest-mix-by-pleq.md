@@ -7,7 +7,6 @@ lang: ru
 url: podcast/guest-mix-by-pleq.html
 save_as: podcast/guest-mix-by-pleq.html
 author: Quarck
-wp_id: 1167
 category: Подкасты
 summary: Pleq - сольный проект польского музыканта Бартоша Дзядоша. В своей музыке он сочетает элементы глитча, idm, эмбиента и неоклассики. Специально для Arrhythmia Sound Бартош сделал микс из своих треков, среди которых как и ранее изданные так и только готовящиеся к выпуску.
 image: /uploads/guest_mix_pleq.png

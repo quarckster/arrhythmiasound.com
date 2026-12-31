@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-19.html
 save_as: news/digest-19.html
 author: Quarck
-wp_id: 5346
 category: Новости
 summary: The best TM404 recording session so far. Хайп вокруг нового альбома Boards Of Canada нарастает и, честно говоря, стал немного напрягать, очень точно кто-то переиначил название группы на Bored Canada . На bocpages ведётся подробная хроника связанных с этим событий. Свежее интервью с Джеффом Маккилвейном ( Lusine ). А тут с Helios. Эволюция шлемов Daft Punk . Deru в Исландии. Новые футболки от Autechre . Machinedrum и Jimmy Edgar создали свой лейбл Ultramajic . Первым релизом будет EP "Hot Inside"…
 image: /uploads/TM404-Record-Session.jpg

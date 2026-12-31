@@ -7,7 +7,6 @@ lang: ru
 url: review/wisp-shimmering-hour-rephlex-2009.html
 save_as: review/wisp-shimmering-hour-rephlex-2009.html
 author: Quarck
-wp_id: 134
 category: Обзоры альбомов
 tags: acid, fungle, idm
 summary: Подкинув для затравки осенью прошлого года сингл "Katabatic", Рейд Данн (Reid W. Dunn) aka Wisp наконец-то разрождается полноценным альбомом. Не знаю какова была судьба этой пластинки, и сколько музыканту пришлось скитаться после закрытия ставшего уже для него родным Sublight Records, но в итоге Wisp издаётся не где-нибудь, а на лейбле самого Aphex Twin'а Rephlex. Что…

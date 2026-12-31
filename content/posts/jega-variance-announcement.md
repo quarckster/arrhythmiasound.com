@@ -7,7 +7,6 @@ lang: ru
 url: news/jega-variance-announcement.html
 save_as: news/jega-variance-announcement.html
 author: Quarck
-wp_id: 561
 category: Новости
 summary: Анонс нового альбома Jega
 image: /uploads/Jega-Variance1.jpeg

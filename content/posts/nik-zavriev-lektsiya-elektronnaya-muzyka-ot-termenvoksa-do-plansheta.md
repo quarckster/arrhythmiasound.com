@@ -7,7 +7,6 @@ lang: ru
 url: media/nik-zavriev-lektsiya-elektronnaya-muzyka-ot-termenvoksa-do-plansheta.html
 save_as: media/nik-zavriev-lektsiya-elektronnaya-muzyka-ot-termenvoksa-do-plansheta.html
 author: Quarck
-wp_id: 5317
 category: Видео
 summary: Ник Завриев 22 апреля выступил с лекцией "Электронная музыка: от терменвокса до планшета". Как говорит сам лектор, его доклад не столько про музыку, а сколько про электронно-музыкальные инструменты и то, как их развитие (а также окружающие реалии) влияли на развитие собственно музыки.
 ---

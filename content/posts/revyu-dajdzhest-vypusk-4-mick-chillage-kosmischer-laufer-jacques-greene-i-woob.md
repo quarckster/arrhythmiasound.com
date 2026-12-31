@@ -7,7 +7,6 @@ lang: ru
 url: review/revyu-dajdzhest-vypusk-4-mick-chillage-kosmischer-laufer-jacques-greene-i-woob.html
 save_as: review/revyu-dajdzhest-vypusk-4-mick-chillage-kosmischer-laufer-jacques-greene-i-woob.html
 author: Ник Завриев
-wp_id: 6094
 category: Обзоры альбомов
 tags: ambient, electronic, krautrock, experimental, idm, chillstep
 summary: В новом выпуске ревью-дайджеста - бас-музыка с человеческим лицом Жака Грина, невероятной красоты эмбиент от Mick Chillage и Woob и ГДРовский краут-рок Kosmischer Laufer.

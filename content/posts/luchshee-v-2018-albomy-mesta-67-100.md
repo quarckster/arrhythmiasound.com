@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2018-albomy-mesta-67-100.html
 save_as: review/luchshee-v-2018-albomy-mesta-67-100.html
 author: Ник Завриев
-wp_id: 6505
 category: Обзоры альбомов
 tags: best2018, ambient, idm, jazz, pop, techno, breakbeat, ambient-techno, disco
 summary: О каких-то тенденциях и глобальных результатах - поближе к окончательному итогу, а пока первая треть списка альбомов, плюс отдельная номинация "лучший трек года".

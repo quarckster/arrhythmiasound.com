@@ -7,7 +7,6 @@ lang: ru
 url: review/umberto-confrontations-not-not-fun-2013.html
 save_as: review/umberto-confrontations-not-not-fun-2013.html
 author: Ник Завриев
-wp_id: 4458
 category: Обзоры альбомов
 tags: ambient, space, lo-fi, disco
 summary: Среди всех альбомов Umberto этот звучит наиболее чисто, и если раньше его лоуфайность слегка раздражала, то в гомеопатических дозах музыку уже только красит. Баланс между красотой и самобытностью на этот раз отстроен идеально.

@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_39.html
 save_as: podcast/i_like/ya_like_39.html
 author: no8ectu
-wp_id: 3179
 category: Я_like
 tags: idm, ambient
 summary: Я_like_39 поведает о кинематографическом Medkit , Beta phase от Global Communication , мелодист Sine Weaver , русская поэтика в электронике от француза Стефано aka OTX , Alpha от Higher Intelligence Agency , и новая ambient композиция от Ambidextrous

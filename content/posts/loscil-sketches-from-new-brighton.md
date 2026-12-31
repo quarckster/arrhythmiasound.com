@@ -7,7 +7,6 @@ lang: ru
 url: review/loscil-sketches-from-new-brighton.html
 save_as: review/loscil-sketches-from-new-brighton.html
 author: Quarck
-wp_id: 3608
 category: Обзоры альбомов
 tags: ambient
 summary: Скотт Морган - фигура если не значимая, то по крайней мере достойная внимания среди эмбиента нулевых. "Sketches From New Brighton" его уже шестой альбом на американском лейбле Kranky . Именно там у Моргана выходят лучшие его работы. Были ещё совершенно скучные дроновые "Stases" и "Coast/ Range/ Arc" , но мне кажется они совсем не вписываются…

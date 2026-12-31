@@ -7,7 +7,6 @@ lang: ru
 url: review/atmogat-trigger-event.html
 save_as: review/atmogat-trigger-event.html
 author: Quarck
-wp_id: 916
 category: Обзоры альбомов
 tags: idm, ambient, industrial, experimental
 summary: К своему первому альбому немецкий дуэт Atmogat шёл ни много ни мало, а целых восемь лет. Группа появлялась на различных сборниках, издавалась на своём лейбле Trachanik Records , и, в конце концов, обосновалась на Impulsive Art . Музыку этих людей можно описать как даунтемповый idm с мрачноватой мелодикой и механистичной атмосферой. Звук в целом не…

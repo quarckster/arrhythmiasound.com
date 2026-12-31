@@ -7,7 +7,6 @@ lang: ru
 url: review/quosp-soundscapes-i.html
 save_as: review/quosp-soundscapes-i.html
 author: no8ectu
-wp_id: 3351
 category: Обзоры альбомов
 tags: ambient
 summary: write essay Quosp , это молодой 19-ти летний (на момент издания «Soundscapes I» ) парень с лейбла U-Cover , его настоящее имя Colin Kay. Обнаружил я его абсолютно случайно: на одном форуме некий юзер задал вопрос: «Посоветуйте, мол, что-нибудь духе «Selected Ambient Works II» , и ему порекомендовали Quosp. Заинтересовался и я. И при всей…

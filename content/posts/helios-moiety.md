@@ -6,7 +6,6 @@ lang: ru
 url: news/helios-moiety.html
 save_as: news/helios-moiety.html
 author: Quarck
-wp_id: 2018
 category: Новости
 tags: ambient
 summary: В знак признательности за поддержку Кит Кенниф выпускает для нас новый альбом Helios абсолютно бесплатно, но никто не мешает вам пожертвовать немного денег, если вам понравилось то, что вы услышали. Your support helps me to continue to make music. These items are my thank you to you, but if you like what you hear and…

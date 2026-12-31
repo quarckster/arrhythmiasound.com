@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-20.html
 save_as: news/digest-20.html
 author: Quarck
-wp_id: 5391
 category: Новости
 summary: Hammock организовали конкурс на лучшее видео к их последнему альбому "Departure Songs". Первый приз 2000$. Подробности . 19 мая состоится отличное мероприятие Spring Electricity , будут выступать Midimode , Ambidextrous , Unlockedoor . Подробнее . На Sun Sea Sky распродажа . До 1 июня предоставляется скидка 15% на все релизы лейбла. Используйте кодовое слово may . Объёмное и интересное интервью с Empusae .
 ---

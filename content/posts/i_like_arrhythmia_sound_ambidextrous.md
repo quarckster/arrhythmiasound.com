@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like_arrhythmia_sound_ambidextrous.html
 save_as: podcast/i_like_arrhythmia_sound_ambidextrous.html
 author: Quarck
-wp_id: 4499
 category: Подкасты
 summary: Arrhythmia Sound и Я_like представляют второй совместный подкаст. На этот раз мы побеседовали с корифеем музжурналистики, ветераном российской электронной сцены Ником Завриевым.
 image: /uploads/Ambi.jpg

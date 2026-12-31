@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2018-albomy-mesta-33-1.html
 save_as: review/luchshee-v-2018-albomy-mesta-33-1.html
 author: Ник Завриев
-wp_id: 6527
 category: Обзоры альбомов
 tags: best2018, ambient, acid, ambient-techno, electronic, experimental, idm, space, techno, pop, balearic
 summary: Главные для меня тенденции 2018-го – возвращение брейкбита, взлет мелодичного британского техно под руководством лейбла FireScope, а также неожиданное появление дебютантов из поколения сорокалетних. Хороших пластинок опять было очень много. В первой семерке я до последнего переставлял позиции местами, и лишь лидер так и остался в итоге неизменным.

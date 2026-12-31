@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2004.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2004.html
 author: Quarck
-wp_id: 1093
 category: Подкасты
 summary: Микс с лучшими треками за 2004 год по версии Arrhythmia Sound.
 image: /uploads/The-best-of-2004.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-49-torn-ice.html
 save_as: podcast/grani-podcast/grani-radioshow-49-torn-ice.html
 author: grani
-wp_id: 5331
 category: Радиошоу "Грани"
 tags: experimental, idm
 image: /uploads/e274a180-c3f3-4344-a7ff-b00e39c30231.jpg

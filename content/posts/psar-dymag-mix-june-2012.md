@@ -7,7 +7,6 @@ lang: ru
 url: tracks/psar-dymag-mix-june-2012.html
 save_as: tracks/psar-dymag-mix-june-2012.html
 author: Quarck
-wp_id: 2233
 category: Треки
 tags: ambient
 summary: Роэль Фанкен (Roel Funcken) один из участников известного idm дуэта Funkcarma сделал замечательный эмбиентный микс. Здесь он вспомнил, наверное, почти всех значимых и интересных электронщиков 90-х и 00-х: Autechre, Kettel, Secede, Loscil, FSoL, Boards Of Canada и т.д. Браво, Роэль, пять баллов!

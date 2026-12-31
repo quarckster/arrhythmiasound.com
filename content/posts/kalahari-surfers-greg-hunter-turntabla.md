@@ -7,7 +7,6 @@ lang: ru
 url: review/kalahari-surfers-greg-hunter-turntabla.html
 save_as: review/kalahari-surfers-greg-hunter-turntabla.html
 author: AlexanderRyzhov
-wp_id: 4078
 category: Обзоры альбомов
 tags: tribal, downtempo, ambient
 summary: Неотъемлемой частью любви к музыке, на мой взгляд, является разностороннее рассмотрение этого явления. И если это чувство поиска и синтеза глубоко вросло в кругозор музыканта, тогда творчество преображается идейно и стилистически. В этом роде работа под названием "Turntabla" от весьма экзотических мастеров такого синтеза является ярким примером хорошего видения и совмещения национальных традиций (в данном…

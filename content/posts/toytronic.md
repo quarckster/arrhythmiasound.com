@@ -7,7 +7,6 @@ lang: ru
 url: interview/toytronic.html
 save_as: interview/toytronic.html
 author: Quarck
-wp_id: 106
 category: Интервью
 summary: Toytronic один из самых интересных электронных лейблов первой половины двухтысячных совсем недавно вернулись из пятилетней спячки с новым релизом Point 7. За проектом Point 7 стоит совладелец лейбла Крис Каннингем ( Chris Cunningham ). Предлагаю вашему вниманию моё эксклюзивное интервью с ним. Привет, Крис. После четырёхлетнего перерыва на Toytronic, наконец, выходит новый альбом. Если не…
 image: /uploads/toytronic.jpg

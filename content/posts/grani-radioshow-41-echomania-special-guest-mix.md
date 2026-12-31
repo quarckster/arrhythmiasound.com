@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-41-echomania-special-guest-mix.html
 save_as: podcast/grani-podcast/grani-radioshow-41-echomania-special-guest-mix.html
 author: grani
-wp_id: 3593
 category: Радиошоу "Грани"
 tags: idm, experimental, ambient
 summary: В этом выпуске звучит гостевой микс от музыкального лейбла Echomania, подготовленный основателем лейбла Евгением [crypture] Мицкевичем. А еще мы завели twitter-аккаунт: https://twitter.com/GRANIRADIOSHOW

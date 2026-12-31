@@ -7,7 +7,6 @@ lang: ru
 url: review/eod-volume-1-rephlex-2013.html
 save_as: review/eod-volume-1-rephlex-2013.html
 author: Ник Завриев
-wp_id: 4654
 category: Обзоры альбомов
 tags: idm, techno, acid, rephlex, electro
 summary: После чудесной пластинки на лейбле 030303 и выступлений в компании Ceephax, D'Arcangelo и Global Goon, путь норвежца явно лежал на лейбл побольше. Вопрос был лишь в том, кто подпишет его первым, Rephlex или Planet Mu.

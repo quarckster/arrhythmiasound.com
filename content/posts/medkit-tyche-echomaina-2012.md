@@ -7,7 +7,6 @@ lang: ru
 url: review/medkit-tyche-echomaina-2012.html
 save_as: review/medkit-tyche-echomaina-2012.html
 author: crypture
-wp_id: 3665
 category: Обзоры альбомов
 tags: idm
 summary: Новый альбом Medkit’а, который был издан на интернет-лейбле "Echomania", получил название "tyche”, что переводится, как "Тюхе”. Так порой называют мифическую планету "Нибиру”, которая имела огромнейшее значение для цивилизации шумеров.

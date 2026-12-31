@@ -7,7 +7,6 @@ lang: ru
 url: interview/lights-out-asia.html
 save_as: interview/lights-out-asia.html
 author: Quarck
-wp_id: 2270
 category: Интервью
 summary: 5 июня выходит пятый альбом Lights Out Asia под названием Hy-Brasil. Один из участников группы Крис Шэйфер дал интервью для Arrhythmia Sound, в котором он рассказывает об истории группы, о новом альбоме и о своей любви к России.
 image: /uploads/Lights-Out-Asia-2.jpg

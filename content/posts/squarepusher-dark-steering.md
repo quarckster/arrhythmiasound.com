@@ -6,7 +6,6 @@ lang: ru
 url: media/squarepusher-dark-steering.html
 save_as: media/squarepusher-dark-steering.html
 author: Quarck
-wp_id: 1973
 category: Видео
 tags: idm, breakcore, experimental
 summary: Новенькое от Squarepusher. Официальный клип на трек Dark Steering с альбома Ufabulum.

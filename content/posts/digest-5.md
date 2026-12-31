@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-5.html
 save_as: news/digest-5.html
 author: Quarck
-wp_id: 4357
 category: Новости
 summary: В довесок к вышедшему альбому Ульрих Шнаусс объявил об ипишке REMIX EP . Среди ремиксеров ASC, Tycho и внимание Arovane (!). Про альбом Ambidextrous "Radio Not" написали на Igloomag ! Не совсем свежий трек , но раньше не слышал. Machinedrum воссоздал безымянный бутлег Boards Of Canada, который звучал на десятилетие Warp Records в 1999 году.…
 ---

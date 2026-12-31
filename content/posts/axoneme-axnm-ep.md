@@ -6,7 +6,6 @@ lang: ru
 url: news/axoneme-axnm-ep.html
 save_as: news/axoneme-axnm-ep.html
 author: Quarck
-wp_id: 3287
 category: Новости
 tags: future garage, space
 summary: Интересную ипишку анонсировали Fauxpas Musik. Напомню это лейбл, где вышли альбомы Desolate "The Invisible Insurrection" и "Celestial Light Beings". Дебютный релиз от Axoneme будет называться "AXNM EP" и выйдет 26 августа. Под катом превью треков.

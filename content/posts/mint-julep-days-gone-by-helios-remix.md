@@ -7,7 +7,6 @@ lang: ru
 url: tracks/mint-julep-days-gone-by-helios-remix.html
 save_as: tracks/mint-julep-days-gone-by-helios-remix.html
 author: Quarck
-wp_id: 1568
 category: Треки
 tags: downtempo, female vocal
 summary: Этой вещью я просто не мог не поделиться с вами. Кит Кенниф сделал ремикс как Helios на трек Days Gone By с альбома Save Your Season, обзор которого можно прочитать здесь . Также этим постом я открываю новую рубрику "Треки", в которой буду делиться с вами контентом с Soundcloud и других музыкальных вебсервисов.

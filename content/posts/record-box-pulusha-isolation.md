@@ -6,7 +6,6 @@ lang: ru
 url: review/record-box-pulusha-isolation.html
 save_as: review/record-box-pulusha-isolation.html
 author: Ник Завриев
-wp_id: 5779
 category: Обзоры альбомов
 tags: ambient, record.box
 summary: В новой рубрике "Record Box" о пластинке проекта Pulusha, ставшей коротким эпилогом к эмбиент-истории Global Communication.

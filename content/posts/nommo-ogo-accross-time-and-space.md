@@ -7,7 +7,6 @@ lang: ru
 url: news/nommo-ogo-accross-time-and-space.html
 save_as: news/nommo-ogo-accross-time-and-space.html
 author: Quarck
-wp_id: 830
 category: Новости
 summary: Новый обзор для Sound Proector. На этот раз это психоделично-пространственный эмбиент от трио из Аляски Nommo Ogo.
 ---

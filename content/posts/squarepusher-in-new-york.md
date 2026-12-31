@@ -7,7 +7,6 @@ lang: ru
 url: media/squarepusher-in-new-york.html
 save_as: media/squarepusher-in-new-york.html
 author: Quarck
-wp_id: 1924
 category: Видео
 tags: live
 summary: Daddy is back! Том Дженкинсон выступил с грандиозном шоу в Нью-Йорке. Звучали исключительно треки с нового альбома "Ufabulum", релиз которого назначен на май. Из видео можно понять, что Squarepusher вернулся к корням и снова стал играть брейкор/фангл.

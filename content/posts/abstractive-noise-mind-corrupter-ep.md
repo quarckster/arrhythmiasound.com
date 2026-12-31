@@ -7,7 +7,6 @@ lang: ru
 url: review/abstractive-noise-mind-corrupter-ep.html
 save_as: review/abstractive-noise-mind-corrupter-ep.html
 author: Quarck
-wp_id: 715
 category: Обзоры альбомов
 tags: experimental, idm, nonmusic
 summary: Mind Corrupter – это один из тех релизов, который ну просто не может оставить равнодушным после себя слушателя: либо вы в восторге, либо вы плюютесь и жалеете, что вообще потратили время на эту гадость. Я отношу себя к первой категории, эти три композиции зацепили меня практически с первых секунд. Название ипишки весьма точно отображает суть…

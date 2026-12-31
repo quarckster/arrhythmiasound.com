@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2008.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2008.html
 author: Quarck
-wp_id: 1116
 category: Подкасты
 summary: Не знаю почему, но этот микс получился мрачноватым, что однако не делает его хуже. В 2008 году в мой личный топ попадают сразу несколько дебютных пластинок: среди них DNN, HPC, Subheim, Integral и Blackfilm. Обратите внимание на то, что двое из этих проектов нам подарил американский лейбл Tуmpanik Audio, который громко заявил о себе именно в том году. В общем для меня 2008-ой является в какой-то мере знаковым.
 image: /uploads/The-best-of-2008.jpg

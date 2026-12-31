@@ -7,7 +7,6 @@ lang: ru
 url: review/igorrr-nostril.html
 save_as: review/igorrr-nostril.html
 author: Quarck
-wp_id: 1057
 category: Обзоры альбомов
 tags: baroquecore, breakcore
 summary: В 2008 году немало голов «по взрывалось» после прослушивания самиздатовского альбома «Moisissure» от никому неизвестного французского проекта Igorrr . Спустя два года приходит признание: На Impulsive Art переиздают на виниле первые две пластинки, Aentitainment выпускают 12 дюймовку Baroquecore EP , и, наконец, не где-нибудь а на Ad Noi seam выходит новое творение Готье Серре (Gautier…

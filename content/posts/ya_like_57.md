@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_57.html
 save_as: podcast/i_like/ya_like_57.html
 author: no8ectu
-wp_id: 6067
 category: Я_like
 tags: ambient, idm
 summary: Я_like_57 стартует с отрывка живого выступления Arovane ; юный музыкант с окраин Diagram Of Suburban Chaos , с единственным альбомом дебютом; сплит двух мастодонтов Ryuichi Sakamoto + Taylor Deupree ; EX участник дуэта The Orb, музыкальный инженер Endy Falconer ; подготовленная музыка от подготовленного пианиста, играющего на подготовленном фортепиано - Hauschka ; и невероятно красивый…

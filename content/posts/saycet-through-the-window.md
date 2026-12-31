@@ -7,7 +7,6 @@ lang: ru
 url: review/saycet-through-the-window.html
 save_as: review/saycet-through-the-window.html
 author: Quarck
-wp_id: 988
 category: Обзоры альбомов
 tags: female vocal, idm, indietronica
 summary: Сладкие женские голоса – это моё guilty pleasure, однако Saycet берёт не только этим. Сладковатая музыка, находящаяся где-то на стыке idm и индитроники в сопровождении красивого женского вокала, даёт практически стопроцентное попадание. Поначалу Saycet был сольным проектом молодого французского музыканта Пьера Лефевра (Pierre Lefeuvre), позже к нему присоединилась обладательница прекрасного голоса Фоен Сомсават (Phoen Somsavath),…

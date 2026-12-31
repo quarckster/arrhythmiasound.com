@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2020-mesta-67-100-pereizdaniya.html
 save_as: review/luchshee-v-2020-mesta-67-100-pereizdaniya.html
 author: Ник Завриев
-wp_id: 6630
 category: Обзоры альбомов
 tags: best2020, idm, ambient, techno, indie, shoegaze, reissue, ambient-techno, electronic, experimental, space, berlin.school
 summary: Нижняя часть сотни, как обычно, самая разнообразная – тут есть и поп-альбомы, и наоборот какие-то слишком экспериментальные записи чтобы слушать их десятками раз. Есть и некоторое количество новых имен, и несколько пластинок российских исполнителей.

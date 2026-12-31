@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-13.html
 save_as: podcast/arrhythmia-podcast-13.html
 author: Quarck
-wp_id: 1029
 category: Подкасты
 summary: Наконец-то новый выпуск!
 image: /uploads/aslogo-square.jpg

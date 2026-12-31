@@ -7,7 +7,6 @@ lang: ru
 url: review/organickloud-luchshie-al-bomy-2012-mesta-21-44.html
 save_as: review/organickloud-luchshie-al-bomy-2012-mesta-21-44.html
 author: Ник Завриев
-wp_id: 4241
 category: Обзоры альбомов
 tags: ambient, best2012, breaks, downtempo, dreampop, electronic, idm, space, shoegaze
 summary: На позициях с 21-й по 44-ю чуть меньше (но попрежнему много) эмбиента и ретро-электроники, зато есть танцульки, дрим-поп и даже пост-дабстеп.

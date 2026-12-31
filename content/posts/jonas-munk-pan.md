@@ -7,7 +7,6 @@ lang: ru
 url: review/jonas-munk-pan.html
 save_as: review/jonas-munk-pan.html
 author: Ник Завриев
-wp_id: 2355
 category: Обзоры альбомов
 tags: electronic, ambient, space, krautrock
 summary: Изменив звучание в сторону электроники семидесятых, Йонас Мюнк записал один из лучших альбомов в карьере.

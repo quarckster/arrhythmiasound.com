@@ -7,7 +7,6 @@ lang: ru
 url: review/sabi-glued-on-thin-memories.html
 save_as: review/sabi-glued-on-thin-memories.html
 author: Quarck
-wp_id: 954
 category: Обзоры альбомов
 tags: idm, ambient
 summary: Японско-британский музыкант и дизайнер Таро Питер Литтл (Taro Peter Little) на idm сцене уже почти десять лет: выпустил несколько ипишек, появлялся на различных сборниках, работал совместно с другими артистами, но вот как-то до сольного полноформатного альбома дело не доходило. Его первая пластинка «Glued On Thin Memories» оказалась эдакой квинтэссенцией его творческой деятельности. Звучание варьируется в…

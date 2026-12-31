@@ -7,7 +7,6 @@ lang: ru
 url: review/occam-my-rorschach.html
 save_as: review/occam-my-rorschach.html
 author: Quarck
-wp_id: 1618
 category: Обзоры альбомов
 tags: trip hop, dub, jazzy
 summary: Под псевдонимом Occam скрывается венгерский музыкант Tibor Lázár . Весьма известный и титулованный, между прочим, у себя на родине. В течение 20 лет он выступал совместно с различными коллективами, в том числе и с небезызвестным Yonderboi . И вот в ноябре 2011 года выходит его сольный альбом на собственном лейбле Pimodan . Ну может и…

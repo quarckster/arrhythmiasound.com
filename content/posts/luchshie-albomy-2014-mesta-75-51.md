@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshie-albomy-2014-mesta-75-51.html
 save_as: review/luchshie-albomy-2014-mesta-75-51.html
 author: Ник Завриев
-wp_id: 6141
 category: Обзоры альбомов
 tags: ambient, best2014, dark ambient, dubtechno, electronic, experimental, folktronica, idm, space, techno, post-rock, krautrock
 summary: В первой части списка лучших альбомов 2014 много гитарных пластинок, чуточку попсы и уравновешивающей её всяческой дискомфотной музыки не для ежедневного прослушивания.

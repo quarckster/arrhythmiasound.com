@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2013-korotkie-relizy.html
 save_as: review/luchshee-v-2013-korotkie-relizy.html
 author: Ник Завриев
-wp_id: 5960
 category: Обзоры альбомов
 tags: best2013, acid, ambient, electronic, experimental, idm, modern classical, space
 summary: Традиционное новогоднее развлекалово - подведение музыкальных итогов, как обычно, начинается с топ-десятки лучших синглов и ЕР.

@@ -7,7 +7,6 @@ lang: ru
 url: interview/infinite-scale.html
 save_as: interview/infinite-scale.html
 author: Quarck
-wp_id: 92
 category: Интервью
 summary: В феврале выходит новый альбом одного из моих любимчиков Infinite Scale. Он называется Ad Infinitum. По этому случаю я хотел бы поделиться информацией об этом замечательном музыканте. Его настоящее имя Harmi Palda. Ниженаписанное — это перевод с официального сайта плюс моё небольшое интервью с ним. Известность Infinite Scale принес трек "Ecoshock" в 1997 году, в…
 image: /uploads/infinte-scale.jpg

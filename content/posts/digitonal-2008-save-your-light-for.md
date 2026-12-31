@@ -7,7 +7,6 @@ lang: ru
 url: review/digitonal-2008-save-your-light-for.html
 save_as: review/digitonal-2008-save-your-light-for.html
 author: Quarck
-wp_id: 87
 category: Обзоры альбомов
 tags: modern classical, idm
 summary: Будь у меня в руках небесный шёлк, Расшитый светом солнца и луны, Прозрачный, тусклый или тёмный шёлк Беззвёздной ночи, солнца и луны, Я шёлк бы расстилал у ног твоих. Но беден я, храню я лишь мечты. Я расстелил мечты у ног твоих. Ступай легко, ведь то — мои мечты William Butler Yeats Наконец-то долгожданный лонгплей…

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2006.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2006.html
 author: Quarck
-wp_id: 1103
 category: Подкасты
 summary: А мы всё ближе и ближе подбираемся к 2010 году. В 2006 нас порадовали Thom Yorke из Radiohead, Maps And Diagrams, Wisp, Plaid, а также другие известные и не очень музыканты.
 image: /uploads/The-best-of-2006.jpg

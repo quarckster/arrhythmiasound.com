@@ -7,7 +7,6 @@ lang: ru
 url: review/tycho-dive.html
 save_as: review/tycho-dive.html
 author: Quarck
-wp_id: 1507
 category: Обзоры альбомов
 tags: idm, downtempo
 summary: Слава к Tycho пришла ещё со времён “Past In Prologue” , вышедшем на легендарном Merck в 2006 году. В итоге к моменту выхода “Dive” , имея за плечами лишь один альбом, этот калифорнийский продюсер набрал более 4 миллионов прослушиваний на last.fm Честно говоря для меня это удивительный результат. Да “Past In Prologue” хорош, но неужели…

@@ -6,7 +6,6 @@ lang: ru
 url: news/sending-orbs-awakening-again.html
 save_as: news/sending-orbs-awakening-again.html
 author: Quarck
-wp_id: 3346
 category: Новости
 summary: Один из самых любимых моих лейблов, Sending Orbs, вновь подал признаки жизни. Анонсирован новый релиз! Им станет совместный альбом Secede и Kettel под названием "When Can". Ниже представлен микс из треков и звуков, которые вдохновляли музыкантов на создание альбома.
 image: /uploads/whencan_front_temp.jpg

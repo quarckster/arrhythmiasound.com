@@ -7,7 +7,6 @@ lang: ru
 url: reports/daylight-music-union-chapel-london.html
 save_as: reports/daylight-music-union-chapel-london.html
 author: Ник Завриев
-wp_id: 3780
 category: Репортажи
 tags: live, indietronica, indie, modern classical, folk, folktronica
 summary: Лондонская Union Chapel (действующая церковь в лондонском Ислингтоне) – одна из самых необычных концертных площадок, где доводилось бывать. Сегодня тут играют современную классику, неофолк и индитронику.

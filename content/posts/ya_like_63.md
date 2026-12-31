@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_63.html
 save_as: podcast/ya_like_63.html
 author: no8ectu
-wp_id: 6365
 category: Подкасты
 tags: idm, ambient, electronic
 summary: Я_like_63 открывает трек от Mick Chillage - «звучание космических стартов», любопытные и редкие ритмы от James Bernard , оживший ветеран IDM-сцены лейбл Neo Ouija и чудесное от Metamatics , заполярные заметки от прослушивания последнего в эмбиент-трилогии альбома Ambidextrous , эмоциональная электроника от aAirial , любопытный Csum и солнечный Техас в музыке PBS'73 , а также…

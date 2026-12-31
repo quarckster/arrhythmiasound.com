@@ -7,7 +7,6 @@ lang: ru
 url: podcast/ya_like_52.html
 save_as: podcast/ya_like_52.html
 author: no8ectu
-wp_id: 5463
 category: Подкасты
 tags: idm, ambient, artcore
 summary: Я_like_52 окружит вас веществом, что называется Grey Area ; подробно расскажет о музыканте XI ZHUANG и его отце; граница снов от испанца Oscar Mulero ; невероятно красивый и юный Ocoeur ; путешествие сквозь глубины собственного сознания под руку с немцем M-Sphere ; ambient фон с канувшим в лету проектом Omega ; интеллигентные artcore ритмы c…

@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_44.html
 save_as: podcast/i_like/ya_like_44.html
 author: no8ectu
-wp_id: 3693
 category: Я_like
 tags: ambient, experimental, idm
 summary: Я_like_44 начнется с шепчущего ambient Spice Barons ; таинственный experimental от dooQ ; звуковое сопровождение скитальца, что ходит по затерянным в пустошах деревушках, меряя шагами выжженную радиацией землю от Mark Morgan , композитора "Fallout"; live от Autechre , с кусочками из «Incunabula» и «Amber»; чувственная музыка ночи и переживаний от Xeltrei ; новости о Voyager…

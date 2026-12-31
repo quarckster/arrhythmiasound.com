@@ -7,7 +7,6 @@ lang: ru
 url: tracks/ulrich-schnauss-eg320.html
 save_as: tracks/ulrich-schnauss-eg320.html
 author: Quarck
-wp_id: 3161
 category: Треки
 tags: downtempo, jungle
 summary: Ульрих Шнаусс (Ulrich Schnauss) сделал микс для Electronic Groove : Треклист: Various productions - moving on (various productions) Submerse - they always come back (apollo) Asc & synkro: borderline (auxiliary) Mr sizef - skies kindness happiness (respect) Blocks & escher: shiver (narratives) Synkro: knowledge (apollo) Swothirds & badapple feat. veela: sense of being (med school)…

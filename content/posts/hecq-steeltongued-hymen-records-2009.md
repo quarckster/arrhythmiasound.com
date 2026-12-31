@@ -7,7 +7,6 @@ lang: ru
 url: review/hecq-steeltongued-hymen-records-2009.html
 save_as: review/hecq-steeltongued-hymen-records-2009.html
 author: Quarck
-wp_id: 129
 category: Обзоры альбомов
 tags: breakcore, experimental, hip hop, ambient, idm
 summary: Бен Лукас Бойсен (Ben Lukas Boysen) известный также как Hecq – это один из моих самых любимых артистов немецкого столпа электронной музыки Hymen Records. В его музыке непостижимым для меня образом сливаются воедино роботизированные, механистичные ритмы с неповторимыми по красоте эбиентными покровами. Так было в альбомах "Bad Karma", "0000" и "Night Falls". Первые работы "A…

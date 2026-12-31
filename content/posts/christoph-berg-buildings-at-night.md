@@ -6,7 +6,6 @@ lang: ru
 url: tracks/christoph-berg-buildings-at-night.html
 save_as: tracks/christoph-berg-buildings-at-night.html
 author: Quarck
-wp_id: 3896
 category: Треки
 tags: modern classical
 summary: Кристоф Берг (Field Rotation) представляет новый альбом "Paraphrases", который является логическим продолжением "Acoustic Tales" и "And Tomorrow I Will Sleep". Релиз назначен на 30 ноября.

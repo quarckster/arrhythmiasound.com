@@ -6,7 +6,6 @@ lang: ru
 url: news/midimode-spaceability-release.html
 save_as: news/midimode-spaceability-release.html
 author: Quarck
-wp_id: 5932
 category: Новости
 summary: У замечательного дуэта Midimode сегодня знаменательный день. Их альбом "Spaceability", который вышел ограниченным тиражом на виниле, теперь доступен в цифровом виде на лейбле Enpeg (саблейбл n5MD). Команда Аритмии поздравляет ребят с релизом.
 image: /uploads/folder3.jpg

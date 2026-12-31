@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_59.html
 save_as: podcast/ya_like_59.html
 author: no8ectu
-wp_id: 6126
 category: Подкасты
 summary: Я_like_59 расскажет о теплом дыхании от мастеров холодного звучания Pjusk , паташник от Derek Carr , композиции мечты от Lys , приятная мелодика в грубом окаймлении от Sons Of Melancholia , такой разносторонний Bedouin Ascent , привет от любителя триллеров и ужасов Johnny Yesterday , и летающее пианино от Aphex Twin .
 image: /uploads/cover_autumn4.jpg

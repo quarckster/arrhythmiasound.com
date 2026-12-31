@@ -7,7 +7,6 @@ lang: en
 url: en/interview/toytronic.html
 save_as: en/interview/toytronic.html
 author: Quarck
-wp_id: 106
 category: Интервью
 summary: After a four-year break on Toytronic, at last, there is a new album. If not a secret, explain, what has caused the long silence? The label and Music stopped making me smile, I could put it down to a few things but mainly it comes down to the fact that I prefer to deal with…
 image: /uploads/toytronic.jpg

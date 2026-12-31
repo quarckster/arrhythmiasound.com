@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_51.html
 save_as: podcast/ya_like_51.html
 author: no8ectu
-wp_id: 5357
 category: Подкасты
 summary: Я_like_51 расскажет о малоизвестном проекте Романа Флюгеля Sensorama ; в память об отчиме, трек с нового альбома Valance Drakes ; "высококлассный евро idm" от Randomajestiq ; один из неизданных треков James Bernard ; словно из космических просторов spaceship Polestar ; отрывок из выступления Ae славянского разлива Fizzarum ; юный, и безумного что-то напоминающий, Foreu .
 image: /uploads/cover_spring1.jpg

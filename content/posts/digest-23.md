@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-23.html
 save_as: news/digest-23.html
 author: Quarck
-wp_id: 5477
 category: Новости
 summary: 2methylBulbe1ol - Orb (artwork by Shift) Quejournal показали , что произошло 27 мая на озере Долорес. Skytree собирает деньги на indiegogo для своего следующего альбома. Библиотека конгресса США делится своим опытом по очистке виниловых записей вплоть до состава моющих средств. Репортаж XLR8R с фестиваля Movement в Детройте. И ещё фотки . А тут рекап с Primavera. Интервью с Кристофом Бергом ( Field Rotation ) на headphonecommute.com. Свежее интервью с Plaid . 10 лучших музыкальных блогов на Tumblr по версии radarmusic.com.au.
 image: /uploads/shift.jpg

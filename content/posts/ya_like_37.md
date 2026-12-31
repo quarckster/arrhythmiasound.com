@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_37.html
 save_as: podcast/i_like/ya_like_37.html
 author: no8ectu
-wp_id: 2591
 category: Я_like
 tags: ambient, ambient-techno, electro
 summary: buying glasses online Я_like_37 расскажет об отцах кибернетической музыки Kraftwerk ; не всем знакомый и неизданный трек от Boards of Canada , с сессии у John Peel; щекочущий уши ambient от Terre Thaemlitz ; невероятно красивая и окаймленная ambienttechno композиция от Sun Electric ; и завершающий electro трек от проекта Apranet из Детройта, родины RoboCop’a.…

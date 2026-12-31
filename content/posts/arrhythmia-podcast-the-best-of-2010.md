@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2010.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2010.html
 author: Quarck
-wp_id: 1161
 category: Подкасты
 summary: Ну вот и настало время для микса The Best 2010.
 image: /uploads/The-best-of-2010.jpg

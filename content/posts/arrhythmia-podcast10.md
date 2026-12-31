@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast10.html
 save_as: podcast/arrhythmia-podcast10.html
 author: Quarck
-wp_id: 818
 category: Подкасты
 summary: Наконец-то десятый выпуск увидел свет! Прошло три месяца со времени последнего выхода в эфир :) Извините, что заставил так долго ждать.
 image: /uploads/aslogo-square.jpg

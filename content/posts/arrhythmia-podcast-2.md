@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-2.html
 save_as: podcast/arrhythmia-podcast-2.html
 author: Quarck
-wp_id: 107
 category: Подкасты
 summary: Настало время для очередного подкаста Arrhythmia Sound. Вы этом выпуске вы услышите следующие треки: Yagya - Rigning ?tta; Danieto - Ocaso Desierto; Yasume - 2112 Crescent Nights; Bitcrush - Drop Entitled; Cкачать в: aac (~96 kbps, 14.46 MB), ogg (~96 kbps, 15.95 MB) и mp3 (128 kbps, 19.30 MB). Жду ваших отзывов.
 ---

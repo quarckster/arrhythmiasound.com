@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2017-albomy-mesta-67-100.html
 save_as: review/luchshee-v-2017-albomy-mesta-67-100.html
 author: Ник Завриев
-wp_id: 6443
 category: Обзоры альбомов
 tags: acid, ambient, best2017, breaks, idm, electronic, experimental, indie, techno, space
 summary: Не то, чтобы модная электроника вроде клиентов лейбла Pan совсем не радовала, но уж больно много выходило пластинок, которые увлекали и радовали куда сильнее. Так что субъективная сотня в очередной раз не отражает ничего, кроме моих вкусов.

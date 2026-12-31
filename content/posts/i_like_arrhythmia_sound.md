@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like_arrhythmia_sound.html
 save_as: podcast/i_like_arrhythmia_sound.html
 author: no8ectu
-wp_id: 4118
 category: Подкасты
 summary: Интервью Дмитрием Мишаровым, он же Quarсk, редактором и главным действующим лицом вебзина об электронной музыке Arrhythmia Sound. Дима расскажет много интересного о своей деятельности, о своих музыкальных предпочтениях, о развитии сайта, почему на аритмии нет рекламы, о концертном голоде и как он видит развитие сайта.
 image: /uploads/i_like_arrhythmia_sound.jpg

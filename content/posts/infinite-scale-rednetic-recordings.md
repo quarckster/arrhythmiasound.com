@@ -7,7 +7,6 @@ lang: ru
 url: interview/infinite-scale-rednetic-recordings.html
 save_as: interview/infinite-scale-rednetic-recordings.html
 author: Quarck
-wp_id: 108
 category: Интервью
 summary: В этом видео музыкант рассказывает о своём сингле Knock Twice, который увидел свет 24 февраля 2009 года. Хочу выразить свою благодарность Майку с Headphonecommute.com за предоставленный текст и Mraky за помощь в переводе. Оригинал можно посмотреть на сайте Rednetic Recordings
 ---

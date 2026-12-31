@@ -7,7 +7,6 @@ lang: ru
 url: misc/tympanikaudiocom.html
 save_as: misc/tympanikaudiocom.html
 author: Quarck
-wp_id: 103
 category: Разное
 summary: Пол Нильсен опубликовал моё с ним интервью на официальном сайте Tympanik Audio. Кому интересно здесь находится английский вариант.
 ---

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2000.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2000.html
 author: Quarck
-wp_id: 1065
 category: Подкасты
 summary: Первый микс из серии The Best Of 2000-2010.
 image: /uploads/The-best-of-2000.jpg

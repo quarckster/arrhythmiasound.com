@@ -7,7 +7,6 @@ lang: ru
 url: misc/obnovlenie-shablona.html
 save_as: misc/obnovlenie-shablona.html
 author: Quarck
-wp_id: 1750
 category: Разное
 summary: С тех пор как Arrhythmia Sound переехал на Wordpress, единственной темой оформления была бесплатная версия Arthemia. Спустя два года я наконец решил перейти на премиум-шаблон Arthemia Premium . Как вы можете заметить кардинальных отличий нет. Избранные посты теперь сами пролистываются, cнизу, ближе к "подвалу", появились разделы "Случайные посты" и "Свежее видео". Основная лента разбита на…
 ---

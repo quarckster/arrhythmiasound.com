@@ -7,7 +7,6 @@ lang: ru
 url: review/skytree-hyphae-boltfish-recordings-2010.html
 save_as: review/skytree-hyphae-boltfish-recordings-2010.html
 author: Quarck
-wp_id: 1001
 category: Обзоры альбомов
 tags: idm, folktronica
 summary: Ещё один дебют на Boltfish Recordings . На сей раз это проект американца Эвана Снайдера (Evan Snyder) Skytree с альбомом «Hyphae» . Он начал писать музыку ещё с пятнадцати лет, когда ему в руки попал старенький магнитофон. Название проекта Skytree образовалось практически случайно, оно олицетворяет связь старого с новым, чего-то пустившего корни в земле и…

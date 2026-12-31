@@ -7,7 +7,6 @@ lang: ru
 url: review/ochre-national-ignition.html
 save_as: review/ochre-national-ignition.html
 author: Ник Завриев
-wp_id: 4408
 category: Обзоры альбомов
 tags: idm
 summary: Если на «Like Dust Of The Balance» присутствовал заметный флирт с индитроникой, то здесь Лири движется в строго противоположном направлении – к электронному звуку и более чётким танцевальным ритмам.

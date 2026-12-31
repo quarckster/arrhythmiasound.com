@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-15.html
 save_as: podcast/arrhythmia-podcast-15.html
 author: Quarck
-wp_id: 1372
 category: Подкасты
 summary: Diaphane, DNN, Mobthrow, Einoma, Ian Boddy&Parallel Worlds, Dirk Geiger, Biotron Shelf, Infinite Scale, Subheim, Klatu, Ochre, Plaid.
 image: /uploads/collage.jpg

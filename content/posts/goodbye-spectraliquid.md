@@ -6,7 +6,6 @@ lang: ru
 url: news/goodbye-spectraliquid.html
 save_as: news/goodbye-spectraliquid.html
 author: Quarck
-wp_id: 949
 category: Новости
 summary: Сегодня один очень хороший и многообещающий лейбл Spectraliquid объявил о прекращении своей деятельности. На это решение повлияли экономический кризис в Греции и некоторые другие причины, которые нет смысла объяснять, как было написано в официальном объявлении. Это лейбл открыл нам такие новые имена как Blackfilm, Mobthrow, Access To Arasaka, A Wake A Week, Poordream.
 image: /uploads/spectraliquid.jpg

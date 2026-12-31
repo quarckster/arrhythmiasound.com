@@ -6,7 +6,6 @@ lang: ru
 url: review/10-zamechatelnyh-plastinok-kotorye-ne-stoyat-pochti-nichego.html
 save_as: review/10-zamechatelnyh-plastinok-kotorye-ne-stoyat-pochti-nichego.html
 author: Ник Завриев
-wp_id: 6108
 category: Обзоры альбомов
 tags: ambient, ambient-techno, downtempo, idm, oldschool
 summary: С точки зрения обычного меломана, а не профессионального коллекционера, цены на пластинки – вещь довольно странная. Если за ранний релиз Autechre в каком-нибудь редком исполнении могут запросить несколько сот евро, то какие-то другие, ничуть не менее интересные в музыкальном отношении пластинки, можно купить примерно по цене пирожка с капустой.

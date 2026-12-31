@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-48-spring-is-coming.html
 save_as: podcast/grani-podcast/grani-radioshow-48-spring-is-coming.html
 author: grani
-wp_id: 5326
 category: Радиошоу "Грани"
 tags: idm, ambient, modern classical, progressive house
 summary: Приветствуем посетителей Arrhythmia Sound! Этот выпуск посвящен весне, которая, наконец-то, пришла.

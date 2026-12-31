@@ -6,7 +6,6 @@ lang: ru
 url: podcast/i_like/ya_like_vol_49.html
 save_as: podcast/i_like/ya_like_vol_49.html
 author: no8ectu
-wp_id: 4373
 category: Я_like
 summary: Я_like_49 предлагает вашему вниманию классику Orb ; схожесть с законодателем жанра в композиции от Cylob ; отличное techno от Robert Leiner; что такое nightshift TV program «Space Night» в точке обзора от Jean F. Cochois , ambienttechno от Adham Shaikh , олсульный Mick Chillage ; post Ae в творчестве бристольца Vaetxh .
 ---

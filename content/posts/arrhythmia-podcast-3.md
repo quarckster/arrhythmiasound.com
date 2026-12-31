@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-3.html
 save_as: podcast/arrhythmia-podcast-3.html
 author: Quarck
-wp_id: 117
 category: Подкасты
 summary: Новый выпуск подкаста Arrhythmia Sound, т.к. обзоров было мало, поэтому я включил некоторые дополнительные треки: Bola - Surge2(Octagon); Geomatic - Dark Technology Ghost; Mimetic Desire - Quimera; Stendeck - Something Special Is Going To Happen; Stendeck - Like Falling Crystals; Mobthrow - Breakstar; Point 7 - Hacker IP; Infinite Scale - Cells; Cкачать в: aac…
 ---

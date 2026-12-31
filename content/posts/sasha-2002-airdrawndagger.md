@@ -7,7 +7,6 @@ lang: ru
 url: review/sasha-2002-airdrawndagger.html
 save_as: review/sasha-2002-airdrawndagger.html
 author: Quarck
-wp_id: 82
 category: Обзоры альбомов
 tags: breaks, ambient
 summary: Будучи именитым диджеем, Alexander Coe не остановился на достигнутом и в 2002 году выпускает этот замечательный альбом, как-будто на него озарение какое-то снизошло. Я не поклонник творчества диджея Саши, но вот Airdrawndagger произвёл на меня впечатление и до сих пор производит. Breaks и ambient очень интересно здесь переплетаются, каждый трек пронизан необычайной атмосферностью. Вообще слушается…

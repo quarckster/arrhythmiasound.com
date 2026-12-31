@@ -6,7 +6,6 @@ lang: en
 url: en/interview/stormloop.html
 save_as: en/interview/stormloop.html
 author: no8ectu
-wp_id: 5858
 category: Интервью
 summary: Please tell us about yourself, who you are and how you live. What do you do in your free music creation time? Hi im Kev Spence from leeds England thats makes ambient electronic music under the name Stormloop i think its dutch for rush? it has a few meanings for me, as im a longtime…
 image: /uploads/538718_10150698567455678_452503014_n.jpg

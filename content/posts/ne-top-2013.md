@@ -7,7 +7,6 @@ lang: ru
 url: misc/ne-top-2013.html
 save_as: misc/ne-top-2013.html
 author: Quarck
-wp_id: 5955
 category: Разное
 tags: best2013
 summary: Ну что друзья, хотя от меня и долго ничего не было слышно, свой список лучших альбомов я всё-таки выложу. Мест никаких не будет, просто расположу по алфавиту.

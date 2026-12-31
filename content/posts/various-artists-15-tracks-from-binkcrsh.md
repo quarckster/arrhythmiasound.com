@@ -7,7 +7,6 @@ lang: ru
 url: review/various-artists-15-tracks-from-binkcrsh.html
 save_as: review/various-artists-15-tracks-from-binkcrsh.html
 author: Quarck
-wp_id: 136
 category: Обзоры альбомов
 tags: breakcore, chiptune, idm
 summary: Весьма интересный коктейль предлагает любителям всяческих экспериментов лейбл Binkcrsh. Вообще этот лейбл в основном специализируется на цифровых релизах, но иногда выпускает кое-что на физических носителях, в частности именно на Binkcrsh вышел CDr "Golden Pines" от Hecq, один из моих любимых альбомов Бена Бойсена. В компиляции "15 Tracks From Binkcrsh" собраны отнюдь не пятнадцать треков, как…

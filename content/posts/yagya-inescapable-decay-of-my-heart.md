@@ -7,7 +7,6 @@ lang: ru
 url: review/yagya-inescapable-decay-of-my-heart.html
 save_as: review/yagya-inescapable-decay-of-my-heart.html
 author: Quarck
-wp_id: 3225
 category: Обзоры альбомов
 tags: dubtechno, pop
 summary: Объясните мне откуда в таком маленьком островном государстве столько талантливых музыкальных проектов? Sigur Rós , múm , Ólafur Arnalds , Jóhann Jóhannsson , Bjork , Gus Gus - это только первые имена, которые пришли мне на ум. К этой когорте я бы смело приставил и Yagya . Этот исландец с 2002 года очаровывает наши меломанские…

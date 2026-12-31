@@ -7,7 +7,6 @@ lang: ru
 url: news/dnn-when-things-stop-to-move-anounce.html
 save_as: news/dnn-when-things-stop-to-move-anounce.html
 author: Quarck
-wp_id: 1257
 category: Новости
 summary: Один из участников Atmogat Дэнни Пруссайт (Danny Prusseit), он же DNN, возвращается с новым альбом под названием When Things Stop To Move. Прошлый релиз 2008 года оставил после себя очень хорошие впечатления. Дата выпуска запланирована на июль 2011 года. Ждём с нетерпением, судя по превью это мастхэв года.
 image: /uploads/DNN-When-Things-Stop-To-Move.jpg

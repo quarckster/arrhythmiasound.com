@@ -7,7 +7,6 @@ lang: en
 url: en/podcast/i_like/ya_like_42.html
 save_as: en/podcast/i_like/ya_like_42.html
 author: no8ectu
-wp_id: 3602
 category: Я_like
 tags: idm, glitch, ambient
 summary: В Я_like_42 слушатели узнают о связи Console и Björk ; beauty, но практически obscurity October Man ; искренние idm объятья от Bauri ; о, скорее всего, любимой марки вина Robert Henke ; mellow glitch от Xela и ambient измерения от Loess . cell phone spying software zp8497586rq

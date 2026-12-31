@@ -6,7 +6,6 @@ lang: ru
 url: review/varathane-ruddy-brown-primer-hydrant-records-1998.html
 save_as: review/varathane-ruddy-brown-primer-hydrant-records-1998.html
 author: no8ectu
-wp_id: 4661
 category: Обзоры альбомов
 tags: idm
 summary: Эта работа заинтересовала меня по нескольким причинам. Во-первых, это нью-йоркский лейбл Hydrant Records , выпускавший музыку на рубеже тысячелетий, а это пиковое время, для так называемой, второй волны IDM. И электроника этого периода самая понятная, читай, мелодичная. Вспомним лейблы Neo Ouija, Toytronic, Expanding. Во-вторых, на этом же лейбле состоялся любопытный дебют американца Proem с альбомом…

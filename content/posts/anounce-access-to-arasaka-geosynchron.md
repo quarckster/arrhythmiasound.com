@@ -6,7 +6,6 @@ lang: ru
 url: news/anounce-access-to-arasaka-geosynchron.html
 save_as: news/anounce-access-to-arasaka-geosynchron.html
 author: Quarck
-wp_id: 1523
 category: Новости
 tags: idm, ambient, cyberpunk
 summary: Новый альбом от Access To Arasaka

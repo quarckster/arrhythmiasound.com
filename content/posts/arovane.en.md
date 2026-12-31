@@ -7,7 +7,6 @@ lang: en
 url: en/interview/arovane.html
 save_as: en/interview/arovane.html
 author: no8ectu
-wp_id: 5185
 category: Интервью
 summary: Hello, Uve. Thank you for your agreement to give the interview. You haven't been noticed on the musical stage for a 9 years. Can you tell us. what you've been doing for all this time? I spent my time traveling on my motorbike to visit the south of france and traveling trough parts of germany.…
 image: /uploads/Arovane_bg.jpg

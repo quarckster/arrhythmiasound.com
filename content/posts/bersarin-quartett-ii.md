@@ -7,7 +7,6 @@ lang: ru
 url: news/bersarin-quartett-ii.html
 save_as: news/bersarin-quartett-ii.html
 author: Quarck
-wp_id: 1898
 category: Новости
 summary: Томаса Бюкера мы помним по замечательному альбому Bersarin Quartett в 2008 году. После превращения в 2011 году Bersarin Quartett в трио и череды успешных выступлений настало время для новых музыкальных откровений. 20 апреля на Denovali Records выходит вторая пластинка проекта.
 image: /uploads/Bersarin-Quartett-II.jpeg

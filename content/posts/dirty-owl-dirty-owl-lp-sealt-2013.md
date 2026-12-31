@@ -7,7 +7,6 @@ lang: ru
 url: review/dirty-owl-dirty-owl-lp-sealt-2013.html
 save_as: review/dirty-owl-dirty-owl-lp-sealt-2013.html
 author: Ник Завриев
-wp_id: 4997
 category: Обзоры альбомов
 tags: idm, electro, techno, acid
 summary: Среди нынешних ориентиров Александра Ананьева классическое детройтское техно, «дрексианское» электро и интеллигентные танцы в духе Orbital. По звучанию «Dirty Owl LP» это пластинка очень синтезаторная, аналоговая.

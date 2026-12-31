@@ -7,7 +7,6 @@ lang: ru
 url: news/swarms-low-sun-ep.html
 save_as: news/swarms-low-sun-ep.html
 author: Quarck
-wp_id: 2127
 category: Новости
 tags: dubstep, uk garage
 summary: Новинка от Swarms . Британское трио выпустило ипишку под названием "Low Sun" . Релиз доступен только в цифровом виде на bandcamp

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-51-out-of-the-woods.html
 save_as: podcast/grani-podcast/grani-radioshow-51-out-of-the-woods.html
 author: grani
-wp_id: 5353
 category: Радиошоу "Грани"
 tags: Tech House, Minimal, Grani Radioshow, progressive house, downtempo
 summary: На этой неделе нам кое-что припекло (если кому интересно - макушку солнцем) и мы решили немного ускориться (spoiler) и сделать новый выпуск сразу на следующее (то есть уже на это) воскресенье. Cюрприз, сюрприз, сюрприз. ps: весна идёт, весне дорогу

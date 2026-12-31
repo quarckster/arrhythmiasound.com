@@ -7,7 +7,6 @@ lang: ru
 url: misc/foobar2000-review.html
 save_as: misc/foobar2000-review.html
 author: Quarck
-wp_id: 881
 category: Разное
 summary: Нa lifehacker.ru опубликовали мою статью о замечательном плеере foobar2000.
 image: /uploads/foobar_logo.png

@@ -7,7 +7,6 @@ lang: ru
 url: tracks/lights-out-asia-ghost-identifier.html
 save_as: tracks/lights-out-asia-ghost-identifier.html
 author: Quarck
-wp_id: 2012
 category: Треки
 tags: post-rock
 summary: n5md поделились новым треком Lights Out Asia. Наслаждайтесь!

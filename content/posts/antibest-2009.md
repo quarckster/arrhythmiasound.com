@@ -7,7 +7,6 @@ lang: ru
 url: misc/antibest-2009.html
 save_as: misc/antibest-2009.html
 author: Quarck
-wp_id: 777
 category: Разное
 summary: Нам с mraky пришла идея составить эдакий антирейтинг альбомов уходящего года.
 ---

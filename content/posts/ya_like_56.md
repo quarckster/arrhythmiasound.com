@@ -7,7 +7,6 @@ lang: ru
 url: podcast/ya_like_56.html
 save_as: podcast/ya_like_56.html
 author: no8ectu
-wp_id: 5938
 category: Подкасты
 tags: idm, ambient
 summary: В Я_like_56 вы услышите один из любимых треков участника дуэта Alexandroid ; винтажный музей синтезаторов от руководителя лейбла Expending Benge ; дань конкретной эпохе от российского музыканта Nocow ; запоздалые, но осенние впечатления от Field Rotation ; следующий за корнями May And December ; концертная версия композиции от Nils Frahm нового альбома.

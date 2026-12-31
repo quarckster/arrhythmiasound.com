@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-7.html
 save_as: podcast/arrhythmia-podcast-7.html
 author: Quarck
-wp_id: 613
 category: Подкасты
 summary: Уже давно хотел подкаст с этими треками, да вот как-то не получалось. Наконец, я решился, и вот седьмой выпуск представлен вашему вниманию. Это будет что-то такое мрачное, покрытое ореолом мистицизма и тайны, но в то же время драйвовое. Да что я рассказываю, слушайте сами ;)
 image: /uploads/aslogo-square.jpg

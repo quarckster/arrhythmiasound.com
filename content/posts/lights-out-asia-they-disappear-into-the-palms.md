@@ -6,7 +6,6 @@ lang: ru
 url: media/lights-out-asia-they-disappear-into-the-palms.html
 save_as: media/lights-out-asia-they-disappear-into-the-palms.html
 author: Quarck
-wp_id: 1984
 category: Видео
 tags: post-rock
 summary: Официальное видео на трек Lights Out Asia - They Disappear Into The Palms с будущего альбома Hy-Brasil . Дата релиза 5 июня 2012 года.

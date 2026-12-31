@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_47.html
 save_as: podcast/i_like/ya_like_47.html
 author: no8ectu
-wp_id: 4048
 category: Я_like
 tags: idm, ambient
 summary: Первый зимний Я_like_47 гарантированно подарит теплые воспоминания от ремиксов Wisp; прекрасный с первых секунд idm от M-Tec; композиция от дуэта New London School Of Electronics, где один из участников основатель культового Rising High Records; космический ambient с дальних рубежей от Valence; аскетичные и неторопливые Funkstörung; попахивающий кокаином проект Brown от Uwe Schmidt; композиция от µ-Ziq, с 22-х летней выдержкой; и новая, в чем-то экспериментальная, piano зарисовка от Aphex Twin.

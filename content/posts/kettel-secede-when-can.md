@@ -6,7 +6,6 @@ lang: ru
 url: news/kettel-secede-when-can.html
 save_as: news/kettel-secede-when-can.html
 author: Quarck
-wp_id: 3763
 category: Новости
 summary: Дата выхода совместного альбома Secede и Kettel назначена на 26 ноября.
 ---

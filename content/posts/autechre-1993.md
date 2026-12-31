@@ -7,7 +7,6 @@ lang: ru
 url: interview/autechre-1993.html
 save_as: interview/autechre-1993.html
 author: Quarck
-wp_id: 1964
 category: Интервью
 summary: Обнаружил в сети старое интервью Autechre для одного голландского радио датированное аж 1993 годом. Шон и Роб рассказывают о названии своей группы, об электронной музыке того времени, своём оборудовании, о том как повлияли на них Tangerine Dream и Kraftwerk.
 ---

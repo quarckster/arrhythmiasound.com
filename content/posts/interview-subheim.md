@@ -7,7 +7,6 @@ lang: ru
 url: interview/interview-subheim.html
 save_as: interview/interview-subheim.html
 author: Quarck
-wp_id: 1010
 category: Интервью
 summary: Уважаемые читатели, хочу представить вашему вниманию моё интервью с замечательным греческим музыкантом Subheim. Многим он запомнился по альбому "Approach", который вышел на Tympanik Audio в 2008 году. 9 ноября вышла вторая полноформатная работа проекта Subheim "No Land Called Home". Об этом и не только пойдёт речь в интервью.
 image: /uploads/Kostas_1.jpg

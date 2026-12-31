@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-10.html
 save_as: news/digest-10.html
 author: Quarck
-wp_id: 4671
 category: Новости
 summary: Интересное от блогов "Звук вокруг" и Aerialsounds. Анонсы от Bvdub, Lee Norris, Proswell, Ruxpin, Desoltate и Mrs Jynx. Новые треки и сэмплеры от Inifnite Scale, Medkit, Jonas Munk, Machinedrum, Arovane, Helios, Maps And Diagrams. Видео от Crisopa, Yimino, Worm Is Green. Новые релизы от Undermathic, Fume, Karsten Pflum, Autumn Of Communion. И ещё кое-какие новости...
 image: /uploads/melorman-waves.jpg

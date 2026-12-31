@@ -7,7 +7,6 @@ lang: ru
 url: events/wieloryb-sabes.html
 save_as: events/wieloryb-sabes.html
 author: Quarck
-wp_id: 5177
 category: События
 summary: Kirti Promo при поддержке Польского культурного центра представляет. Настоящий подарок ценителям индустриальной сцены. Впервые в Россию приезжают яркие представители легендарных лейблов HANDS и ANT-ZEN , а также резиденты Antyscena - Wieloryb и Sabes . 17 и 18 мая танцполы Москвы и Санкт-Петербурга будут взорваны пронзительной смесью ритмик-нойза, хард-техно и индастриала. Талантливые поляки принимают участие и…
 image: /uploads/WIELORYBSABES.jpg

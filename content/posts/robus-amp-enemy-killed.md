@@ -6,7 +6,6 @@ lang: ru
 url: review/robus-amp-enemy-killed.html
 save_as: review/robus-amp-enemy-killed.html
 author: crypture
-wp_id: 3510
 category: Обзоры альбомов
 tags: glitch, ambient, abstract
 summary: За псевдонимом Robus Amp скрывается весьма интересная личность. Одни, прочитав этот ник, вспомнят забойный Drum and Bass. Другие вспомнят 2 великолепных альбома, изданных совместно с небезызвестным экспериментатором Дмитрием Орловским (csum) на лейбле “Echomania”

@@ -7,7 +7,6 @@ lang: ru
 url: interview/interview-digitonal.html
 save_as: interview/interview-digitonal.html
 author: Quarck
-wp_id: 458
 category: Интервью
 summary: С любезного разрешения Никиты Melomake (ConceptMusic) хочу представить вашему вниманию, уважаемые читатели, интервью с Энди Добсоном (Andy Dobson) из Digitonal, одного из моих любимых проектов в жанре modern classical.
 image: /uploads/digitonalcrossroads.jpg

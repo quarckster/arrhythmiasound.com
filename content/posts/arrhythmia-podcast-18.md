@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-18.html
 save_as: podcast/arrhythmia-podcast-18.html
 author: Quarck
-wp_id: 3239
 category: Подкасты
 tags: dubtechno, idm, ambient, abstract, techno
 summary: В этом выпуске вы услышите треки от Frog Pocket, Ametsub, Repeated Measures, N, Tokee, Kangding Ray, To Travel Without Certain Destination, Absent Without Leave, Funckarma, BT, а также только для читателей Аритмии два трека с нового альбома Yagya

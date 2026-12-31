@@ -7,7 +7,6 @@ lang: ru
 url: news/collaboration-access-to-arasaka-erode-dirk-geiger.html
 save_as: news/collaboration-access-to-arasaka-erode-dirk-geiger.html
 author: Quarck
-wp_id: 1578
 category: Новости
 tags: idm, drum&bass
 summary: Три резидента Tympanik Audio Access To Arasaka, Erode и Dirk Geiger объявили о выпуске их совместного альбома, а также представили трейлер к нему. Дата выхода не уточняется.

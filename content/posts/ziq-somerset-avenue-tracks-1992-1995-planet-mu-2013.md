@@ -7,7 +7,6 @@ lang: ru
 url: review/ziq-somerset-avenue-tracks-1992-1995-planet-mu-2013.html
 save_as: review/ziq-somerset-avenue-tracks-1992-1995-planet-mu-2013.html
 author: Ник Завриев
-wp_id: 4701
 category: Обзоры альбомов
 tags: idm, techno, planet mu, 90s
 summary: В каждом треке с «Somerset Avenue Tracks» молодой Парадинас узнается даже не по трём нотам, а по одному звуку. Искорёженная дисторшеном драм-машина, FM-синтезаторы и оптимистические фанковые мотивы – всё на месте.

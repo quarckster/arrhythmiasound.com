@@ -7,7 +7,6 @@ lang: ru
 url: news/anounce-yagya-inescapable-decay-of-my-heart.html
 save_as: news/anounce-yagya-inescapable-decay-of-my-heart.html
 author: Quarck
-wp_id: 2573
 category: Новости
 summary: Озвучена официальная дата выхода нового альбома от Yagya. Этого исландского продюсера мы помним по шикарным релизам на Sending Orbs и Force Inc. Music Works. Новая работа будет называться Inescapable Decay Of My Heart и выйдет на японском лейбле Kilk Records 2 августа 2012 года. Пока предзаказ доступен только для жителей Японии, но в скором времени к дистрибуции подключится Darla Records, они будут распространять диск на территории США и по всему миру. В полном тексте новости можно послушать отрывки с альбома.
 image: /uploads/Yagya-Inescapable-Decay-Of-My-Heart.jpg

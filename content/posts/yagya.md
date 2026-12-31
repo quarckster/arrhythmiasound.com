@@ -7,7 +7,6 @@ lang: ru
 url: interview/yagya.html
 save_as: interview/yagya.html
 author: Quarck
-wp_id: 3098
 category: Интервью
 summary: Aðalsteinn Guðmundsson более известный как Yagya дал интервью для Аритмии. В нём он рассказывает о новом альбоме, о его инструментальной версии и о своей любви к музыке.
 image: /uploads/yagya2.jpg

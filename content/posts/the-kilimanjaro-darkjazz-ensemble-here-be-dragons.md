@@ -7,7 +7,6 @@ lang: ru
 url: review/the-kilimanjaro-darkjazz-ensemble-here-be-dragons.html
 save_as: review/the-kilimanjaro-darkjazz-ensemble-here-be-dragons.html
 author: Quarck
-wp_id: 757
 category: Обзоры альбомов
 tags: noir, jazzy
 summary: Уже в ипишке "Mutations" было ясно, что The Kilimanjaro Darkjazz Ensemble сделает в этом году нечто интересное, однако их альбом "Herе Be Dragons" просто превзошёл все мои ожидания. Удивительная смесь джаза, стильной электроники и обворожительно-чарующего голоса Шарлоты Сегарры делают этот альбом просто подарком для всех меломанов. При прослушивании мне сразу представляются тёмный бар с густыми…

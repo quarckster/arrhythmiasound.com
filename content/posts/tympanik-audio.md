@@ -7,7 +7,6 @@ lang: ru
 url: interview/tympanik-audio.html
 save_as: interview/tympanik-audio.html
 author: Quarck
-wp_id: 102
 category: Интервью
 summary: Этот молодой американский лейбл наделал много шума за прошедший год на мировой электронной сцене. Хочу представить вашему вниманию моё эксклюзивное интервью с основателем Tympanik Audio Полом Нильсеном (Paul Nielsen) известным также как DJ Synctank. AS: Во-первых, Пол, хочу поприветствовать тебя. Твой лейбл Tympanik Audio за прошедший год выпустил много музыки самого высокого качества. Что по-твоему…
 image: /uploads/tympanikaudio.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: interview/ambidextrous.html
 save_as: interview/ambidextrous.html
 author: Quarck
-wp_id: 3904
 category: Интервью
 summary: Ник говорит о специфике развития независимой сцены России, востребованности и окупаемости экспериментальной музыки в мире и смене схемы взаимоотношений лейблов с музыкантами.
 ---

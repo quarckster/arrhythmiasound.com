@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-45-waiting.html
 save_as: podcast/grani-podcast/grani-radioshow-45-waiting.html
 author: grani
-wp_id: 4589
 category: Радиошоу "Грани"
 tags: ambient, idm
 summary: Все всегда чего-то ждут. Ждут утра, зарплаты, обеда, нового фильма. Я, например, жду снега. Вот. Надо наверно еще что-то написать, а то как-то коротко? Ммм... Хотя никто ведь не читает описание к миксам? Ведь "говорить о музыке, все равно что танцевать об архитектуре". А раз нас никто не читает, а место под текст пропадает почем…

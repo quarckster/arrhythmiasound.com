@@ -7,7 +7,6 @@ lang: ru
 url: tracks/julien-neto-los-cien-enamorados.html
 save_as: tracks/julien-neto-los-cien-enamorados.html
 author: Quarck
-wp_id: 2028
 category: Треки
 tags: ambient
 summary: Один из самых загадочных музыкантов лейбла Type Жульен Нето (Julien Neto) выложил новый трек на Soundcloud.

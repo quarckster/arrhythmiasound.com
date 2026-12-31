@@ -7,7 +7,6 @@ lang: ru
 url: review/infinite_scale-ekko_location.html
 save_as: review/infinite_scale-ekko_location.html
 author: Quarck
-wp_id: 1329
 category: Обзоры альбомов
 tags: idm, techno, acid, ambient
 summary: Обзоры релизов Infinite Scale уже не раз появлялись на страницах Arrhythmia Sound. И в этот раз я не могу обойти стороной новое творение британца Харми Пальда. «Ekko Location» - это второй полноформатный альбом, вышедший спустя два года после дебютного «Ad Infinitum».

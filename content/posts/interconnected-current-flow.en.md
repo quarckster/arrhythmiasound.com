@@ -7,7 +7,6 @@ lang: en
 url: en/review/interconnected-current-flow.html
 save_as: en/review/interconnected-current-flow.html
 author: Quarck
-wp_id: 920
 category: Обзоры альбомов
 tags: idm, ambient
 summary: Interconnected is Bakis Sirros and Ingo Zobel , also known as Project Parallel Worlds and Dron accordingly, both are big fans of analog sounds and gears. The result of their collaboration was the album «Current Flow» , released on the Belgian vu-us. The first thing I would like to note in the "Current Flow" is…

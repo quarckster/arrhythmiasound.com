@@ -7,7 +7,6 @@ lang: ru
 url: review/steve-moore-light-echoes.html
 save_as: review/steve-moore-light-echoes.html
 author: Ник Завриев
-wp_id: 3648
 category: Обзоры альбомов
 tags: space, electronic, electronica, ambient
 summary: Бесконечные арпеджио с эхом и максимально холодные гармонии. Бескрайние космические пейзажи, голубоватый свет далёких звезд, и ничего человеческого. «Light Echoes» идеально вписался бы в каталог лейбла FAX года, этак, 1994-го, по соседству с дисками Оливера Либа или Доктора Атмо.

@@ -7,7 +7,6 @@ lang: ru
 url: review/evan-marc-steve-hillage-dreamtime-submersable.html
 save_as: review/evan-marc-steve-hillage-dreamtime-submersable.html
 author: Quarck
-wp_id: 4446
 category: Обзоры альбомов
 tags: dubtechno, space, ambient
 summary: Как-то давно я уже упоминал об удивительном эффекте синергии, когда несколько разных направлений или людей действуют вместе. Коллаборация Ивэна Марка ( Evan Marc ) и Стива Хилледжа ( Steve Hillage ) яркий тому пример.

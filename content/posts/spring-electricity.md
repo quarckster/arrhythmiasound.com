@@ -6,7 +6,6 @@ lang: ru
 url: events/spring-electricity.html
 save_as: events/spring-electricity.html
 author: Quarck
-wp_id: 5371
 category: События
 summary: 19 мая в столичном клубе China-Town-Café состоится шоукейс «Spring Electricity» от заслуженных мастеров интеллиджент электроники: Unlockedoor , Ambidextrous и Midimode . Для Unlockedoor этот концерт будет первым после долгого молчания. К ребятам присоединилась вокалистка Маша Fay (ранее участвовавшая в проекте «Mirra+Fay»). Обещают отыграть как старые треки, так и новый, готовящийся к изданию материал. http://unlockedoor.com/ Midimode…
 image: /uploads/SE_poster.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: interview/ceephax.html
 save_as: interview/ceephax.html
 author: Quarck
-wp_id: 5151
 category: Интервью
 summary: Интервью с Энди Ceephax Дженкинсоном. Мы поговорили о новом альбоме, о клипах Ceephax и о коллекции свитеров ;)
 image: /uploads/Overlookin-Sizewell.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2001.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2001.html
 author: Quarck
-wp_id: 1072
 category: Подкасты
 summary: Лучшие треки idm в 2001 году по мнению Arrhythmia Sound.
 image: /uploads/The-best-of-2001.jpg

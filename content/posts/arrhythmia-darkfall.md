@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-darkfall.html
 save_as: podcast/arrhythmia-darkfall.html
 author: Quarck
-wp_id: 4067
 category: Подкасты
 tags: ambient, techno, idm, modern classical
 summary: Вместо очередного подкаста с обзором новинок у меня получился вот такой микс, состоящий из тёмной и ночной по настроению музыки.

@@ -7,7 +7,6 @@ lang: ru
 url: misc/afraid-to-dance-port-royal.html
 save_as: misc/afraid-to-dance-port-royal.html
 author: Quarck
-wp_id: 98
 category: Разное
 summary: Чтобы уж завершить тему Port-Royal и их альбома "Afraid To Dance", представляю вашему вниманию полное объяснение всех треков этого альбома, описанное самими участниками коллектива. Взято и переведено мной с их блога на MySpace. 1. Bahnhof Zoo . Этот трек (большая его часть) был написан в течении лета 1999, когда Атиллио прочитал книгу "Мы дети со…
 ---

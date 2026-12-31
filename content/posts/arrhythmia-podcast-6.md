@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-6.html
 save_as: podcast/arrhythmia-podcast-6.html
 author: Quarck
-wp_id: 570
 category: Подкасты
 summary: Новый выпуск подкаста Arrhythmia Sound
 ---

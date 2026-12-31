@@ -6,7 +6,6 @@ lang: ru
 url: reports/nikakoi-i-post-industrial-boys-v-moskve-reportazh-o-vy-stuplenii-i-zapisi-lajvov.html
 save_as: reports/nikakoi-i-post-industrial-boys-v-moskve-reportazh-o-vy-stuplenii-i-zapisi-lajvov.html
 author: Ник Завриев
-wp_id: 5800
 category: Репортажи
 tags: indietronica, idm, techno, live
 summary: IDM-щиков в Москву в последнее время возят нечасто – тем более удивительным оказалось известие о том, что к нам едет Nikakoi, которого тут ждали, наверное, лет десять. Да еще и не один, а вместе с Гоги Дзодзуашвили aka Post Industrial Boys , коллегой по творческому объединению Goslab

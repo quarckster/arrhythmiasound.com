@@ -7,7 +7,6 @@ lang: ru
 url: review/zentriert-ins-antlitz-no-tympanik-audio-2008.html
 save_as: review/zentriert-ins-antlitz-no-tympanik-audio-2008.html
 author: Quarck
-wp_id: 90
 category: Обзоры альбомов
 tags: industrial, ambient, idm
 summary: Вот и ещё один релиз от Tympanik Audio пойдёт в коллекцию. Похоже этот молодой американский лейбл решил если не потеснить, то хотя бы встать рядом с такими гигантами как Hymen records или Ad Noiseam. Zentriert Ins Antlitz — немецкое трио (Holger Meuler, Jurgen Warkentin и Marc Friedrich), ранее издавались на COP international, а также свободно…

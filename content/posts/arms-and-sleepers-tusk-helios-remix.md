@@ -6,7 +6,6 @@ lang: ru
 url: tracks/arms-and-sleepers-tusk-helios-remix.html
 save_as: tracks/arms-and-sleepers-tusk-helios-remix.html
 author: Quarck
-wp_id: 2382
 category: Треки
 tags: electronic, trip hop
 summary: Кит Кенниф сделал ремикс на трек Tusk от Arm And Sleepers.

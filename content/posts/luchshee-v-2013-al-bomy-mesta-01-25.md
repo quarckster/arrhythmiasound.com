@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2013-al-bomy-mesta-01-25.html
 save_as: review/luchshee-v-2013-al-bomy-mesta-01-25.html
 author: Ник Завриев
-wp_id: 6040
 category: Обзоры альбомов
 tags: idm, ambient, space, electro, best2013
 summary: В заключительной части альбомного топа за 2013-й преобладают знакомые имена и более крупные по меркам электронной сцены лейблы, но надеюсь, что и отсюда вам удастся почерпнуть что-нибудь новое.

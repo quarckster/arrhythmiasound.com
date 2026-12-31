@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_45.html
 save_as: podcast/i_like/ya_like_45.html
 author: no8ectu
-wp_id: 3790
 category: Я_like
 tags: idm, ambient, artcore
 summary: В Я_like_45 idm энергетикой из «параноидальной ностальгии» поделиться американец Enabl.ed ; попробуем определить число цивилизаций в галактике, с которыми можно вступить в контакт с помощью уравнения Дрейка, и повторением оного с Carbon Based Lifeforms ; расскажем о планах Infinite Scale и его первых музыкальных произведениях; гулкий ambient от Pub ; atrcore от The Invisible Man…

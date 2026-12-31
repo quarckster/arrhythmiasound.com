@@ -7,7 +7,6 @@ lang: ru
 url: misc/quarck-the-best-of-2012.html
 save_as: misc/quarck-the-best-of-2012.html
 author: Quarck
-wp_id: 4215
 category: Разное
 tags: best2012
 summary: В этом году я слушал очень мало новой музыки, не искал каких-то новых звучаний, ну разве что немного техно и дабтехно потянуло, поэтому с трудом наскрёб свой топ.

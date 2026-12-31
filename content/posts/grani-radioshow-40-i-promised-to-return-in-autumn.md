@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-40-i-promised-to-return-in-autumn.html
 save_as: podcast/grani-podcast/grani-radioshow-40-i-promised-to-return-in-autumn.html
 author: grani
-wp_id: 3423
 category: Радиошоу "Грани"
 tags: idm, modern classical, instrumental, drumfunk, jazzy, experimental
 summary: Мы обещали - и мы вернулись. Подходит к концу лето, и мы рады анонсировать новый, 40-ой, выпуск Граней! Как и раньше, будем радовать вас интересной музыкой. Также вступайте в нашу группу ВКонтакте - http://vk.com/club30725113

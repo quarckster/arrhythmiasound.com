@@ -7,7 +7,6 @@ lang: ru
 url: interview/interview-access-to-arasaka.html
 save_as: interview/interview-access-to-arasaka.html
 author: Quarck
-wp_id: 662
 category: Интервью
 summary: Здравствуй, AtA! Я очень рад, что ты согласился на это небольшое интервью. Мне очень нравится твоя музыка и поэтому мне хотелось бы узнать побольше о тебе. Расскажи кто ты, чем занимаешься, откуда ты? Спасибо, Дмитрий. Я немного устал говорить о себе. Иногда мне кажется, что чем больше вы знаете об артисте, то тем меньше магии…
 image: /uploads/access-to-arasaka.jpg

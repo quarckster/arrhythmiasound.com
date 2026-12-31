@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2016-singly-i-er.html
 save_as: review/luchshee-v-2016-singly-i-er.html
 author: Ник Завриев
-wp_id: 6374
 category: Обзоры альбомов
 tags: best2016, acid, idm, braindance, electro, techno, disco
 summary: В топе "коротких форм" за 2016-й музыка по большей части танцевальная – диско, хаус и разумеется брейнданс, вот уж с чем в 2016 всё было прекрасно.

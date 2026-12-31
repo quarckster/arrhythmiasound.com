@@ -7,7 +7,6 @@ lang: ru
 url: review/angina_p-sensitive_files.html
 save_as: review/angina_p-sensitive_files.html
 author: Quarck
-wp_id: 878
 category: Обзоры альбомов
 tags: drum&bass, idm
 summary: Релизы Hands Production прежде всего известны своим брутальным и зубодробильным звучанием, но альбом «Sensitive Files» от Angina P явно выбивается из общего тренда. Во-первых, это драм энд бейс, а во-вторых, совсем не жёсткий, а очень даже интеллегентный и слушабельный. Нет я, конечно, не хочу сказать, что продукцию от Hands слушать невозможно, но лично для меня…

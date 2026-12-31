@@ -7,7 +7,6 @@ lang: ru
 url: review/jon-hopkins-insides-double-six-recordings-2009.html
 save_as: review/jon-hopkins-insides-double-six-recordings-2009.html
 author: Quarck
-wp_id: 424
 category: Обзоры альбомов
 tags: idm, modern classical
 summary: Открыл для себя недавно новое имя. Джон Хопкинс (Jon Hopkins) теперь поселится в моём повседневном плейлисте надолго. "Insides" — это уже третья пластинка музыканта. Немного поискав в интернете информацию о нём, я узнал, что человек он очень талантливый - буквально с малых лет уже проявлял недюжие творческие способности. В пять Джон играл на пиананио, а…

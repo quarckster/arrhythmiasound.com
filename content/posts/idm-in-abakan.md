@@ -7,7 +7,6 @@ lang: ru
 url: events/idm-in-abakan.html
 save_as: events/idm-in-abakan.html
 author: Quarck
-wp_id: 3391
 category: События
 summary: 8 сентября в Абакане пройдёт первая IDM вечеринка (насколько мне известно). Этим мероприятием мы хотим показать, что и в нашем городе есть электронная сцена.
 image: /uploads/poster.png

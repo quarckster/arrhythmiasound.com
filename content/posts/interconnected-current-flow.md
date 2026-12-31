@@ -7,7 +7,6 @@ lang: ru
 url: review/interconnected-current-flow.html
 save_as: review/interconnected-current-flow.html
 author: Quarck
-wp_id: 920
 category: Обзоры альбомов
 tags: idm, ambient
 summary: I nterconnected – это Бакис Сиррос и Инго Зобель , известные также по проектам Parallel Worlds и Dron соответсвенно, оба большие любители аналоговых звуков и железок. Плодом их совместной работы стал альбом « Current Flow » , вышедший на бельгийском vu-us. Первое, что хотелось бы отметить в "Current Flow" это с какой тщательностью и скурпулёзностью…

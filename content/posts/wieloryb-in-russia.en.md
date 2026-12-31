@@ -7,7 +7,6 @@ lang: en
 url: en/interview/wieloryb-in-russia.html
 save_as: en/interview/wieloryb-in-russia.html
 author: Quarck
-wp_id: 5397
 category: Интервью
 summary: Wieloryb on stage This is your first visit in Russia. The audience here is very different from western one, but there are some people who like such kind of music. What do you expect from your tour? IVON and PAWEL: Yes, it’s our first visit in your country. Always wanted to come here and fortunately…
 image: /uploads/wieloryb-on-stage.jpg

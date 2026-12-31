@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-1.html
 save_as: podcast/arrhythmia-podcast-1.html
 author: Quarck
-wp_id: 94
 category: Подкасты
 summary: Теперь каждый месяц будет выходить подкаст, в котором вы услышите треки с альбомов, рецензии на которые я делал. Итак, в этом выпуске: Digitonal - Wide-Eyed, Wrapped In Love; Secede - Born In A Tropical Swamp; Zentreirt Ins Antlitz - Where Their Dreams Live; Helios - Shoulder To Hand; Port-Royal - Leitmotiv/Glasnost; Скачать в aac ,…
 ---

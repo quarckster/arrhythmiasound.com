@@ -6,7 +6,6 @@ lang: ru
 url: podcast/the-best-techo-acts-of-2013.html
 save_as: podcast/the-best-techo-acts-of-2013.html
 author: Quarck
-wp_id: 6051
 category: Подкасты
 tags: techno, idm, acid, industrial, best2013
 summary: Дорогие читатели, хочу представить вашему вниманию итоговый микс за 2013 год. По большей части он состоит из техно треков, но есть и немного айдиэма и эйсида.

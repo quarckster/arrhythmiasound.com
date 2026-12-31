@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_55.html
 save_as: podcast/ya_like_55.html
 author: no8ectu
-wp_id: 5845
 category: Подкасты
 tags: idm, ambient, artcore
 summary: Я_like_55 покажет, что такое настоящее ambient-techno от олдскульного проекта Lemon Sol ; молодой и прекрасный мелодист с Apollo с географическим названием Bering Strait ; занимательная история про Matthew Schallwellen ; новый трек от CiM , возвращение или агония?; абсолютно новая композиция от Higher Intelligence Agency , записанная специально для Трибьюта Питу Намлуку; архивный ilkae ,…

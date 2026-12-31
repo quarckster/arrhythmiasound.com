@@ -7,7 +7,6 @@ lang: ru
 url: podcast/16bit-fm-imho-s004-compiled-by-arrhythmia-sound.html
 save_as: podcast/16bit-fm-imho-s004-compiled-by-arrhythmia-sound.html
 author: Quarck
-wp_id: 855
 category: Подкасты
 summary: На сайте очень хорошего интернет-радио 16bit.fm разместили мой микс. Я сделал его для серии IMHO series, это такая новая рубрика у них, где разные люди делают специально компиляциии на определённую тематику. Первые четыре выпуска, включая и мой, были посвящены лучшим трекам 2009 года. IMHO, конечно :)
 image: /uploads/16bit.fm_imho_s004_by_arrhythmia_sound_small.jpg

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-radioshow-52-for-what.html
 save_as: podcast/grani-radioshow-52-for-what.html
 author: grani
-wp_id: 5722
 category: Подкасты
 tags: idm, ambient, Grani Radioshow, experimental, modern classical
 image: /uploads/e44525f5-c7d0-4311-b2ed-e2694b00153a.jpg

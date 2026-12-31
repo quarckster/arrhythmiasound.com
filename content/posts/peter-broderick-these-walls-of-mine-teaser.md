@@ -6,7 +6,6 @@ lang: ru
 url: news/peter-broderick-these-walls-of-mine-teaser.html
 save_as: news/peter-broderick-these-walls-of-mine-teaser.html
 author: Quarck
-wp_id: 3255
 category: Новости
 summary: 22 октябра на лейбле Erased Tapes выёдет следующий альбом Питера Бродерика ( Peter Broderick ), который называется "These Walls Of Mine" . Некоторое время назад я дома экспериментировал с микрофоном и ноутбуком, записывал и выкладывал новые песни в сеть бесплатно, к каждой прикладывалось фото и несколько слов, и всё это можно было комментировать. В один…
 ---

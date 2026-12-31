@@ -7,7 +7,6 @@ lang: ru
 url: review/nizhe-radarov-russian-electronica-90s.html
 save_as: review/nizhe-radarov-russian-electronica-90s.html
 author: Ник Завриев
-wp_id: 3299
 category: Обзоры альбомов
 tags: idm, ambient, dub, russian, 90s, oldschool
 summary: Разобравшись со «второй волной», т.е. концом девяностых – началом нулевых, попробуем ответить на логичный вопрос – а что же в это время происходило в России? Ведь электроника тогда уже если не процветала, то жила вполне активной, пусть и подпольной, жизнью.

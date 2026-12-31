@@ -6,7 +6,6 @@ lang: ru
 url: media/displacer-totality.html
 save_as: media/displacer-totality.html
 author: Quarck
-wp_id: 3661
 category: Видео
 tags: downtempo, electronic, idm
 summary: Совсем скоро на Hymen Records выходит новый альбом Displacer "Foundation" . Хочу поделиться с вами этим видео: А также превью треков на саундклауде:

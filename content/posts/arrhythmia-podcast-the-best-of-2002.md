@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2002.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2002.html
 author: Quarck
-wp_id: 1079
 category: Подкасты
 summary: Лучшие idm (и не только) треки 2002 года по версии Arrhythmia Sound
 image: /uploads/The-best-of-2002.jpg

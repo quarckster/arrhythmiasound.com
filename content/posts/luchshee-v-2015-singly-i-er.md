@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2015-singly-i-er.html
 save_as: review/luchshee-v-2015-singly-i-er.html
 author: Ник Завриев
-wp_id: 6292
 category: Обзоры альбомов
 tags: best2015, idm, ambient, pop, lo-fi, space, electronica, retro electronica, acid
 summary: Семидюймовки с лейбла Ghost Box, Plaid в отрыве от лейбла Warp, камбэк Global Communication, пара интересных дебютов и многое другое: лучшие синглы и EP 2015-го.

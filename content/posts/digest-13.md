@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-13.html
 save_as: news/digest-13.html
 author: Quarck
-wp_id: 4977
 category: Новости
 summary: The 1980 Halloween Space Party @ Trocadero Transfer, San Francisco Уважаемые читатели, мы тут на Ариттмии не только музыку слушаем, но иногда и фильмы любим посмотреть. Mraky уже почти месяц ведёт дайджест релизов фильмов на DVD и Blu-Ray. Заходите на movie.arrhythmiasound.com Ambidextrous делится раритетными записями у себя в фейсбуке. Squarepusher объявил конкурс ремиксов . Выбирать победителя будет сам Дженкинсон, в призах числятся полный винил бокс-сет Ufabulum , наушники AIAIAI TM-1, также ремикс будет опубликован на официальном ютюб канале Пушера. Отправлять…
 image: /uploads/party.jpg

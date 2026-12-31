@@ -7,7 +7,6 @@ lang: ru
 url: news/nine-month-winter-trailer.html
 save_as: news/nine-month-winter-trailer.html
 author: Quarck
-wp_id: 2712
 category: Новости
 summary: Режиссёр Свен Сауэр (Sven Sauer) снял документальное кино о закулисной жизни театра Staatstheater Wiesbaden. Хоть ни режиссёр, ни театр мне не знакомы, есть кое-что, что может заинтересовать к просмотру...
 ---

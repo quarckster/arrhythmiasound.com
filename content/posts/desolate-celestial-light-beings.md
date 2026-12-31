@@ -7,7 +7,6 @@ lang: ru
 url: review/desolate-celestial-light-beings.html
 save_as: review/desolate-celestial-light-beings.html
 author: Quarck
-wp_id: 1597
 category: Обзоры альбомов
 tags: chill, dubstep
 summary: Как вы помните "The Invisible Insurrection" стал одним из лучших альбомов прошлого года. Посмотрим, что на этот раз нам приготовил Свен Вайземан ( Sven Weisemann ). Его новая пластинка называется "Celestial Light Beings" , что означает "Небесные Существа Света". Действительно есть что-то такое неуловимое и воздушное в творении немца. Музыка стала более чилловой, а бит…

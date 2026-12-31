@@ -7,7 +7,6 @@ lang: ru
 url: review/vtoraya-volna-idm-nizhe-radarov-chast-2.html
 save_as: review/vtoraya-volna-idm-nizhe-radarov-chast-2.html
 author: Ник Завриев
-wp_id: 3045
 category: Обзоры альбомов
 tags: idm, oldschool
 summary: Во второй части обзора "второй волны IDM" - нехарактерные альбомы с Fax и 4AD, самый незаметный среди клиентов Defocus, а также пара слов о тёмном прошлом канадского эмбиент-мэтра Тима Хекера.

@@ -7,7 +7,6 @@ lang: ru
 url: review/yasume-where-were-from-the-birds-sing.html
 save_as: review/yasume-where-were-from-the-birds-sing.html
 author: Quarck
-wp_id: 104
 category: Обзоры альбомов
 tags: glitch, idm
 summary: Наверняка для многих дуэт Yasume окажется хорошо знакомым, однако я о них узнал совсем недавно, и не могу не поделиться своими впечатлениями от прослушивании альбома "Where We're From The Birds Sing A Pretty Song". Проект состоит из Джона Туэллса (John Twells) aka Xela и Гэбриеля Морли (Gabriel Morley) aka Logreybeam. Про второго участника ничего не…

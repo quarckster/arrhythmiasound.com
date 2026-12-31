@@ -6,7 +6,6 @@ lang: ru
 url: reports/the-orb-webster-hall-new-york-city.html
 save_as: reports/the-orb-webster-hall-new-york-city.html
 author: Ник Завриев
-wp_id: 5921
 category: Репортажи
 tags: ambient, live, techno, dub
 summary: Самыми значимыми артистами, на которых мне удалось посмотреть в этот раз в Нью-Йорке, конечно же, были The Orb. Концерт в «Webster Hall» был, к тому же, последним в туре, приуроченном к 25-летию группы и выходу соответствующего сборника.

@@ -7,7 +7,6 @@ lang: ru
 url: review/k11-the-sacred-wood.html
 save_as: review/k11-the-sacred-wood.html
 author: maeror3
-wp_id: 3337
 category: Обзоры альбомов
 tags: dark ambient, industrial, noise
 summary: Old Europa Cafe – OECD 141, 2010 1. Black (10:49) 2. Black2 (9:23) 3. Golden (7:25) 4. White (5:45) 5. White2 (8:53) Я очень люблю релизы, помимо, собственно, музыки, содержащие информацию, которая приводит к поиску в энциклопедиях и в Интернете, позволяя «свести знакомство» с интересными фактами истории, неожиданными местами и событиями. Альбом итальянца Пьетро Рипарбелли…

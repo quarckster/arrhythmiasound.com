@@ -6,7 +6,6 @@ lang: ru
 url: tracks/mix-midnight-snacks.html
 save_as: tracks/mix-midnight-snacks.html
 author: Quarck
-wp_id: 1948
 category: Треки
 tags: idm
 summary: Интернет-радиошоу Midnight Snacks к своей семилетней годовщине подготовило микс, в котором приняли участие Himuro Yoshiteru, Datassette, She, Kettel, The Hair Kid, Daedelus, Plaid, Little Star Dweller, Spoonin' Boys. В этом миксе можно услышать треки с нового альбома Kettel и кое-какой неизданный материал Plaid

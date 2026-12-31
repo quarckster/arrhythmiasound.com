@@ -7,7 +7,6 @@ lang: ru
 url: news/tympanik-audio-anounce-summer-2012.html
 save_as: news/tympanik-audio-anounce-summer-2012.html
 author: Quarck
-wp_id: 3260
 category: Новости
 summary: В ближайшее время в каталоге Tympanik Audio станет на четыре релиза больше. В августе выйдут альбомы от Tineidae и r.roo, несколько позже - Comaduster и Worms of the Earth. Все проекты издаются на Tympanik впервые.
 image: /uploads/wote-anagami.jpg

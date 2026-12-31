@@ -6,7 +6,6 @@ lang: ru
 url: news/sending-orbs-news.html
 save_as: news/sending-orbs-news.html
 author: Quarck
-wp_id: 980
 category: Новости
 summary: На сайте голландского лейбла сегодня появились объявление от Кристиана Питерса.
 ---

@@ -6,7 +6,6 @@ lang: ru
 url: news/swarms-nostalgia.html
 save_as: news/swarms-nostalgia.html
 author: Quarck
-wp_id: 2336
 category: Новости
 tags: uk garage, dubstep
 summary: Бристольцы Swarms выложили на Bandcamp новый альбом, в который вошли неизданные треки за последние три года. Nostalgia by Swarms

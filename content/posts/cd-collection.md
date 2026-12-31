@@ -7,7 +7,6 @@ lang: ru
 url: misc/cd-collection.html
 save_as: misc/cd-collection.html
 author: Quarck
-wp_id: 960
 category: Разное
 summary: Решил зафотографировать всю свою пока немногочисленную коллекцию компакт-дисков.
 image: /uploads/cd.jpg

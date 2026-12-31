@@ -7,7 +7,6 @@ lang: ru
 url: news/va-thesis-vol-i-impulsive-art.html
 save_as: news/va-thesis-vol-i-impulsive-art.html
 author: Quarck
-wp_id: 797
 category: Новости
 tags: idm, industrial, experimental
 summary: Очередной обзор для Sound Proector. Ссылка внутри.

@@ -6,7 +6,6 @@ lang: ru
 url: news/zeller-mobthrow-russian-tour-2011.html
 save_as: news/zeller-mobthrow-russian-tour-2011.html
 author: Quarck
-wp_id: 1148
 category: Новости
 summary: Mobthrow и Zeller в России!
 ---

@@ -7,7 +7,6 @@ lang: ru
 url: news/neo-ouija-anounce-neo36.html
 save_as: news/neo-ouija-anounce-neo36.html
 author: Quarck
-wp_id: 1587
 category: Новости
 tags: idm
 summary: Известный idm лейбл Neo Ouija анонсировал выход очередного альбома. Им станет пластинка под названием Schwere See от Peter Prautzsch. Дата релиза назначена на 2 марта 2012 года.

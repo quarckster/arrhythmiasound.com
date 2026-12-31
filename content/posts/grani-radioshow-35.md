@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-35.html
 save_as: podcast/grani-podcast/grani-radioshow-35.html
 author: grani
-wp_id: 2959
 category: Радиошоу "Грани"
 tags: idm, modern classical, ambient
 summary: II Теперь моя пора: я не люблю весны; Скучна мне оттепель; вонь, грязь - весной я болен; Кровь бродит; чувства, ум тоскою стеснены. Суровою зимой я более доволен, Люблю ее снега; в присутствии луны Как легкий бег саней с подругой быстр и волен, Когда под соболем, согрета и свежа, Она вам руку жмет, пылая и…

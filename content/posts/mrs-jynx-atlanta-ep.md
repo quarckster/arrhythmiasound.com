@@ -7,7 +7,6 @@ lang: ru
 url: review/mrs-jynx-atlanta-ep.html
 save_as: review/mrs-jynx-atlanta-ep.html
 author: Quarck
-wp_id: 1814
 category: Обзоры альбомов
 tags: idm, techno
 summary: После горячо любимого мной "Shark Carousel" от Ханны Дэвидсон ( Hanna Davidson ) практически ничего не было слышно. Да, была какая-то коллаборация с Mileu , но её почему-то в расчёт принимать не хочется. Наконец, в феврале 2012 года девушка снова объявилась, на этот раз с ипишкой "Atlanta EP" на мальтийском лейбле Complex Sound Sagacity .…

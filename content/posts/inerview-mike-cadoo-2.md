@@ -7,7 +7,6 @@ lang: ru
 url: interview/inerview-mike-cadoo-2.html
 save_as: interview/inerview-mike-cadoo-2.html
 author: Quarck
-wp_id: 114
 category: Интервью
 summary: Предлагаю вам почитать одно интересное интервью замечательного музыканта и деятеля Майка Каду, участника проекта проектов Gridlock, Bitcrush, Dryft. Это интервью - мой перевод с сайта igloomag.com. Igloo :: Давай начнём с образования проекта Gridlock (перед 1995 или около того). Что сподвигло тебя на музыкальную деятельность и как бы ты охарактеризовал музыкальную сцену того времени? Mike…
 image: /uploads/Mike-Cadoo.jpeg

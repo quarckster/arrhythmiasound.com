@@ -7,7 +7,6 @@ lang: ru
 url: news/loscil-endless-fall.html
 save_as: news/loscil-endless-fall.html
 author: Quarck
-wp_id: 869
 category: Новости
 tags: ambient
 summary: Мой обзор нового альбома Loscil читайте на страницах вебзина Soundproector. Ссылка внутри поста.

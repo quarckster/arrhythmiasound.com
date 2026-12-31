@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_vol_48-arctic_ambient_i.html
 save_as: podcast/i_like/ya_like_vol_48-arctic_ambient_i.html
 author: no8ectu
-wp_id: 4100
 category: Я_like
 tags: ambient
 summary: Я_like_48\_&\_arctic_ambient_I инистый подкаст арктического эмбиента, посвященный наступлению Полярной ночи в северных широтах. Я_like выходит в эфир с радиолокационной станции посреди бескрайних ледяных пустынь.

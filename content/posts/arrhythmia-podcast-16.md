@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-16.html
 save_as: podcast/arrhythmia-podcast-16.html
 author: Quarck
-wp_id: 1549
 category: Подкасты
 summary: Enduser, Nao, Floex, Namlook&Montana, Yoko Duo, Youarehere, Hammock, Jacaszek, Tycho, Mint Julep, Inofaith, Integral
 image: /uploads/picture2life_64544_original.jpg

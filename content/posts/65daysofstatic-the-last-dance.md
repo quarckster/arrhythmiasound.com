@@ -6,7 +6,6 @@ lang: ru
 url: news/65daysofstatic-the-last-dance.html
 save_as: news/65daysofstatic-the-last-dance.html
 author: Quarck
-wp_id: 2441
 category: Новости
 tags: post-rock
 summary: 65daysofstatic решили выложить в свободный доступ сборник треков "The Last Dance". Как они сами говорят, в сборнике нет ничего, чего бы вы не нашли на торрентах за 30 секунд, представлена лишь новая обложка. Тем не менее я думаю всё равно будет интересно послушать. Примечательно, что "The Last Dance " также выложен на торрент-трекере The Pirate Bay.

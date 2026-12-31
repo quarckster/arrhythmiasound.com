@@ -7,7 +7,6 @@ lang: en
 url: en/review/dnn-when-things-stop-to-move.html
 save_as: en/review/dnn-when-things-stop-to-move.html
 author: Quarck
-wp_id: 1302
 category: Обзоры альбомов
 tags: idm, ambient
 summary: «When Things Stop To Move» – это альбом с заявкой на звание одной из лучших idm работ в этом году. Таких глубоких и чувственных вещей я не слышал уже давно. Уверен, что эту пластинку по достоинству оценят как и слушатели так и критики.

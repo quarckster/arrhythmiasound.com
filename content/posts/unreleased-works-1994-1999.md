@@ -7,7 +7,6 @@ lang: ru
 url: review/unreleased-works-1994-1999.html
 save_as: review/unreleased-works-1994-1999.html
 author: no8ectu
-wp_id: 5012
 category: Обзоры альбомов
 tags: idm, ambient, ambient-techno
 summary: В последнее время Джейс Бернард все больше и больше становиться для меня ориентиром в музыке 90-х годов. Последние недели я только и делал, что слушал его «Unreleased Works 1994-1999» , три CDr диска, выпущенные им самим спустя 10 лет после дебютного альбома «Atmospherics» с чудесного лейбла Rising High Records в 1994 году. Они вышли на…

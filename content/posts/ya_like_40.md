@@ -6,7 +6,6 @@ lang: ru
 url: podcast/i_like/ya_like_40.html
 save_as: podcast/i_like/ya_like_40.html
 author: no8ectu
-wp_id: 3416
 category: Я_like
 tags: idm, ambient
 summary: Я_like_40 поделится впечатлениями от одного из проектов Jimmy Batista ; IDM с родины группы ABBA ; возвращение старых героев - Placid Angles ; ambient за полярным кругом от launchpadone ; такой юный, и уже на FAX - композиция от Daniel Pemberton ; прекрасный и незаслуженно малоупоминаемый дуэт Sovacusa и саундтрек Tangerine Dream к кинофильму по…

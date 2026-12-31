@@ -7,7 +7,6 @@ lang: ru
 url: review/pleq-sound-of-rebirth.html
 save_as: review/pleq-sound-of-rebirth.html
 author: Quarck
-wp_id: 1155
 category: Обзоры альбомов
 tags: modern classical, idm, ambient, glitch
 summary: 7 ноября 2010 года увидел свет новый альбом польского музыканта Pleq ( Bartosz Dziadosz) под названием «Sound Of Rebirth». Если верить Discogs, то это уже его одиннадцатая по счёту полноформатная работа за три года существования проекта. Честно говоря меня всегда немного настораживали подобные исполнители, однако с Pleq видимо другая ситуация. Да, в его творчестве можно…

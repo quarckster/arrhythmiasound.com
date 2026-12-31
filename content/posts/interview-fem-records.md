@@ -7,7 +7,6 @@ lang: ru
 url: interview/interview-fem-records.html
 save_as: interview/interview-fem-records.html
 author: Quarck
-wp_id: 834
 category: Интервью
 summary: Вы никогда не задумывались почему в электронной музыке так мало девушек? Оказывается просто надо было искать в нужном месте. В этом интервью на мои вопросы отвечал глава лейбла FEM Records Джон Треветан (John Trevethan). На FEM Records издаются исключительно девушки :)
 image: /uploads/fem-records.jpg

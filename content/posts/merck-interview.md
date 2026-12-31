@@ -7,7 +7,6 @@ lang: ru
 url: interview/merck-interview.html
 save_as: interview/merck-interview.html
 author: Quarck
-wp_id: 590
 category: Интервью
 summary: Представляю вашему вниманию, уважаемые читатели, перевод интервью с основателем лейбла Merck Гейбом Кохом (Gabe Koch), известного всем любителям idm и не только. Гейб рассказывает много интересного, с чего начинался лейбл и почему он закрылся, а также делится мыслями о сегодняшнем состоянием сцены электронной музыки. Интервью предоставлено с любезного разрешения Майка из Headphonecommute.com
 image: /uploads/merck-logo.jpg

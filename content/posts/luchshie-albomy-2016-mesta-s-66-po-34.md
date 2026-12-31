@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshie-albomy-2016-mesta-s-66-po-34.html
 save_as: review/luchshie-albomy-2016-mesta-s-66-po-34.html
 author: Ник Завриев
-wp_id: 6402
 category: Обзоры альбомов
 tags: acid, ambient, electro, idm, indietronica, modern classical, techno, space, krautrock, best2016
 summary: Во второй части альбомной сотни по-прежнему доминирует IDM, брейнденс и ретро-электроника, но их тотальное господство слегка разбавлено джазом, поп-музыкой и одним знаменательным возвращением рок-героев.

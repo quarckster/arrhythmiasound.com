@@ -7,7 +7,6 @@ lang: ru
 url: review/aaron-spectre-lost-tracks-ad-noiseam-2007.html
 save_as: review/aaron-spectre-lost-tracks-ad-noiseam-2007.html
 author: Quarck
-wp_id: 81
 category: Обзоры альбомов
 tags: downtempo, idm
 summary: Aaron Spectre , известный также по проекту Drumcorps , раскрывает перед нами соверешенно новую сторону своего творчества. В протововес неистовому break- grindcore Spectre выпускает шикарный downtempo, idm альбом. Lost Tracks - результат шести лет работы, но несмотря на это на слух очень свежо и оригинально. Звук минималистичный без излишеств, но в то же время мелодии…

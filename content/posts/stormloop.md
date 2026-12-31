@@ -6,7 +6,6 @@ lang: ru
 url: interview/stormloop.html
 save_as: interview/stormloop.html
 author: no8ectu
-wp_id: 5858
 category: Интервью
 summary: Я не пытаюсь писать треки об Арктике, но если бы мне удалось туда съездить, это было бы очень здорово, я смог бы записывать зимние треки, основываясь на собственных впечатлениях от этих мест.
 image: /uploads/538718_10150698567455678_452503014_n.jpg

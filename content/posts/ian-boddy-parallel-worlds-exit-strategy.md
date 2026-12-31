@@ -7,7 +7,6 @@ lang: ru
 url: review/ian-boddy-parallel-worlds-exit-strategy.html
 save_as: review/ian-boddy-parallel-worlds-exit-strategy.html
 author: Quarck
-wp_id: 1246
 category: Обзоры альбомов
 tags: idm, dark ambient
 summary: Наш старый знакомый Бакис Сиррос ( Bakis Sirros ), известный по проекту Parallel Worlds , снова радует новой музыкой. В этот раз это коллоборация с Яном Бадди ( Ian Boddy ) – личностью далеко не последней на английской электронной сцене, который к тому же является основателем лейбла DiN , именно здесь и вышла их пластинка…

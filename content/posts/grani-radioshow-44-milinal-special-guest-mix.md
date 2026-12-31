@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-44-milinal-special-guest-mix.html
 save_as: podcast/grani-podcast/grani-radioshow-44-milinal-special-guest-mix.html
 author: grani
-wp_id: 3830
 category: Радиошоу "Грани"
 tags: idm, ambient
 summary: В этом выпуске прозвучит гостевой микс от замечательного Петербургского музыканта Валентина Яковлева aka Milinal. Полтора года назад он решил покончить с промыслом судового механика и полностью посвятить себя музыке. Спустя два года после первого лонгплея "Honey Meridian", вышедшего на британском лейбле Audiobulb, Валентин обнародовал свою следующую работу "Forest". Запись идеально соответствует сегодняшнему течению и при…

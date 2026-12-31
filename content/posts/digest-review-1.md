@@ -7,7 +7,6 @@ lang: ru
 url: review/digest-review-1.html
 save_as: review/digest-review-1.html
 author: Ник Завриев
-wp_id: 5376
 category: Обзоры альбомов
 tags: ambient, ambient-techno, electronic, idm, post-rock, space
 summary: В первом выпуске дайджеста рецензий - дебютный релиз перспективного лейбла Anodyze, эксперименты Джона Белтрана с современным звучанием, арпеджиатроника от бруклинского трио Forma и эмбиент от SubtractiveLAD.

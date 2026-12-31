@@ -7,7 +7,6 @@ lang: ru
 url: news/point-7-infinite-scale.html
 save_as: news/point-7-infinite-scale.html
 author: Quarck
-wp_id: 115
 category: Новости
 summary: Хочу поделиться замечательными новостями. Британский лейбл Toytronic после четырёхлетнего перерыва разрождается сегодня новым релизом. Глава Toytronic , Крис Каннингем, выступающий под псевдонимом Point 7, представляет нашему вниманию альбом "What?". В mp3 и во flac он уже был доступен для скачивания на Boomkat, сегодня его можно заказать на CD и виниле. Также сегодня на Rednetic recordings…
 ---

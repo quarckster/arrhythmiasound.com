@@ -7,7 +7,6 @@ lang: ru
 url: review/vtoraya-volna-idm-nizhe-radarov-chast-1.html
 save_as: review/vtoraya-volna-idm-nizhe-radarov-chast-1.html
 author: Ник Завриев
-wp_id: 2925
 category: Обзоры альбомов
 tags: idm, oldschool
 summary: Вторая волна IDM (пришедшая после того как первыми программными релизами отметились Warp, Rephlex и SKAM и жанр сформировался в первом приближении) - явление во многом удивительное. В отличие от первой, вторая волна не только не породила звезд калибра Autechre или Squarepusher, но и практически не дала нам «культовых персонажей», чья популярность опирается на распространение через…

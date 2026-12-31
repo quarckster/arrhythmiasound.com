@@ -7,7 +7,6 @@ lang: ru
 url: review/the-flashbulb-arboreal.html
 save_as: review/the-flashbulb-arboreal.html
 author: Quarck
-wp_id: 991
 category: Обзоры альбомов
 tags: idm, modern classical
 summary: Нового Flashbulb ждали около двух лет, и теперь я с уверенностью говорю, что не зря. Хотя по одному из предварительных видео, где был запечатлён процесс создания, были некоторые опасения. Казалось, что звучание совсем уйдёт в modern classical, где сейчас уже очень много имён и чуть ли не каждый уважающий себя музыкант пытается что-то сделать в…

@@ -6,7 +6,6 @@ lang: ru
 url: tracks/lamb-butterfly-effect-subheim-remix.html
 save_as: tracks/lamb-butterfly-effect-subheim-remix.html
 author: Quarck
-wp_id: 1791
 category: Треки
 summary: Kostas Subheim принял участие в конкурсе создания ремиксов, организованном аж самими Lamb. Результатом стал вот этот трек:
 ---

@@ -7,7 +7,6 @@ lang: ru
 url: review/stevie-be-zet-archaic-modulation.html
 save_as: review/stevie-be-zet-archaic-modulation.html
 author: no8ectu
-wp_id: 3068
 category: Обзоры альбомов
 tags: ambient, idm
 summary: Сначала немного про лейбл. Recycle Or Die , дочерний лейбл Eye Q Music , специализировался на так называемой берлинской школе. В общем, выпускали «electronic mind music» , как они сами писали, и старались придать дальнейшее развитие классической немецкой школе и музыке в стиле ambient . Лейбл просуществовал всего 5 лет, и за это время на…

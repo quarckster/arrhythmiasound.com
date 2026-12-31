@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2013-al-bomy-mesta-26-50.html
 save_as: review/luchshee-v-2013-al-bomy-mesta-26-50.html
 author: Ник Завриев
-wp_id: 6006
 category: Обзоры альбомов
 tags: electronic, ambient, idm, best2013, modern classical, space
 summary: Во второй части длинного списка - несколько поп-альбомов, парочка ветеранских камбэков и по-прежнему много эмбиента. А в качестве бонуса - три отечественных альбома "вне зачёта".

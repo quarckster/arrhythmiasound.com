@@ -6,7 +6,6 @@ lang: ru
 url: media/stendeck-catch-the-midnight-girl.html
 save_as: media/stendeck-catch-the-midnight-girl.html
 author: Quarck
-wp_id: 2090
 category: Видео
 tags: idm, breaks
 summary: Спустя, наверное, месяц после анонса, выпуска трейлера (sic!) 7 мая увидел свет клип на трек Stendeck - Catch The Midnight Girl .

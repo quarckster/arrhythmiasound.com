@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-15.html
 save_as: podcast/grani-podcast/grani-radioshow-15.html
 author: grani
-wp_id: 2909
 category: Радиошоу "Грани"
 tags: idm, experimental, ambient
 summary: Приветствуем всех читателей и слушателей Arrhythmia Sound! Мы, Алексей и Денис, создатели радиопрограммы "Грани", которая выходит на радио Psychic Radio Station ( http://psyradio.com.ua ) уже полтора года. Мы стремимся познакомить наших слушателей с интересной интеллектуальной и экспериментальной электроникой. И теперь мы получили возможность публиковать свои выпуски здесь, за что благодарим Quarck\`a! В данный момент мы…

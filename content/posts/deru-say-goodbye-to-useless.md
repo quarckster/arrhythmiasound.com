@@ -7,7 +7,6 @@ lang: ru
 url: review/deru-say-goodbye-to-useless.html
 save_as: review/deru-say-goodbye-to-useless.html
 author: Quarck
-wp_id: 723
 category: Обзоры альбомов
 tags: glitch, hip hop, idm
 summary: Звезда лейблов Neo Ouija и Merck, спустя четыре года представляет нам своё новое творение. На этот раз пристанищем для музыканта cтал неизвестные для меня Mush Records, надеюсь их не постигнет та же участь что и двух предыдущих. «Say Goodbye To Useless » по праву можно назвать новой вехой в творчестве Deru. К глитчу и хип-хопу…

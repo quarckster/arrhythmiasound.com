@@ -7,7 +7,6 @@ lang: ru
 url: media/kettel-live-eindhoven.html
 save_as: media/kettel-live-eindhoven.html
 author: Quarck
-wp_id: 1888
 category: Видео
 tags: live
 summary: На своей страничке в Facebook Kettel выложил видео, где он в сентябре 2011 года выступает живьём в Temporary Art Centre. Играет совершенно новый трек Vertigo. Также в своём сообщении Реймер обмолвился о новом альбоме. Что ж надеемся и ждём.

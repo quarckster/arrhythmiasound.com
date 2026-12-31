@@ -7,7 +7,6 @@ lang: ru
 url: news/plaid-scintilli-anounce.html
 save_as: news/plaid-scintilli-anounce.html
 author: Quarck
-wp_id: 1315
 category: Новости
 summary: Стал доступен для предзаказа новый альбом Plaid. Пластинка под названием "Scintilli" выйдет 26 сентября на Warp Records. С 2008 года после выпуска одноимённого саундтрека к японскому фильму Heaven's Door от дуэта практически ничего не было слышно. Более того это первый за последние восемь лет студийный альбом группы. Сообщается, что диск будет выпущен в специальной "паззл-упаковке".
 image: /uploads/Plaid-Scintilli.jpg

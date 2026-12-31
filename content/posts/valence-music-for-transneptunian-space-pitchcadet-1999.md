@@ -6,7 +6,6 @@ lang: ru
 url: review/valence-music-for-transneptunian-space-pitchcadet-1999.html
 save_as: review/valence-music-for-transneptunian-space-pitchcadet-1999.html
 author: no8ectu
-wp_id: 4424
 category: Обзоры альбомов
 tags: ambient, drone
 summary: Сверкающий и многогранный камешек, но, к сожалению, покрывшийся пылью времени, лейбл Pitchcadet . Выросший из проекта Аарона Твиди M-Tec , в его квартире в Хелене, США. Дыхание лейбла на электронную музыку продолжалось пять лет, за это время вышло около 30 релизов. Учитывая, что Pitchcadet инди-лейбл, музыка выпускалась преимущественно на CDr и кассетах. В каталоге имеется единственная виниловая пластинка нашего соотечественника, Романа Белоусова aka Novel 23 "Melodies Of Childhood For Advanced Imagination", она вышла в 1999 году. Увлечение электронной музыкой у…

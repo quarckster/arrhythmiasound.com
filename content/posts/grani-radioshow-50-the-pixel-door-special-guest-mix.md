@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-50-the-pixel-door-special-guest-mix.html
 save_as: podcast/grani-podcast/grani-radioshow-50-the-pixel-door-special-guest-mix.html
 author: grani
-wp_id: 5335
 category: Радиошоу "Грани"
 tags: experimental, idm
 summary: Представляем вашему вниманию юбилейный выпуск Граней! В нем прозвучит гостевой микс замечательного российского проекта The Pixel Door (Милослав Киселев).

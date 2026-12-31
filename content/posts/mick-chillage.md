@@ -7,7 +7,6 @@ lang: ru
 url: interview/mick-chillage.html
 save_as: interview/mick-chillage.html
 author: no8ectu
-wp_id: 5482
 category: Интервью
 summary: " ...треки, которыми я горжусь больше всего, те, которые удивили меня, заставили меня однажды почесать голову и удивиться, как я вообще мог это сочинить?"
 image: /uploads/487466_10151964513128327_1389845990_n.jpg

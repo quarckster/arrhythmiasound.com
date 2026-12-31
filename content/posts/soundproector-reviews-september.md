@@ -7,7 +7,6 @@ lang: ru
 url: news/soundproector-reviews-september.html
 save_as: news/soundproector-reviews-september.html
 author: Quarck
-wp_id: 710
 category: Новости
 tags: dubstep, breakcore, idm, drum&bass
 summary: На Soundproector появились мои новые обзоры.

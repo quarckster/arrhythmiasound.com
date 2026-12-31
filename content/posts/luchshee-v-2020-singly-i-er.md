@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2020-singly-i-er.html
 save_as: review/luchshee-v-2020-singly-i-er.html
 author: Ник Завриев
-wp_id: 6625
 category: Обзоры альбомов
 tags: best2020, idm, ambient-techno, acid, electro, electronic, breakbeat, disco, techno
 summary: Не буду даже тешить себя иллюзиями, что мой топ в 2020-м отражает что-то, кроме состояния дел в моём собственном информационном пузыре. Но это в сущности и есть глобальный тренд – общие знаменатели, особенно в таком жанре, как электроника, окончательно исчезли, а картина в целом – не больше, чем совокупность таких вот пузырей.

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-12.html
 save_as: podcast/arrhythmia-podcast-12.html
 author: Quarck
-wp_id: 946
 category: Подкасты
 summary: В этом выпуске я немного увлёкся дабстепом, в первой половине послушаем Blackfilm, Ital Tek, Reso, Rony & Suzy и Niveau Zero. Не забывайте оставлять комментарии, мне всегда интересно знать ваше мнение.
 image: /uploads/aslogo-square.jpg

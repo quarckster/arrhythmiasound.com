@@ -6,7 +6,6 @@ lang: ru
 url: misc/arrhythmia-sound-in-vk.html
 save_as: misc/arrhythmia-sound-in-vk.html
 author: Quarck
-wp_id: 3126
 category: Разное
 summary: Теперь за обновлениями вашего любимого сайта можно будет следить и Вконтакте. Также в правой колонке помимо твиттера, фейсбука и других сервисов появилась кнопка этой социальной сети.
 ---

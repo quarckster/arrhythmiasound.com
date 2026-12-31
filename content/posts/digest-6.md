@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-6.html
 save_as: news/digest-6.html
 author: Quarck
-wp_id: 4385
 category: Новости
 summary: Вы же знали, что Proem ещё и художник? Превью следующего релиза Ominim Records. Напомню, что это лейбл дуэта Yimino. Loscil вместе с Келли Уайз (Kelly Wyse) сыграл трек Union Dusk на радио Sonarchy. А вот свежее интервью с Морганом. Biosphere сделал микс для сайта Secret Thirteen. Очень интересный треклист - все записи не позднее 1981…
 image: /uploads/Proem-Artwork.jpg

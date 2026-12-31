@@ -7,7 +7,6 @@ lang: ru
 url: review/klyxn-points-that-matter-konfac.html
 save_as: review/klyxn-points-that-matter-konfac.html
 author: Quarck
-wp_id: 847
 category: Обзоры альбомов
 summary: Прекрасный пол в электронной музыке явление редкое, а уж лейбл, список музыкантов которого состоит исключительно из девушек, вообще вряд ли себе кто мог представить. Тем не менее собрались, организовали и назвали всё это дело FEM Records, где FEM обозначает Female Electronic Musician. Буквально случайно наткнувшись на сайт FEM Records меня заворожила музыка одной из исполнительниц…
 image: /uploads/klyxn-konfac.jpeg

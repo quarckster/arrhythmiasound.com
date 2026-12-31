@@ -6,7 +6,6 @@ lang: ru
 url: media/beardyman-vs-doorly-vampire-skank.html
 save_as: media/beardyman-vs-doorly-vampire-skank.html
 author: Quarck
-wp_id: 2707
 category: Видео
 tags: dubstep
 summary: Не могу с вами не поделиться этим видео. Чумовая пародия от Beardyman и Doorly на Skrillex и тому подобный дабстеп//

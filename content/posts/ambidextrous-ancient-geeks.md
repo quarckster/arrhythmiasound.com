@@ -6,7 +6,6 @@ lang: ru
 url: tracks/ambidextrous-ancient-geeks.html
 save_as: tracks/ambidextrous-ancient-geeks.html
 author: Quarck
-wp_id: 2799
 category: Треки
 tags: ambient
 summary: Ambidextrous порадовал новым треком. Нас ждёт эмбиентный трип в лучших традициях лейблов Fax или Apollo.

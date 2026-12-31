@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_54.html
 save_as: podcast/ya_like_54.html
 author: no8ectu
-wp_id: 5748
 category: Подкасты
 tags: idm, ambient, ambient-techno
 summary: Я_like_54 отправит в мир дройдов и межгалактических полетов на звездолете 1978 года с командой The Droids ; мелодист и шифровщик из Англии – Plumbline ; чутко реагирующий на социальную обстановку в обществе проект Liq , упоминавшийся в 52 выпуске ; команда Original Rockers с прекрасным Push-Push!; не типичный Brain Eno с треком с неизданного альбомом…

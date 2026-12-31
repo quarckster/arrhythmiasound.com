@@ -6,7 +6,6 @@ lang: ru
 url: podcast/ya_like_vol_61.html
 save_as: podcast/ya_like_vol_61.html
 author: no8ectu
-wp_id: 6272
 category: Подкасты
 tags: idm, ambient
 summary: Я_like_61 открывает Christoffer Brus , сочетающий в себе IDM, lounge and metal, скромный Normal , чудеснейший и аналоговый Galaktlan , old shool урок от Aural Expansion в remixed by Mixmaster Morris, за 7,5 тысяч световых лет от Земли в созвездие Киль уносит музыка Tau Sagittarii , следующий правильной дорогой Arkanau и несколько треков от юзера…

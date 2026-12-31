@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2007.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2007.html
 author: Quarck
-wp_id: 1110
 category: Подкасты
 summary: 2007 год, на мой взгляд, был лучшим в карьерах таких проектов как Hecq и Proem, их треки вы услышите в этом миксе. Также интересными мне показались работы от Flaque, Legiac, Preston, Aaron Spectre, port-royal и других.
 image: /uploads/The-best-of-2007.jpg

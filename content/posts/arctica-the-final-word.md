@@ -6,7 +6,6 @@ lang: ru
 url: tracks/arctica-the-final-word.html
 save_as: tracks/arctica-the-final-word.html
 author: Quarck
-wp_id: 1835
 category: Треки
 tags: dubstep, ambient, modern classical
 summary: Хочу вас познакомить с совсем ещё молодым дуэтом из Манчестера. Два человека Бен Пикеринг (Ben Pickering) и Джон Мэйнард (Jon Maynard) в начале 2012 года решили создать группу под названием Arctica . В своей музыке они сплавляют оркестровое звучание, эмбиент и дабстеповые биты. Пока в их активе всего три трека, но начало выглядит многообещающе.

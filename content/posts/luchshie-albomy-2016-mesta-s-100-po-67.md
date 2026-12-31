@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshie-albomy-2016-mesta-s-100-po-67.html
 save_as: review/luchshie-albomy-2016-mesta-s-100-po-67.html
 author: Ник Завриев
-wp_id: 6386
 category: Обзоры альбомов
 tags: idm, ambient, acid, ambient-techno, shoegaze, space, electronic, experimental, krautrock, best2016
 summary: В продолжение уже наметившейся тенденции, всё самое интересное происходит в нишевых сценах. В этом году топ обошелся не только без мейнстримовых героев типа Фрэнка Оушена, но и без Moderat и даже без Афекс Твина. К тому же за бортом в этот раз оказались многие мои вчерашние фавориты вроде Umberto. При этом в сотне есть и совсем новые имена, и прямо-таки триумфальные камбэки.

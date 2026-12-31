@@ -7,7 +7,6 @@ lang: ru
 url: misc/best-of-2009.html
 save_as: misc/best-of-2009.html
 author: Quarck
-wp_id: 767
 category: Разное
 summary: Подведение итогов 2009 года. Оставляем свои списки самых лучших музыкантов, лейблов и компиляций.
 ---

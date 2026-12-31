@@ -7,7 +7,6 @@ lang: ru
 url: news/mobthrow-mutant-dubstep-vol-3-wake-week.html
 save_as: news/mobthrow-mutant-dubstep-vol-3-wake-week.html
 author: Quarck
-wp_id: 118
 category: Новости
 summary: Мои обзоры альбомов Mobthrow "Mutant Dubstep Vol. 3" и A Wake A Week "Little Black Cloud" появилсь на вебзине soundproector.ru
 image: /uploads/mutantdubstep3.jpg

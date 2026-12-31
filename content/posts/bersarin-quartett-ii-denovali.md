@@ -7,7 +7,6 @@ lang: ru
 url: review/bersarin-quartett-ii-denovali.html
 save_as: review/bersarin-quartett-ii-denovali.html
 author: Quarck
-wp_id: 1981
 category: Обзоры альбомов
 tags: modern classical, ambient
 summary: Сразу скажу, что второй альбом Bersarin Quartett оставил после себя двоякие чувства. С одной стороны это всё тот же эмбиент с неоклассическими вставками, чрезвычайно кинематографичный и образный. Однако, никакого даже намёка на бит вы не услышите, гениальные вещи наподобие " Mehr Als Alles Andere" остались в прошлом . Да, эти оркестровые сэмплы, скрипки, пианино звучат…

@@ -6,7 +6,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-the-best-of-2005.html
 save_as: podcast/arrhythmia-podcast-the-best-of-2005.html
 author: Quarck
-wp_id: 1099
 category: Подкасты
 summary: 2005 год наверное мой самый любимый.
 image: /uploads/The-best-of-2005.jpg

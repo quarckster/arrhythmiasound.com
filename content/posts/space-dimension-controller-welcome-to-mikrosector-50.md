@@ -7,7 +7,6 @@ lang: ru
 url: review/space-dimension-controller-welcome-to-mikrosector-50.html
 save_as: review/space-dimension-controller-welcome-to-mikrosector-50.html
 author: Ник Завриев
-wp_id: 5542
 category: Обзоры альбомов
 tags: techno, disco, electro, electronic, electrofunk, oldschool
 summary: Space Dimension Controller в кои-то веки записал концептуальный танцевальный альбом – не набор треков, а целостную историю с сюжетом.

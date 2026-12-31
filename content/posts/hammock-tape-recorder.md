@@ -6,7 +6,6 @@ lang: ru
 url: media/hammock-tape-recorder.html
 save_as: media/hammock-tape-recorder.html
 author: Quarck
-wp_id: 2721
 category: Видео
 tags: shoegaze, ambient
 summary: Hammock в преддверии выхода нового альбома сняли видео на трек "Tape Recorder". Пластинка выйдет в октябре этого года и будет называться "Departure Songs".

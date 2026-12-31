@@ -7,7 +7,6 @@ lang: ru
 url: reports/days-off-icebreaker-plays-eno.html
 save_as: reports/days-off-icebreaker-plays-eno.html
 author: Ник Завриев
-wp_id: 2652
 category: Репортажи
 summary: «Days Off», несмотря на название, никакого кажется отношения не имеющий к бельгийскому «10 Days Off» - еще один многодневный фестиваль, а точнее – серия концертов в Париже.
 image: /uploads/Days-Off.jpg

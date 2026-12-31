@@ -7,7 +7,6 @@ lang: ru
 url: reports/biosphere-king-s-place-london.html
 save_as: reports/biosphere-king-s-place-london.html
 author: Ник Завриев
-wp_id: 3766
 category: Репортажи
 summary: King’s Place , где проходил концерт Biosphere , оказался чем-то вроде гигантского ГЦСИ, то бишь арт-центром в несколько этажей с разными залами, мастерскими, выставками, кафе и прочей приятной фигней. Сегодняшнее мероприятие – часть многодневного фестиваля LIFEM (The London International Festival of Exploratory Music), где всяческие околоскандинавы играют разные экспериментальные штуки. Формат концерта – «классическая сидячка»,…
 image: /uploads/Biosphere-London-2012_4.jpg

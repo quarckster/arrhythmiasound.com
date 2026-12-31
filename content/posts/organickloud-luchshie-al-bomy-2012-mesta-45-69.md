@@ -7,7 +7,6 @@ lang: ru
 url: review/organickloud-luchshie-al-bomy-2012-mesta-45-69.html
 save_as: review/organickloud-luchshie-al-bomy-2012-mesta-45-69.html
 author: Ник Завриев
-wp_id: 4206
 category: Обзоры альбомов
 tags: ambient, ambient-techno, downtempo, idm, modern classical, shoegaze, dreampop, best2012
 summary: Общий итог музыкального 2012-го мне видится в некоем печальном противоречии. С одной стороны, хорошей, разной и очень интересной музыки много как никогда (впервые с альбомным рейтингом я не уложился в 50 позиций). С другой – стойкое ощущение что она по большому счету никому не нужна. Основная масса достойной музыки оказывается безнадёжно ниже радаров. Во всех,…

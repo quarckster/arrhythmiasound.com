@@ -7,7 +7,6 @@ lang: ru
 url: review/abjective-not-for-everyone-echomania-2012.html
 save_as: review/abjective-not-for-everyone-echomania-2012.html
 author: crypture
-wp_id: 3745
 category: Обзоры альбомов
 tags: ambient, idm, glitch
 summary: Проект “ Abjective ” стал результатом совместной музыкальной деятельности двух братьев из Санкт-Петербурга – Евгения и Вадима Паниных . По сути их совместная работа являет собой симбиоз двух противоположностей. Вадим, который так же имеет псевдоним DomainMeta , является творческой составляющей проекта Abjective. Мелодичными ландшафтами и творческими идеями проект наделен в большей степени от него. Евгений…

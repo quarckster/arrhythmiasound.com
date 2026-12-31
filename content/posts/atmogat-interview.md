@@ -7,7 +7,6 @@ lang: ru
 url: interview/atmogat-interview.html
 save_as: interview/atmogat-interview.html
 author: Quarck
-wp_id: 933
 category: Интервью
 summary: Интервью с немецким дуэтом Atmogat, выпустившими в конце 2009 года свой дебютный альбом "Trigger Events".
 image: /uploads/atmogat_01.jpg

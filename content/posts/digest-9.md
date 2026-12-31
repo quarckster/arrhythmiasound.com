@@ -7,7 +7,6 @@ lang: ru
 url: news/digest-9.html
 save_as: news/digest-9.html
 author: Quarck
-wp_id: 4624
 category: Новости
 summary: В этом выпуске интервью с Тимом Хекером и Machinedrum. Анонсы от Infinite Scale и Rednetic Recordings. Миксы от The Sight Below и Markus Guentner. Шикарное видео о творческом процессе Hecq. Новые релизы от Tineidae, Nimon, Ultimae Records, Field Rotation, Volor Flex, Legobyte. Больше подробностей в посте.
 image: /uploads/Tekkonkinkreet-bunkoban.jpg

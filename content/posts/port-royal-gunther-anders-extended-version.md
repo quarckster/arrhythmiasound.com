@@ -6,7 +6,6 @@ lang: ru
 url: media/port-royal-gunther-anders-extended-version.html
 save_as: media/port-royal-gunther-anders-extended-version.html
 author: Quarck
-wp_id: 2554
 category: Видео
 summary: Немного новостей от port-royal. После длительного тура по Восточной Европе квартет приступил к записи новой ипишки. Обещают выпустить в течение этого года. Помимо этого группа выложила на своём канале в YouTube новый клип. Постоянный режиссёр Sieva Diamantakos экранизировал трек Günther Anders [extended version] с альбома 2000-2010: The Golden Age Of Consumerism
 ---

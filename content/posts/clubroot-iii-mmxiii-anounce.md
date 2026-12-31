@@ -6,7 +6,6 @@ lang: ru
 url: news/clubroot-iii-mmxiii-anounce.html
 save_as: news/clubroot-iii-mmxiii-anounce.html
 author: Quarck
-wp_id: 1876
 category: Новости
 summary: LoDubs сегодня объявили о начале приёмов предварительных заказов на альбом Clubroot, который является завершающим в трилогии. Лонгплей будет выпущен на виниле, CD и в цифровом виде. Официальная дата релиза 7 мая 2012 года.
 image: /uploads/Clubroot-III-MMXII.jpg

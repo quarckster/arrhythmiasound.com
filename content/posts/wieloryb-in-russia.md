@@ -7,7 +7,6 @@ lang: ru
 url: interview/wieloryb-in-russia.html
 save_as: interview/wieloryb-in-russia.html
 author: Quarck
-wp_id: 5397
 category: Интервью
 summary: 17 и 18 мая у любителям тяжелой электроники и индустриальной музыки ждёт настоящий праздник. Kirty Promo при поддержке польского культурного центра представляют российской публике ярких представителей легендарных лейблов Hands Production и Ant-Zen, а также резидентов Antyscena - Wieloryb и Sabes. Arrhythmia Sound в свою очередь представляет интервью с Ивоном и Павлом.
 image: /uploads/wieloryb-on-stage.jpg

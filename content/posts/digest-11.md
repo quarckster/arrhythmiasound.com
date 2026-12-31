@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-11.html
 save_as: news/digest-11.html
 author: Quarck
-wp_id: 4758
 category: Новости
 summary: Новости и анонсы от Telefon Tel Aviv, Losicl, Pan•American, Lee Norris. Миксы от Andrea Parker, Aaron Spectre и Gabe Koch (Merck), чумовой диджей-сет от Андреаса Тиллиандера. Видео от Dreissk, Kangding Ray, Olafur Arnalds, Fizzarum. Новые релизы от Solar Fieds, Ant-Zen, Abstract Reflections, n5MD и другие новости
 image: /uploads/funckarma.jpg

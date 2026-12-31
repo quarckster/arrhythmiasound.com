@@ -7,7 +7,6 @@ lang: ru
 url: news/comaduster-signed-on-tympanik-audio.html
 save_as: news/comaduster-signed-on-tympanik-audio.html
 author: Quarck
-wp_id: 1591
 category: Новости
 summary: В семействе Tympanik Audio ожидается пополнение. На лейбл подписали новый проект под названием Comaduster , пластинка Hollow Worlds должна выйти в этом году. Единственным участником проекта является продюсер и саунддизайнер из Канады Real Cardinal . В 2009 году он выпустил миниальбом Slip Through , прослушать и скачать бесплатно который вы можете ниже. На мой взгляд…
 ---

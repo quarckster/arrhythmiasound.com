@@ -7,7 +7,6 @@ lang: ru
 url: review/secede-tryshasla-sending-orbs-2005.html
 save_as: review/secede-tryshasla-sending-orbs-2005.html
 author: Quarck
-wp_id: 88
 category: Обзоры альбомов
 tags: ambient, idm
 summary: Не знаю почему, но 2005 год вышел богатым на электронную музыку причём самого высокго уровня. Выходило много альбомов достойных внимания, как от известных исполнителей, так и от новичков. Леннард ван дер Ласт, он же Secede, в 2005 году уже имел в своей дискографии один лонгплей "Bye Bye Gridlock Traffic" (Merck) и один неизданный для Neo…

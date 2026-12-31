@@ -7,7 +7,6 @@ lang: ru
 url: review/wisp-mrs-jynx-from-us-to-you.html
 save_as: review/wisp-mrs-jynx-from-us-to-you.html
 author: Quarck
-wp_id: 1782
 category: Обзоры альбомов
 tags: idm
 summary: Интересный сюрприз преподнёс what.cd . Всплыл совместный сплит-альбом "From Us To You" от двух замечательных людей Wisp и Mrs Jynx . Вообще-то он должен лежать в открытом доступе на сайте Рейда Данна, но ссылка почему-то не активна, поэтому думаю ничего страшного не будет, если я выложу его здесь. Кстати, вы можете свободно скачать кое-какие другие…

@@ -7,7 +7,6 @@ lang: ru
 url: news/the-flashbulb-opus-at-the-end-of-everything.html
 save_as: news/the-flashbulb-opus-at-the-end-of-everything.html
 author: Quarck
-wp_id: 1573
 category: Новости
 tags: instrumental, breakcore
 summary: Очередной альбом Бена Джордана aka The Flashbulb. Opus At The End Of Everything by The Flashbulb

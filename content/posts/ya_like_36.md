@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_36.html
 save_as: podcast/i_like/ya_like_36.html
 author: no8ectu
-wp_id: 2406
 category: Я_like
 tags: idm, ambient
 summary: Я_like_36 подарит летом прохладное и освежающее дыхание Арктики от ambient проекта Stormloop, станет известно любимое стихотворение репликанта Роя Батти, а также как творчество Ф. Дика влияет на музыкантов, и разжимающий idm саунд немцев Crunch расставит все точки над i.

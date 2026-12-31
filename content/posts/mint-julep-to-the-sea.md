@@ -7,7 +7,6 @@ lang: ru
 url: media/mint-julep-to-the-sea.html
 save_as: media/mint-julep-to-the-sea.html
 author: Quarck
-wp_id: 1713
 category: Видео
 summary: Новый официальный клип от Mint Julep. На этот раз "экранизировали" трек To The Sea
 ---

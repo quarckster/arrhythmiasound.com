@@ -7,7 +7,6 @@ lang: ru
 url: review/infinte-scale-ad-infinitum-rednetic.html
 save_as: review/infinte-scale-ad-infinitum-rednetic.html
 author: Quarck
-wp_id: 116
 category: Обзоры альбомов
 tags: hip hop, ambient, idm
 summary: Вы, наверное, уже заметили, что я неравнодушен к творчеству этого музыканта, постоянно о нём упоминаю. Любовь к его музыке была у меня, так сказать с первого взгляда и началась она с трека "My Aquatic Life". C тех пор я начал внимательно следить за карьерой Infinite Scale, несколько раз связывался с ним по email и скупил…

@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_46.html
 save_as: podcast/i_like/ya_like_46.html
 author: no8ectu
-wp_id: 3900
 category: Я_like
 summary: Я_like_46 расскажет, как подобно Johan Agebjörn ценить свое время; neoclassic от молодых и перспективных Ólafur Arnalds & Nils Frahm; олдовый chillout от M-Age; эмоциональное techno от Influx, проекта James Bernard; атмосферный Kobko; поможет узнать, что объединяет Уильяма Блейка, Олдоса Хаксли, Джима Моррисона и Deep Space Network; и remix от SashaLovestar на композицию от Ólafur & Nils.
 ---

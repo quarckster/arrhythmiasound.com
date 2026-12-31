@@ -6,7 +6,6 @@ lang: ru
 url: review/digest-review-2.html
 save_as: review/digest-review-2.html
 author: Ник Завриев
-wp_id: 5727
 category: Обзоры альбомов
 tags: ambient, dark ambient, electronic, experimental, idm, industrial, modern classical, space
 summary: Во втором выпуске дайджеста рецензий - свежий эмбиент-альбом Sense, новая порция ретро-электроники от Стива Мура, тревожный этно-IDM в исполнении дуэта Geomatic & Lagowski, а также минимализм по заветам Стива Райха от канадца CFCF, еще не так давно игравшего диско.

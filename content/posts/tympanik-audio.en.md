@@ -7,7 +7,6 @@ lang: en
 url: en/interview/tympanik-audio.html
 save_as: en/interview/tympanik-audio.html
 author: Quarck
-wp_id: 102
 category: Интервью
 summary: First of all, Paul, I want to greet you. Your label Tympanik Audio in the past year has produced a lot of music of the highest quality. What do you think is the key to success in the music publishing? Greetings to you. Thank you for your compliment. To answer your question: I think there…
 image: /uploads/tympanikaudio.jpg

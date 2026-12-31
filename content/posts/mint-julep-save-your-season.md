@@ -7,7 +7,6 @@ lang: ru
 url: review/mint-julep-save-your-season.html
 save_as: review/mint-julep-save-your-season.html
 author: Quarck
-wp_id: 1479
 category: Обзоры альбомов
 tags: indie, dreampop
 summary: Не часто на Arrhythmia Sound можно встретить обзоры “неэлектронной” музыки. Но в случае с альбомом “Save Your Season” я не мог просто так оставить его без внимания. Во-первых, это один из проектов очень любимого мной Helios (Keith Kennif). Помимо него в группе участвует его жена Холли. Во-вторых, ещё с выпуска ипишки “Adorn” мне было крайне…

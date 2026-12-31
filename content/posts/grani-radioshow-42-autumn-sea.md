@@ -7,7 +7,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-42-autumn-sea.html
 save_as: podcast/grani-podcast/grani-radioshow-42-autumn-sea.html
 author: grani
-wp_id: 3614
 category: Радиошоу "Грани"
 tags: ambient, post-rock
 summary: В этом выпуске Вы услышите ambient и post-rock.

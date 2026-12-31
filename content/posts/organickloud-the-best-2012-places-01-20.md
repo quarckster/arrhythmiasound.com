@@ -7,7 +7,6 @@ lang: ru
 url: review/organickloud-the-best-2012-places-01-20.html
 save_as: review/organickloud-the-best-2012-places-01-20.html
 author: Ник Завриев
-wp_id: 4255
 category: Обзоры альбомов
 tags: best2012, ambient, electronic, idm, space
 summary: Двадцатка лучших альбомов крайне урожайного на хорошую музыку 2012-го.

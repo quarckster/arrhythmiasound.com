@@ -7,7 +7,6 @@ lang: ru
 url: review/mogwai-a-wrenched-virile-lore.html
 save_as: review/mogwai-a-wrenched-virile-lore.html
 author: Ник Завриев
-wp_id: 4123
 category: Обзоры альбомов
 tags: post-rock, ambient, idm, space
 summary: К теме ремиксов на свои треки Mogwai долго не возвращались почти 15 лет, но теперь решили эксперимент повторить и сделали это весьма удачно.

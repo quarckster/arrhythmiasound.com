@@ -7,7 +7,6 @@ lang: ru
 url: podcast/i_like/ya_like_vol_50.html
 save_as: podcast/i_like/ya_like_vol_50.html
 author: no8ectu
-wp_id: 4725
 category: Я_like
 summary: Я_like_50 передаст привет из первого выпуска вместе с Kattoo ; привет из Японии от мелодичного Shako-Pani ; Beaumont Hannant такой YO3 , композиция малоизвестного проекта Бомонда; "трек космических задир" от Eu & Tenzor ; глубокая музыка о высоких замках от Galaxy ; disco от DDK , эксклюзивный трек танцевального проекта Ambidextrous; чувственная композиция про китов…
 image: /uploads/cover_winter.jpg

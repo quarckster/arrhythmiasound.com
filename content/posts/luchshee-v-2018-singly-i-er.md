@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2018-singly-i-er.html
 save_as: review/luchshee-v-2018-singly-i-er.html
 author: Ник Завриев
-wp_id: 6490
 category: Обзоры альбомов
 tags: best2018, ambient, downtempo, idm, electronic, space, techno, breakbeat, detroit, electro
 summary: Пару лет подряд у меня было ощущение, что годовой топ рано или поздно превратится из альбомного в такой вот рейтинг "коротких форм", но кажется, альбомы хоронить еще рано. По крайней мере, в 2018-м рейтинг ЕР даже сократился с двадцати пяти позиций до пятнадцати. Лейблом года для меня стал FireScope и отмечать этот факт стоит именно здесь, в топе ЕР. Тот случаЙ, когда ждешь каждого релиза и почти никогда не разочаровываешься. Старые герои вроде Bordello A Parigi или Analogical Force тоже…

@@ -7,7 +7,6 @@ lang: ru
 url: review/proem-till-theres-no-breath-nonresponse.html
 save_as: review/proem-till-theres-no-breath-nonresponse.html
 author: Quarck
-wp_id: 133
 category: Обзоры альбомов
 tags: dark ambient
 summary: Ни больше ни меньше, а два года понадобилось Ричарду Бейли на создание очередного альбома, который называется "Till There's No Breath". Пластинка преисполнена особенной мрачной атмосферой, что-то подобное Proem уже делал в "Darker Still", релизе, вышедшем на цифровом саблейбле n5MD En:peg Digital. Однако, работа 2009 года звучит, на мой взгляд, всё-таки поинтересней. Вот уж казалось, что…

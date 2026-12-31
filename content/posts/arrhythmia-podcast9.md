@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast9.html
 save_as: podcast/arrhythmia-podcast9.html
 author: Quarck
-wp_id: 749
 category: Подкасты
 summary: Выпуск подкаста Arrhythmia Sound за сентябрь навеян осенним настроением.
 image: /uploads/aslogo-square.jpg

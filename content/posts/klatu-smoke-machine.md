@@ -7,7 +7,6 @@ lang: ru
 url: tracks/klatu-smoke-machine.html
 save_as: tracks/klatu-smoke-machine.html
 author: Quarck
-wp_id: 1935
 category: Треки
 tags: dubstep, future garage
 summary: Klātu на своей странице в фейсбуке попросил прислать ему картинки для вдохновения. Из дюжины он выбрал одну и сделал по её мотивом трек, который вы можете прослушать ниже.

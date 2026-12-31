@@ -7,7 +7,6 @@ lang: en
 url: en/podcast/i_like/ya_like_38.html
 save_as: en/podcast/i_like/ya_like_38.html
 author: no8ectu
-wp_id: 2755
 category: Я_like
 tags: idm, ambient
 summary: Последовательность битов в крабовидной туманности от Bitstream , мелодичность Boc Scadet , «Probably Never» от Bola , стихи/треки от француза aAirial и эксклюзивное участие Autechre в Gonzo Circus. buy injectable steroids zp8497586rq

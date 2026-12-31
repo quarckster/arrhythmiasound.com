@@ -7,7 +7,6 @@ lang: ru
 url: review/luchshee-v-2020-mesta-34-66.html
 save_as: review/luchshee-v-2020-mesta-34-66.html
 author: Ник Завриев
-wp_id: 6638
 category: Обзоры альбомов
 tags: best2020, ambient, ambient-techno, breakbeat, disco, balearic, space, synth, idm, electro
 summary: Во второй части топа - джаз, электро, экспериментальные страшилки, модерновый брейкбит, много IDM и отдельная номинация без места.

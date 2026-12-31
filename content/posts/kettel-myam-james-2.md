@@ -7,7 +7,6 @@ lang: ru
 url: news/kettel-myam-james-2.html
 save_as: news/kettel-myam-james-2.html
 author: Quarck
-wp_id: 123
 category: Новости
 summary: Сегодня в своём блоге на MySpace Reimer Eising (Kettel) сообщил, что его новый альбом Myam James 2 почти готов. Он отправил его на премастеринг, который, кстати, будет выполнять никто иной как Benn Jordan (The Flashbulb). Пластинка должна выйти в мае на Sending Orbs. Вот что пишет Kettel про новый альбом: Дорогие слушаетели, Я счастлив, освобожден…
 ---

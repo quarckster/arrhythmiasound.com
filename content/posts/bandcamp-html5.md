@@ -7,7 +7,6 @@ lang: ru
 url: misc/bandcamp-html5.html
 save_as: misc/bandcamp-html5.html
 author: Quarck
-wp_id: 1822
 category: Разное
 summary: Да, я тоже считаю, что Стив был прав. Давайте ускорим смерть флэша и начнём использовать везде где только можно html5. Самый заметный музыкальный сервис, который практически полностью перешёл на на этот формат это Soundcloud . Другие крупные сайты такие как Bandcamp или Youtube по умолчанию используют флэш, но в них есть возможность переключения на html5.…
 image: /uploads/bandcamp_html5.png

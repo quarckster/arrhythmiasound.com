@@ -7,7 +7,6 @@ lang: ru
 url: review/frank-riggio-anamorphose.html
 save_as: review/frank-riggio-anamorphose.html
 author: Quarck
-wp_id: 811
 category: Обзоры альбомов
 tags: experimental, leftfield, idm
 summary: Знатный подарок преподнесли нам Spectraliquid и Frank Riggio под новый год. Альбом «Anamorphose» доступен для свободного скачивания аж в двух форматах mp3 320 и wav. Честно говоря об этом музыканте никогда не слышал, но слежу за деятельностью Spectraliquid. Очень здорово, что этот артист и лейбл нашли друг друга, поскольку как мне кажется «Anamorphose» отлично впишется…

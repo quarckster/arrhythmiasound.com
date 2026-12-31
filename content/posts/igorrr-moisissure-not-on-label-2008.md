@@ -7,7 +7,6 @@ lang: ru
 url: review/igorrr-moisissure-not-on-label-2008.html
 save_as: review/igorrr-moisissure-not-on-label-2008.html
 author: Quarck
-wp_id: 101
 category: Обзоры альбомов
 tags: breakcore, baroquecore
 summary: Слушайте, слушайте, потому что вы больше нигде такого услышите. Представьте, что было бы если бы церковный органист сошёл с ума, научился петь гроулом, освоил все предмудрости работы со звуком на компьютере, умел отбивать на барабанной установке ритмы а-ля Slipknot, а на драм машине а-ля Venetian Snares, его любимым инструментом была бы латинская гитара, слушал музыку…

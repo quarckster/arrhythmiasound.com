@@ -7,7 +7,6 @@ lang: ru
 url: podcast/arrhythmia-podcast-4.html
 save_as: podcast/arrhythmia-podcast-4.html
 author: Quarck
-wp_id: 128
 category: Подкасты
 summary: Этот выпуск я решил посвятить такому направлению музыки, как неоклассика. Для вас будут звучать следующие композиции: Max Richter - Lullaby From The Westcoast Sleepers; Arvo P?rt - F?r Alina; Harold Budd/Ruben Garcia/Daniel Lentz - La Casa Bruja; Julien Neto - VI; Jacaszek - Taniec; J?hann J?hannsson - The Rocket Builder (Lo Pan!); Max Richter -…
 ---

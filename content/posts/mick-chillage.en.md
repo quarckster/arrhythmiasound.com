@@ -7,7 +7,6 @@ lang: en
 url: en/interview/mick-chillage.html
 save_as: en/interview/mick-chillage.html
 author: no8ectu
-wp_id: 5482
 category: Интервью
 summary: Please, tell us about your radio activity. What for you the most important in the program, how do you choose the tracks for broadcast\\air, whether you are writing a text in advance? And \\write\\ how to listen to your program of Russian-speaking audience, what they should do. My Radio activity started back in the mid…
 image: /uploads/487466_10151964513128327_1389845990_n.jpg

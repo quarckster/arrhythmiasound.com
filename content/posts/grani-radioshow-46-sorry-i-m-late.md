@@ -6,7 +6,6 @@ lang: ru
 url: podcast/grani-podcast/grani-radioshow-46-sorry-i-m-late.html
 save_as: podcast/grani-podcast/grani-radioshow-46-sorry-i-m-late.html
 author: grani
-wp_id: 4596
 category: Радиошоу "Грани"
 tags: idm, experimental
 summary: Здравствуй, дорогой слушатель. Название микса [скорее всего] не отражает его содержания, а является нашим способом [наиболее публично] извиниться [именно] перед тобой за [гигантский] перерыв в вещании. Надеемся, такого [больше] не повторится. Извини, мы опоздали!

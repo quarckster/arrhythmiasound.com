@@ -7,7 +7,6 @@ lang: ru
 url: review/various-artists-aquarius-dronarivm.html
 save_as: review/various-artists-aquarius-dronarivm.html
 author: Quarck
-wp_id: 5144
 category: Обзоры альбомов
 tags: ambient, drone, experimental
 summary: Дрон-эмибент компиляция от московского лейбла Dronarivm. Под кураторством Бартоша Дзядоша (Pleq) удалось собрать на одной пластинке такие известные имена как Marsen Jules, Loscil, Fabio Orsi, Pjusk, Machinefabriek, Offthesky, Melodium, Pillowdiver и т.д. В общей сложности 15 треков от музыкантов из 10 стран.

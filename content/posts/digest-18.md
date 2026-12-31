@@ -6,7 +6,6 @@ lang: ru
 url: news/digest-18.html
 save_as: news/digest-18.html
 author: Quarck
-wp_id: 5303
 category: Новости
 summary: На этой неделе вышло довольно много интересных интервью. Начнём с Official AMA от Tycho на реддите. Далее интервью Уве Шмдит ( Atom TM ) для faceslaces.com. Парни из quejournal поговорили с Sun Glitters . Свежее интервью Lucy - главы техно-лейбла Stroboscopic Artefacts . И последнее интервью на сегодня - это лейбл-профиль Ultimae Records на Headphone Commute. В Калифорнии поставил балет (!) по игре Machinarium. На страничке в фейсбуке можно посмотреть декорации и костюмы. На faceslaces.com также поделились пятёркой лучших альбомов…
 image: /uploads/cooh-rebirth.jpg

@@ -7,7 +7,6 @@ lang: ru
 url: media/essay-coma-deceptive.html
 save_as: media/essay-coma-deceptive.html
 author: Quarck
-wp_id: 1853
 category: Видео
 tags: ambient, shoegaze, electronic
 summary: Неофициальное видео на красивый трек от Essáy и CoMa.

@@ -7,7 +7,6 @@ lang: ru
 url: misc/mix-for-headphonecommute.html
 save_as: misc/mix-for-headphonecommute.html
 author: Quarck
-wp_id: 681
 category: Разное
 summary: Специально для headphonecommute.com я сделал эмбиентный микс, все подробности в статье.
 image: /uploads/headphone-commute.jpg

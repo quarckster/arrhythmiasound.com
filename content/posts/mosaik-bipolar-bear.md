@@ -6,7 +6,6 @@ lang: ru
 url: tracks/mosaik-bipolar-bear.html
 save_as: tracks/mosaik-bipolar-bear.html
 author: Quarck
-wp_id: 2804
 category: Треки
 tags: idm
 summary: Давненько ничего не было слышно от Mosaik, и вот недавно на днях он выложил в сеть трек Bipolar Bear. Эта вещь звучала на недавно прошедшем мероприятии Edison 2012 demoparty.

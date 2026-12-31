@@ -6,7 +6,6 @@ lang: ru
 url: podcast/i_like/ya_like_41.html
 save_as: podcast/i_like/ya_like_41.html
 author: no8ectu
-wp_id: 3575
 category: Я_like
 tags: idm, artcore, ambient-techno
 summary: В Я_like_41 мы попытается побольше узнать об ambienttechno у малодоступного Squid ; осеннее вступление от Питерских асов- Карибасов ; географические idm изыски на Boltfish ; если музыка «изнутри» звучит, то это Pete and Richie; удивительное artcore откровение от ребят из Global Communication ; в объятьях осенних улиц под Ижевские ритмы. Самая осенняя композиция от D-Pulse…

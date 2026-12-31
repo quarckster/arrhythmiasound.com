@@ -7,7 +7,6 @@ lang: ru
 url: news/new-logo-arrhythmia-sound.html
 save_as: news/new-logo-arrhythmia-sound.html
 author: Quarck
-wp_id: 1035
 category: Новости
 summary: Один из читателей Arrhythmia Sound любезно предоставил свою разработку логотипа на безвозмездной основе. Зовут этого человека Андрей Кивер. Андрей, спасибо тебе большое!
 image: /uploads/logo_square.jpg
