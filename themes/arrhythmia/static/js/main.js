@@ -169,12 +169,5 @@
     };
     openYear(false);
     addEventListener('hashchange', function () { openYear(true); });
-    var sort = document.querySelector('[data-archive-sort]');
-    sort.parentElement.hidden = false;
-    sort.addEventListener('change', function () {
-      document.querySelectorAll('.year .rows').forEach(function (list) {
-        Array.prototype.slice.call(list.children).reverse().forEach(function (item) { list.append(item); });
-      });
-    });
   }
 })();

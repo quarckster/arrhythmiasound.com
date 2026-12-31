@@ -7,7 +7,6 @@
     <nav class="pills" aria-label="Год" data-years>
         {% for year, items in years %}<a href="#y{{ year }}">{{ year }}</a>{% endfor %}
     </nav>
-    <div class="selects" hidden><select name="sort" aria-label="Порядок" data-archive-sort><option value="">Сначала новые</option><option value="old">Сначала старые</option></select></div>
 </div>
 {% for year, items in years %}
 {% set n = items|length %}
