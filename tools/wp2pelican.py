@@ -2,7 +2,8 @@
 """Convert the WordPress database (wordpress/wp.sqlite) into Pelican content.
 
 Outputs:
-  content/posts/*.html        articles (RU) and *.en.html translations
+  content/posts/*.html        articles (RU) and *.en.html translations;
+                              tools/html2md.py then turns them into Markdown
   content/pages/*.html        pages (RU / EN)
   content/redirects/*.html    hidden pages rendering a meta-refresh redirect
   content/uploads/            copy of wp-content/uploads

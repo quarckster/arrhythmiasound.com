@@ -194,6 +194,8 @@ def clean(soup):
     for node in soup.find_all("p"):
         if not node.get_text(strip=True).replace("\xa0", "") and not node.find(True):
             node.decompose()
+    for link in soup.find_all("a", href=re.compile(r"^(?:https?:)?//")):
+        link["target"] = "_blank"
     for image in soup.find_all("img"):
         image["loading"] = "lazy"
         if image.get("alt") is None:
