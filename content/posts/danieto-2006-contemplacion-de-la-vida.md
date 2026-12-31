@@ -13,6 +13,4 @@ summary: Чилийский вундеркинд Daniel Nieto вновь пор�
 image: /uploads/Danieto-Contemplación-De-La-Vida-Inerte.jpeg
 ---
 
-[![Danieto - Contemplacion De La Vida Inerto](http://1.bp.blogspot.com/_j2dAs6eJUy4/SA2lJHhdq3I/AAAAAAAAA7w/GVZt9NsGiAE/s400/cover.jpg "Danieto - Contemplacion De La Vida Inerto"){style="display: block; text-align: center; margin: 0pt auto 10px" width=300 height=300}](http://1.bp.blogspot.com/_j2dAs6eJUy4/SA2lJHhdq3I/AAAAAAAAA7w/GVZt9NsGiAE/s1600-h/cover.jpg)
-
 Чилийский вундеркинд **Daniel Nieto** вновь поражает нас своим оригинальным звучанием. В этом альбоме **Danieto** продолжает развивать идеи и находки, которые так нам понравились в **Cirugia Casual**. Но всё же звучание несколько отличается от предыдущей работы, композиции стали более абстрактными, айдиэмными, даб появляется только в **Pipa Master** и **Ocaso Incierto**. Не сказать, что альбом не удался, он намного лучше чем **Prebuffer-Abducibot**, но до уровня моего любимого **Cirugia Casual** не дотягивает.

@@ -27,17 +27,7 @@
 </header>
 
 <div class="column">
-{% if v.layout == 'review' %}
-<div class="feature feature--article">
-    <img src="{{ SITEURL }}{{ v.image }}" alt="Обложка: {{ v.title|e }}" width="420" height="420">
-    <div>
-        <p class="eyebrow">{{ (v.genres[:3]|join(' / ') or v.label)|e }}</p>
-        <h2>{{ (v.album.name if v.album else v.title)|e }}</h2>
-        <p>{% if v.album %}{{ v.album.artist|e }}{% if v.album.label %} · {{ v.album.label|e }}{% endif %} · {{ v.album.year }}{% else %}{{ v.excerpt|e }}{% endif %}</p>
-        <a class="button" href="{{ SITEURL }}/">На главную{{ ui.icon('button') }}</a>
-    </div>
-</div>
-{% elif v.layout == 'podcast' %}
+{% if v.layout == 'podcast' %}
 <div class="episode-top episode-top--article">
     <div class="episode-top__media">{{ ui.cover(article, True) }}</div>
     <div>
@@ -50,7 +40,12 @@
 
 {% if v.has_text %}
 <div class="prose prose--{{ v.layout }}">
-    {% if v.layout == 'ranking' and v.image %}<img class="prose__cover" src="{{ SITEURL }}{{ v.image }}" alt="" width="280" height="280">{% endif %}
+    {% if v.layout in ('review', 'ranking') and v.image %}
+    <figure class="prose__cover">
+        <img src="{{ SITEURL }}{{ v.image }}" alt="{% if v.layout == 'review' %}Обложка: {{ v.title|e }}{% endif %}" width="280" height="280">
+        {% if v.album %}<figcaption>{% if v.album.label %}{{ v.album.label|e }}, {% endif %}{{ v.album.year }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
     {{ v.body }}
 </div>
 {% endif %}
