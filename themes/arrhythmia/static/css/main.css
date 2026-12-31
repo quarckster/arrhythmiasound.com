@@ -78,7 +78,10 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
 
 /* Header */
 .site-header { display: flex; align-items: center; min-height: 88px; border-bottom: 1px solid var(--line-soft); }
-.brand { margin-right: auto; color: var(--ink); font-size: 32px; font-weight: 600; line-height: 1.1; white-space: nowrap; }
+.brand { display: flex; align-items: center; gap: 14px; margin-right: auto; color: var(--ink); font-size: 32px; font-weight: 600; line-height: 1.1; white-space: nowrap; }
+/* The logo by Andrey Kiver (2010): light rays on a grey square */
+.brand__logo { flex: none; width: 56px; height: 56px; background: #fff; }
+.brand__logo::before { content: ''; display: block; height: 100%; background: #5c6e73; mask: url(../img/logo.svg) center / contain no-repeat; }
 .site-nav { display: flex; gap: 32px; margin-right: 20px; color: var(--ink); font-size: 15px; font-weight: 500; line-height: 1.4; }
 .dark .site-nav { color: var(--text); }
 .site-nav a:hover, .site-nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
@@ -348,7 +351,8 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
 
 @media (max-width: 1100px) {
   .site-nav { gap: 24px; margin-left: 24px; }
-  .brand { font-size: 26px; }
+  .brand { gap: 12px; font-size: 26px; }
+  .brand__logo { width: 48px; height: 48px; }
   .duo { gap: 48px; }
   .hero__vinyl { width: 34vw; }
   .feature { gap: 48px; }
@@ -357,12 +361,17 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
   .podcast-panel { grid-template-columns: 260px 1fr; gap: 40px; }
   .episode-top { gap: 40px; }
 }
+@media (max-width: 900px) {
+  .site-nav { gap: 16px; margin-right: 16px; }
+  .brand { font-size: 23px; }
+}
 @media (max-width: 780px) {
   :root { --below-head: 32px; }
   body { font-size: 16px; }
   main { padding-bottom: 80px; }
   .site-header { flex-wrap: wrap; gap: 14px 0; padding: 18px 0 14px; }
-  .brand { font-size: 24px; }
+  .brand { gap: 10px; font-size: clamp(18px, 5.6vw, 24px); }
+  .brand__logo { width: 40px; height: 40px; }
   .site-nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 12px; }
   .hero { padding-top: 48px; }
   .hero__vinyl { display: none; }
@@ -397,5 +406,9 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
   .site-footer { padding-top: 48px; }
   .site-footer__top { flex-direction: column; padding-bottom: 32px; }
   .site-footer nav, .site-footer__more { justify-content: flex-start; gap: 12px 24px; }
+}
+@media (max-width: 350px) {
+  .brand { gap: 8px; }
+  .brand__logo { width: 28px; height: 28px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
