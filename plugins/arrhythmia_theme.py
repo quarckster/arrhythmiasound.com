@@ -202,6 +202,13 @@ def clean(soup):
             image["alt"] = ""
 
 
+def page_body(content):
+    """Pages get the same treatment as the text of articles."""
+    soup = BeautifulSoup(content, "html.parser")
+    clean(soup)
+    return str(soup)
+
+
 def rank_entries(soup):
     """`<p><strong>33. Artist "Album" (Label)</strong>` -> numbered heading."""
     found = 0
@@ -484,6 +491,7 @@ def add_filters(pelican):
     filters = pelican.settings.setdefault("JINJA_FILTERS", {})
     filters.setdefault("plain", plain)
     filters.setdefault("shorten", shorten)
+    filters.setdefault("page_body", page_body)
     filters.setdefault("listing_name", listing_name)
 
 

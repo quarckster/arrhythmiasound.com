@@ -8,7 +8,7 @@ Static version of the Arrhythmia Sound WordPress blog, generated with
 | Path | What |
 |------|------|
 | `content/posts/` | 431 articles (RU) + 30 English translations (`*.en.md`), Markdown with frontmatter; posts with their own `template` (the 2026 lists) are HTML |
-| `content/pages/` | about, contacts, links, subscribe, donate, search (+ EN where WordPress had it) |
+| `content/pages/` | about, contacts, links, subscribe, donate, search (+ EN where WordPress had it), Markdown with frontmatter |
 | `content/redirects/` | hidden pages rendered as meta-refresh stubs for old URLs (see `redirects.txt`) |
 | `content/uploads/` | `wp-content/uploads` copied verbatim, served at `/uploads/` |
 | `content/extra/` | favicon, robots.txt, `custom.css` (legacy WordPress styling for Papyrus; the current theme has its own) |
@@ -19,16 +19,17 @@ Static version of the Arrhythmia Sound WordPress blog, generated with
 | `wp_generated.py` | slug mappings + menu generated from the database, imported by `pelicanconf.py` |
 | `tools/sqldump2sqlite.py` | mysqldump → SQLite (only the tables we need) |
 | `tools/wp2pelican.py` | SQLite → `content/`, `wp_generated.py`, `redirects.txt`; validates URLs against the last live `sitemap.xml` |
-| `tools/html2md.py` | `content/posts/*.html` → Markdown, checking that every post still renders the same |
+| `tools/html2md.py` | `content/posts/*.html` and `content/pages/*.html` → Markdown, checking that everything still renders the same |
 | `tools/make_overrides.py` | theme templates → `templates_overrides/` |
 | `tools/check_links.py` | verifies every local link in `output/` resolves to a file |
 | `.github/workflows/pages.yml` | builds the site and deploys it to GitHub Pages on every push to `main` |
 
-### Posts
+### Posts and pages
 
 The frontmatter is plain `key: value` lines between `---`, read by Pelican rather than by a
 YAML parser: do not put values in quotes. Players (`<iframe>`), tables with special layout
 and the archived comments are HTML inside the Markdown; leave a blank line around them.
+Markdown inside a `<div>` works when the tag has `markdown="1"`.
 Image attributes go in braces: `![alt](/uploads/x.jpg "title"){.alignright width=300}`.
 
 ### Theme
@@ -70,7 +71,7 @@ make convert                # dump -> wordpress/wp.sqlite -> content/ (Markdown 
 make overrides              # after updating themes/papyrus
 ```
 
-`make convert` deletes `content/posts/` first: posts written after WordPress and edits made
+`make convert` deletes `content/posts/` and `content/pages/` first: posts written after WordPress and edits made
 by hand are lost unless they are restored from git.
 
 ## Deploying to GitHub Pages

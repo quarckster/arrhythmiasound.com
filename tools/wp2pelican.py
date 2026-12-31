@@ -3,8 +3,8 @@
 
 Outputs:
   content/posts/*.html        articles (RU) and *.en.html translations;
-                              tools/html2md.py then turns them into Markdown
-  content/pages/*.html        pages (RU / EN)
+  content/pages/*.html        pages (RU / EN);
+                              tools/html2md.py then turns both into Markdown
   content/redirects/*.html    hidden pages rendering a meta-refresh redirect
   content/uploads/            copy of wp-content/uploads
   wp_generated.py             taxonomy slug mappings + menu, imported by pelicanconf.py

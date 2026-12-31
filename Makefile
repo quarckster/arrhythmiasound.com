@@ -7,7 +7,7 @@ PELICAN = uv run pelican
 .PHONY: help convert overrides html publish serve clean
 
 help:
-	@echo "make convert   - regenerate content/ from wordpress/wp.sqlite (replaces all posts!)"
+	@echo "make convert   - regenerate content/ from wordpress/wp.sqlite (replaces all posts and pages!)"
 	@echo "make overrides - regenerate templates_overrides/ from Papyrus (old theme)"
 	@echo "make html      - build the site into output/ (dev settings)"
 	@echo "make publish   - build with publishconf.py (SITEURL set)"

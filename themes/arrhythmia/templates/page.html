@@ -6,6 +6,6 @@
 {{ ui.page_head(page.title|plain) }}
 <div class="column">
 {% if page.translations %}<p class="languages">{% for t in page.translations %}<a hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{{ {'ru': 'Русский', 'en': 'English'}.get(t.lang, t.lang) }}</a>{% endfor %}</p>{% endif %}
-<div class="prose">{{ page.content }}</div>
+<div class="prose">{{ page.content|page_body }}</div>
 </div>
 {% endblock %}

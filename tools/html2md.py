@@ -1,8 +1,10 @@
-"""Convert content/posts/*.html to Markdown with frontmatter, without losing anything.
+"""Convert content/posts/*.html and content/pages/*.html to Markdown with frontmatter, without losing anything.
 
 Every block is rendered back with Pelican's own Markdown settings and compared with the
 original. A block that Markdown cannot express (players, comments, old Flash objects,
 styled layouts) stays in the file as plain HTML, which Markdown allows.
+
+Columns (`div.col`) keep their tag, with Markdown inside.
 
 Posts with their own `template` are complete HTML designs and are left alone.
 Usage: python tools/html2md.py [--dry-run]
@@ -17,7 +19,7 @@ from bs4 import BeautifulSoup, Comment, NavigableString
 from markdown import Markdown
 from pelican.settings import DEFAULT_CONFIG
 
-POSTS = Path(__file__).resolve().parent.parent / "content" / "posts"
+CONTENT = Path(__file__).resolve().parent.parent / "content"
 WS = r"[ \t\r\n]+"
 MEDIA = {"iframe", "audio", "object", "video"}
 # WordPress leftovers that no stylesheet uses; the theme's plugin drops the same styles
@@ -91,6 +93,8 @@ def tidy(root):
         if not node.find(True) and not node.find_parent(id="comments") and not node.get_text().strip(" \t\r\n"):
             node.extract()
     wrap_loose(root)
+    for column in root.select("div.col"):
+        wrap_loose(column)
     root.smooth()
     return root
 
@@ -332,6 +336,8 @@ def block(node, full):
             return raw(kids[0])
         text = guard_line_starts(inline(node, full))
         return text + (f"\n{{: {attributes(node)} }}" if node.attrs and text else "")
+    if name == "hr" and not node.attrs:
+        return "---"
     if re.fullmatch(r"h[1-6]", name):
         extra = attributes(node)
         return "#" * int(name[1]) + " " + inline(node, full).strip() + (f" {{: {extra} }}" if extra else "")
@@ -354,13 +360,23 @@ def block(node, full):
 
 
 def convert_body(body, stats):
-    body = tidy(body)
+    return convert_blocks(tidy(body), stats)
+
+
+def convert_blocks(body, stats):
     blocks = []
     for node in list(body.children):
         if isinstance(node, Comment):
             continue
         if isinstance(node, NavigableString):
             continue
+        if node.name == "div" and "col" in node.get("class", []):
+            inside = collections.Counter()
+            text = f'{raw(node).split(">")[0]} markdown="1">\n\n{convert_blocks(node, inside)}\n\n</div>'
+            if same(node, text):
+                blocks.append(text)
+                stats.update(inside)
+                continue
         for full in (False, True):
             text = block(node, full)
             if text is not None and same(node, text):
@@ -401,13 +417,13 @@ def convert(path, stats):
 def main():
     stats = collections.Counter()
     results = {}
-    for path in sorted(POSTS.glob("*.html")):
+    for path in sorted([*CONTENT.glob("posts/*.html"), *CONTENT.glob("pages/*.html")]):
         text = convert(path, stats)
         if text is None:
             print("kept as HTML (own template):", path.name)
         else:
             results[path] = text
-    print(f"{len(results)} posts:", dict(stats.most_common()))
+    print(f"{len(results)} files:", dict(stats.most_common()))
     if stats["MISMATCH"]:
         sys.exit("nothing written")
     if "--dry-run" not in sys.argv:
