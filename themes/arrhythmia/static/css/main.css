@@ -104,7 +104,7 @@ a:hover > .round, a:hover > * > .round { background: var(--accent); color: var(-
 .site-footer__more { margin-top: 18px; font-size: 14px; }
 .site-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 24px; font-size: 14px; line-height: 1.5; }
-.site-footer b { color: var(--ink); font-weight: 400; }
+.site-footer__bottom a { color: var(--ink); }
 
 /* Home */
 .hero { position: relative; padding-top: 96px; }
