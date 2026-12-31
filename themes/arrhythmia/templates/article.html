@@ -13,7 +13,7 @@
 {% endblock %}
 
 {% macro byline() %}
-<p class="byline">{% if article.author %}<a href="{{ SITEURL }}/{{ article.author.url }}">{{ article.author.name|e }}</a> · {% endif %}<time datetime="{{ article.date.isoformat() }}">{{ article.date|strftime('%d.%m.%Y') }}</time>{% if article.readtime %} · {{ article.readtime }} мин чтения{% endif %}
+<p class="byline">{% if v.category == 'review' %}<a href="{{ SITEURL }}/{{ article.category.url }}?kind={{ v.kinds[0] }}">{{ v.label }}</a> · {% endif %}{% if article.author %}<a href="{{ SITEURL }}/{{ article.author.url }}">{{ article.author.name|e }}</a> · {% endif %}<time datetime="{{ article.date.isoformat() }}">{{ article.date|strftime('%d.%m.%Y') }}</time>{% if article.readtime %} · {{ article.readtime }}&nbsp;мин&nbsp;чтения{% endif %}
 {%- for t in article.translations %} · <a hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{{ {'ru': 'На русском', 'en': 'In English'}.get(t.lang, t.lang) }}</a>{% endfor %}</p>
 {% endmacro %}
 
@@ -21,9 +21,8 @@
 {% set section = {'review': 'Обзоры', 'podcast': 'Подкасты'}.get(v.category, article.category.name|plain) %}
 <article>
 <header class="article-head article-head--{{ v.layout }}">
-    {{ ui.crumbs([(section, article.category.url)], v.title) }}
+    {{ ui.crumbs([(section, article.category.url)]) }}
     <h1>{{ v.title|e }}</h1>
-    <p class="eyebrow">{{ v.meta|e }}</p>
     {{ byline() }}
 </header>
 

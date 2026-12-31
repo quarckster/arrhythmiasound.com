@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Архив | {{ SITENAME }}{% endblock %}
 {% block content %}
-{{ ui.page_head('Весь архив', 'История электронной музыки в публикациях Arrhythmia Sound.', [], 'Архив') }}
+{{ ui.page_head('Весь архив', 'История электронной музыки в публикациях Arrhythmia Sound.') }}
 {% set years = dates|groupby('date.year')|sort(attribute='0', reverse=True) %}
 <div class="filters">
     <nav class="pills" aria-label="Год" data-years>

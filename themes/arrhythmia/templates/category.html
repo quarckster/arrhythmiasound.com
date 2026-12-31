@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 {% set intro = {
-    'review': ('Все обзоры', 'Обзоры', 'Альбомы, музыкальные открытия и авторские подборки.', 'Лента обзоров'),
-    'podcast': ('Все подкасты', 'Подкасты', 'Электронная музыка, редкие записи и разговоры о звуке.', 'Все выпуски'),
-}.get(category.slug, (category.name|plain, category.name|plain, '', 'Лента публикаций')) %}
+    'review': ('Все обзоры', 'Альбомы, музыкальные открытия и авторские подборки.', 'Лента обзоров'),
+    'podcast': ('Все подкасты', 'Электронная музыка, редкие записи и разговоры о звуке.', 'Все выпуски'),
+}.get(category.slug, (category.name|plain, '', 'Лента публикаций')) %}
 {% block title %}{{ intro[0]|e }}{% if articles_page.number > 1 %}, страница {{ articles_page.number }}{% endif %} | {{ SITENAME }}{% endblock %}
 {% block content %}
-{{ ui.page_head(intro[0], intro[2], [], intro[1]) }}
+{{ ui.page_head(intro[0], intro[1]) }}
 {% set kinds = [] %}{% for a in articles %}{% for k in a.view.kinds if k not in kinds %}{{ kinds.append(k) or '' }}{% endfor %}{% endfor %}
 <form class="filters" data-filters="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/{{ category|listing_name }}" hidden>
     {% if kinds|length > 1 %}
@@ -39,11 +39,11 @@
         </div>
     </div>
     {% endif %}
-    <h2 class="feed-title">{{ intro[3] }}</h2>
+    <h2 class="feed-title">{{ intro[2] }}</h2>
     <div class="cards">{% for a in articles_page.object_list %}{{ ui.card(a) }}{% endfor %}</div>
 </div>
 {% else %}
-{% with items = articles_page.object_list, feed_title = intro[3] %}{% include 'grid.html' %}{% endwith %}
+{% with items = articles_page.object_list, feed_title = intro[2] %}{% include 'grid.html' %}{% endwith %}
 {% endif %}
 {% include 'pagination.html' %}
 {% endblock %}

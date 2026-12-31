@@ -24,17 +24,15 @@
 </nav>
 {% endmacro %}
 
-{% macro crumbs(items, current) %}
+{% macro crumbs(items) %}
 <nav class="crumbs" aria-label="Навигационная цепочка">
-    <a href="{{ SITEURL }}/">Главная</a> /
-    {% for title, link in items %}<a href="{{ SITEURL }}/{{ link }}">{{ title }}</a> / {% endfor %}
-    <span aria-current="page">{{ current|e }}</span>
+    <a href="{{ SITEURL }}/">Главная</a>{% for title, link in items %} / <a href="{{ SITEURL }}/{{ link }}">{{ title }}</a>{% endfor %}
 </nav>
 {% endmacro %}
 
-{% macro page_head(title, lead='', trail=[], current=None) %}
+{% macro page_head(title, lead='', trail=[]) %}
 <header class="page-head">
-    {{ crumbs(trail, current or title) }}
+    {{ crumbs(trail) }}
     <h1>{{ title|e }}</h1>
     {% if lead %}<p>{{ lead|e }}</p>{% endif %}
 </header>

@@ -394,7 +394,7 @@ def build_view(article):
         if compilation:
             year = re.search(r"\b(20\d\d)\b", title)
             view.year = int(year[1]) if year else view.year
-        view.label = "Подборка" if compilation else "Обзор альбома"
+        view.label = "Подборка" if compilation else "Обзор EP" if "ep" in view.kinds else "Обзор альбома"
         view.action = "Читать подборку" if compilation else "Читать обзор"
         view.layout = "ranking" if compilation else "review" if view.image else "article"
     elif category in AUDIO_CATEGORIES:
