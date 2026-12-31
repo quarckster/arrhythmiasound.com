@@ -40,9 +40,9 @@
 </header>
 {% endmacro %}
 
-{% macro section_head(number, title, text, link='', link_title='') %}
+{% macro section_head(title, text, link='', link_title='') %}
 <header class="section-head">
-    <h2>{% if number %}<span>{{ number }} /</span>{% endif %}{{ title }}</h2>
+    <h2>{{ title }}</h2>
     <div><p>{{ text }}</p>
     {% if link %}<a class="more" href="{{ SITEURL }}/{{ link }}">{{ link_title }}{{ icon('link') }}</a>{% endif %}</div>
 </header>

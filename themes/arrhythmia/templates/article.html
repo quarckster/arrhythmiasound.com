@@ -81,7 +81,7 @@
 {% if v.related and v.layout != 'podcast' %}
 <aside class="wrap related">
     {% if v.layout == 'review' %}
-    {{ ui.section_head('02', 'Другие обзоры', 'Музыка, которую стоит услышать.', 'category/review/', 'Все обзоры') }}
+    {{ ui.section_head('Другие обзоры', 'Музыка, которую стоит услышать.', 'category/review/', 'Все обзоры') }}
     {{ ui.duo(v.related) }}
     {% else %}
     <header class="related__head"><h2>Продолжить чтение</h2>
