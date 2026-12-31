@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% set v = article.view %}
+{% block html_lang %}{{ article.lang }}{% endblock %}
+{% block title %}{{ article.title|striptags }} | {{ SITENAME }}{% endblock %}
+{% block description %}{{ v.lead|e }}{% endblock %}
+{% block extra_head %}
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ v.title|e }}">
+<meta property="og:description" content="{{ v.excerpt|e }}">
+<meta property="og:url" content="{{ SITEURL }}/{{ article.url }}">
+{% if v.image %}<meta property="og:image" content="{{ SITEURL }}{{ v.image }}">{% endif %}
+{% for t in article.translations %}<link rel="alternate" hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{% endfor %}
+{% endblock %}
+
+{% macro byline() %}
+<p class="byline">{% if article.author %}<a href="{{ SITEURL }}/{{ article.author.url }}">{{ article.author.name|e }}</a> · {% endif %}<time datetime="{{ article.date.isoformat() }}">{{ article.date|strftime('%d.%m.%Y') }}</time>{% if article.readtime %} · {{ article.readtime }} мин чтения{% endif %}
+{%- for t in article.translations %} · <a hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{{ {'ru': 'На русском', 'en': 'In English'}.get(t.lang, t.lang) }}</a>{% endfor %}</p>
+{% endmacro %}
+
+{% block content %}
+{% set section = {'review': 'Обзоры', 'podcast': 'Подкасты'}.get(v.category, article.category.name|plain) %}
+<article>
+<header class="article-head article-head--{{ v.layout }}">
+    {{ ui.crumbs([(section, article.category.url)], v.title) }}
+    <p class="eyebrow">{{ v.meta|e }}</p>
+    <h1>{{ v.title|e }}</h1>
+    {{ byline() }}
+</header>
+
+{% if v.layout == 'review' %}
+<div class="feature feature--article">
+    <img src="{{ SITEURL }}{{ v.image }}" alt="Обложка: {{ v.title|e }}" width="420" height="420">
+    <div>
+        <p class="eyebrow">{{ (v.genres[:3]|join(' / ') or v.label)|e }}</p>
+        <h2>{{ (v.album.name if v.album else v.title)|e }}</h2>
+        <p>{% if v.album %}{{ v.album.artist|e }}{% if v.album.label %} · {{ v.album.label|e }}{% endif %} · {{ v.album.year }}{% else %}{{ v.excerpt|e }}{% endif %}</p>
+        <a class="button" href="{{ SITEURL }}/">На главную{{ ui.icon('button') }}</a>
+    </div>
+</div>
+{% elif v.layout == 'podcast' %}
+<div class="episode-top episode-top--article">
+    <div class="episode-top__media">{{ ui.cover(article, True) }}</div>
+    <div>
+        <p class="eyebrow">{{ (v.genres[:4]|join(' / ') or v.label)|e }}</p>
+        <p>{{ v.lead|e }}</p>
+        {{ v.player }}
+    </div>
+</div>
+{% endif %}
+
+{% if v.has_text %}
+<div class="prose prose--{{ v.layout }}">
+    {% if v.layout == 'ranking' and v.image %}<img class="prose__cover" src="{{ SITEURL }}{{ v.image }}" alt="" width="280" height="280">{% endif %}
+    {{ v.body }}
+</div>
+{% endif %}
+
+{% if v.tracks %}
+<section class="block">
+    <h2>Треклист</h2>
+    <ol class="tracks" style="--rows: {{ (v.tracks|length + 1) // 2 }}">
+        {% for t in v.tracks %}<li><span class="tracks__n">{{ '%02d'|format(loop.index) }}</span><b>{{ t.artist|e }}</b><span class="tracks__title">{{ t.title|e }}</span><time>{{ t.time }}</time></li>{% endfor %}
+    </ol>
+</section>
+{% endif %}
+{% if v.downloads %}
+<section class="block">
+    <h2>Скачать выпуск</h2>
+    <ul class="downloads">{% for d in v.downloads %}<li><a href="{{ d.url|e }}" rel="nofollow">{{ d.format }}{{ ui.icon('download') }}</a>{% if d.detail %}<small>{{ d.detail|e }}</small>{% endif %}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if v.genres %}
+<ul class="pills article-tags" aria-label="Жанры">{% for t in article.tags %}<li><a href="{{ SITEURL }}/{{ t.url }}">{{ t.name|plain|e }}</a></li>{% endfor %}</ul>
+{% endif %}
+{{ v.comments }}
+{% if v.layout == 'podcast' %}<p class="back"><a href="{{ SITEURL }}/{{ article.category.url }}">←&ensp;{{ 'Все подкасты' if v.category == 'podcast' else article.category.name|plain }}</a></p>{% endif %}
+</article>
+{% endblock %}
+
+{% block after %}
+{% if v.related and v.layout != 'podcast' %}
+<aside class="wrap related">
+    {% if v.layout == 'review' %}
+    {{ ui.section_head('02', 'Другие обзоры', 'Музыка, которую стоит услышать.', 'category/review/', 'Все обзоры') }}
+    {{ ui.duo(v.related) }}
+    {% else %}
+    <header class="related__head"><h2>Продолжить чтение</h2>
+        <a class="more" href="{{ SITEURL }}/{{ article.category.url }}">{{ 'Все обзоры' if v.category == 'review' else article.category.name|plain }}{{ ui.icon('link') }}</a></header>
+    <div class="related__cards">{% for a in v.related %}
+        <a href="{{ SITEURL }}/{{ a.url }}"><img src="{{ SITEURL }}{{ a.view.image }}" alt="" loading="lazy"><h3>{{ a.view.title|e }}</h3><span>{{ a.view.label|e }}</span></a>{% endfor %}
+    </div>
+    {% endif %}
+</aside>
+{% endif %}
+{% endblock %}

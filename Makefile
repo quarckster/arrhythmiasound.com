@@ -1,4 +1,4 @@
-# Static site for arrhythmiasound.com (Pelican + Papyrus).
+# Static site for arrhythmiasound.com (Pelican).
 # The search plugin needs the `stork` CLI; a cargo-built one lives in ~/.cargo/bin.
 export PATH := $(HOME)/.cargo/bin:$(PATH)
 # </dev/null: the search plugin runs `stork build`, which blocks if stdin is a socket/tty
@@ -8,7 +8,7 @@ PELICAN = uv run pelican
 
 help:
 	@echo "make convert   - regenerate content/ from wordpress/wp.sqlite"
-	@echo "make overrides - regenerate templates_overrides/ from the theme"
+	@echo "make overrides - regenerate templates_overrides/ from Papyrus (old theme)"
 	@echo "make html      - build the site into output/ (dev settings)"
 	@echo "make publish   - build with publishconf.py (SITEURL set)"
 	@echo "make serve     - build, watch and serve on http://127.0.0.1:8000/"

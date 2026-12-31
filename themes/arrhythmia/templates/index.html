@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}{% if articles_page.number > 1 %}Все публикации, страница {{ articles_page.number }} | {% endif %}{{ SITENAME }}{% endblock %}
+{% block content %}
+{% if articles_page.number > 1 %}
+{{ ui.page_head('Все публикации', 'Страница ' ~ articles_page.number) }}
+{% with items = articles_page.object_list %}{% include 'grid.html' %}{% endwith %}
+{% include 'pagination.html' %}
+{% else %}
+<section class="hero">
+    <p class="eyebrow">Независимый музыкальный журнал</p>
+    <h1>Искусство слушать</h1>
+    <p class="hero__lead">Электронная музыка, обзоры альбомов и подкасты. Пространство для тех, кто ценит необычное звучание и музыкальные открытия.</p>
+    <div class="hero__vinyl" aria-hidden="true"></div>
+</section>
+
+<section class="feature">
+    <img src="{{ SITEURL }}{{ home.album.view.image }}" alt="Обложка: {{ home.album.view.title|e }}" width="420" height="420">
+    <div>
+        <p class="eyebrow"><span>01 /</span> Избранный альбом</p>
+        <h2>{{ home.album.view.title|e }}</h2>
+        <p>{{ HOME_ALBUM_TEXT or home.album.view.excerpt|e }}</p>
+        <a class="button" href="{{ SITEURL }}/{{ home.album.url }}">Читать обзор{{ ui.icon('button') }}</a>
+    </div>
+</section>
+
+<section class="section">
+    {{ ui.section_head('02', 'Обзоры альбомов', 'Музыка, которую стоит услышать.', 'category/review/', 'Все обзоры') }}
+    {{ ui.duo(home.reviews) }}
+</section>
+
+<section class="section">
+    {{ ui.section_head('03', 'Подкасты', 'Звуки, истории и музыкальные открытия.', 'category/podcast/', 'Все подкасты') }}
+    {% set p = home.podcast %}
+    <div class="podcast-panel">
+        <a class="podcast-panel__cover" href="{{ SITEURL }}/{{ p.url }}" tabindex="-1" aria-hidden="true">
+            {%- if HOME_PODCAST_COVER %}<img src="{{ SITEURL }}{{ HOME_PODCAST_COVER }}" alt="" loading="lazy">{% else %}{{ ui.cover(p) }}{% endif -%}
+        </a>
+        <div>
+            <p class="podcast-panel__meta">{{ p.view.meta|e }}</p>
+            <h3><a href="{{ SITEURL }}/{{ p.url }}">{{ p.view.title|e }}</a></h3>
+            <p>{{ HOME_PODCAST_TEXT or p.view.excerpt|e }}</p>
+            {% if p.view.player %}{{ p.view.player }}{% else %}
+            <a class="listen" href="{{ SITEURL }}/{{ p.url }}"><span class="play"></span>Открыть выпуск</a>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    {{ ui.section_head('04', 'Из архива', 'Музыкальные истории разных лет.', ARCHIVES_URL, 'Весь архив') }}
+    <ul class="rows">{% for a in home.archive %}{{ ui.row(a) }}{% endfor %}</ul>
+    <div class="wave" aria-hidden="true"></div>
+</section>
+{% endif %}
+{% endblock %}

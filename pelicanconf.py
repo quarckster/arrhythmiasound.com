@@ -3,7 +3,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from wp_generated import WP_AUTHOR_SUBS, WP_CATEGORY_SUBS, WP_MENUITEMS, WP_TAG_SUBS  # noqa: E402
+from wp_generated import WP_AUTHOR_SUBS, WP_CATEGORY_SUBS, WP_TAG_SUBS  # noqa: E402
 
 AUTHOR = "Arrhythmia Sound"
 SITENAME = "Arrhythmia Sound"
@@ -35,11 +35,12 @@ TYPOGRIFY = False
 USE_FOLDER_AS_CATEGORY = False
 DEFAULT_CATEGORY = "Разное"
 
-THEME = "themes/papyrus"
+THEME = "themes/arrhythmia"
 THEME_STATIC_PATHS = ["static"]
-# templates_custom/ is hand-written; templates_overrides/ is wiped by `make overrides`
-THEME_TEMPLATES_OVERRIDES = ["templates_custom", "templates_overrides"]
-PLUGINS = ["readtime", "neighbors", "search", "sitemap"]  # all installed from PyPI
+THEME_TEMPLATES_OVERRIDES = ["templates_custom"]
+PLUGIN_PATHS = ["plugins"]
+# arrhythmia_theme is local (plugins/), the rest are installed from PyPI
+PLUGINS = ["readtime", "neighbors", "search", "sitemap", "arrhythmia_theme"]
 
 # --- URL layout: identical to the old WordPress permalinks -------------------
 # Posts:      /%category%/%postname%.html   (every article carries explicit url/save_as)
@@ -71,7 +72,7 @@ DRAFT_SAVE_AS = "drafts/{slug}.html"
 
 DIRECT_TEMPLATES = ["index", "search", "tags", "categories", "archives", "authors"]
 PAGINATED_TEMPLATES = {"index": None, "tag": None, "category": None, "author": None, "archives": 100000}  # 100000 = everything on one page, like the old /content/ archive
-DEFAULT_PAGINATION = 10
+DEFAULT_PAGINATION = 8  # two large cards and two rows of three
 PAGINATION_PATTERNS = (
     (1, "{url}", "{save_as}"),
     (2, "{base_name}/page/{number}/", "{base_name}/page/{number}/index.html"),
@@ -89,7 +90,32 @@ CATEGORY_REGEX_SUBSTITUTIONS = _DEFAULT_SUBS + WP_CATEGORY_SUBS
 TAG_REGEX_SUBSTITUTIONS = _DEFAULT_SUBS + WP_TAG_SUBS
 AUTHOR_REGEX_SUBSTITUTIONS = _DEFAULT_SUBS + WP_AUTHOR_SUBS
 
-MENUITEMS = WP_MENUITEMS
+MENUITEMS = [
+    ("Обзоры", "/category/review/"),
+    ("Подкасты", "/category/podcast/"),
+    ("Жанры", "/tags.html"),
+    ("Архив", "/content/"),
+]
+FOOTER_LINKS = [
+    ("О сайте", "/about/"),
+    ("Рубрики", "/categories.html"),
+    ("Поиск", "/search.html"),
+    ("RSS", "/feeds/all.rss.xml"),
+]
+
+# Home page picks, by article slug. The texts and the cover belong to the picks: change them together.
+HOME_ALBUM = "tycho-dive"
+HOME_ALBUM_TEXT = (
+    "Атмосферная электроника, наполненная мягкими синтезаторными мелодиями, "
+    "пространством и ощущением бесконечного движения."
+)
+HOME_PODCAST = "arrhythmia-podcast-1"
+HOME_PODCAST_COVER = "/theme/img/podcast-01.jpg"
+HOME_PODCAST_TEXT = (
+    "Первый выпуск музыкального подкаста Arrhythmia Sound — подборка электронной "
+    "музыки и необычных звуковых сочетаний."
+)
+HOME_ARCHIVE = ["6339", "6172", "luchshee-v-2013-al-bomy-mesta-01-25"]
 DISPLAY_PAGES_ON_MENU = False
 DISPLAY_CATEGORIES_ON_MENU = False
 

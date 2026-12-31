@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block html_lang %}{{ page.lang }}{% endblock %}
+{% block title %}{{ page.title|striptags }} | {{ SITENAME }}{% endblock %}
+{% block extra_head %}{% for t in page.translations %}<link rel="alternate" hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{% endfor %}{% endblock %}
+{% block content %}
+{{ ui.page_head(page.title|plain) }}
+{% if page.translations %}<p class="languages">{% for t in page.translations %}<a hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}">{{ {'ru': 'Русский', 'en': 'English'}.get(t.lang, t.lang) }}</a>{% endfor %}</p>{% endif %}
+<div class="prose">{{ page.content }}</div>
+{% endblock %}

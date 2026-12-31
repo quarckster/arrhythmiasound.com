@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Архив | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head('Весь архив', 'История электронной музыки в публикациях Arrhythmia Sound.', [], 'Архив') }}
+{% set years = dates|groupby('date.year')|sort(attribute='0', reverse=True) %}
+<div class="filters">
+    <nav class="pills" aria-label="Год" data-years>
+        {% for year, items in years %}<a href="#y{{ year }}">{{ year }}</a>{% endfor %}
+    </nav>
+    <div class="selects" hidden><select name="sort" aria-label="Порядок" data-archive-sort><option value="">Сначала новые</option><option value="old">Сначала старые</option></select></div>
+</div>
+{% for year, items in years %}
+{% set n = items|length %}
+<section class="year" id="y{{ year }}">
+    <header><h2>{{ year }}</h2><p>{{ n }} {{ 'публикация' if n % 10 == 1 and n % 100 != 11 else 'публикации' if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else 'публикаций' }}</p></header>
+    <ul class="rows">{% for a in items|sort(attribute='date', reverse=True) %}{{ ui.row(a) }}{% endfor %}</ul>
+    {% if not loop.last %}<a class="next-year" href="#y{{ years[loop.index][0] }}">Следующий год{{ ui.icon('right') }}</a>{% endif %}
+</section>
+{% endfor %}
+{% endblock %}

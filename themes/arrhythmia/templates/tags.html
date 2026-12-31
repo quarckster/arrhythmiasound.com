@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Жанры | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head('Жанры', 'Исследуйте музыку по жанрам.') }}
+{% set genres = [] %}{% set years = [] %}
+{% for tag, items in tags %}{% if tag.name.startswith('best') and tag.name[4:]|int %}{{ years.append((tag, items)) or '' }}{% else %}{{ genres.append((items|length, tag)) or '' }}{% endif %}{% endfor %}
+{% set ordered = genres|sort(attribute='0', reverse=True) %}
+<section class="section section--first">
+    {{ ui.section_head('', 'Музыкальные направления', 'Самые частые жанры в публикациях.') }}
+    <ol class="genres">
+        {% for count, tag in ordered[:12] %}
+        <li><a href="{{ SITEURL }}/{{ tag.url }}"><span class="genres__n">{{ '%02d'|format(loop.index) }}</span>
+            <span class="genres__name">{{ tag.name|plain|e }}</span><span class="genres__count">{{ count }}</span><span class="round">{{ ui.icon('arrow') }}</span></a></li>
+        {% endfor %}
+    </ol>
+</section>
+<section class="section">
+    {{ ui.section_head('', 'Все жанры', 'И более редкие направления.') }}
+    <ul class="pills">{% for count, tag in ordered[12:]|sort(attribute='1.name') %}<li><a href="{{ SITEURL }}/{{ tag.url }}">{{ tag.name|plain|e }} <small>{{ count }}</small></a></li>{% endfor %}</ul>
+</section>
+{% if years %}
+<section class="section">
+    {{ ui.section_head('', 'Итоги года', 'Подборки лучших релизов.') }}
+    <ul class="pills">{% for tag, items in years|sort(attribute='0.name', reverse=True) %}<li><a href="{{ SITEURL }}/{{ tag.url }}">{{ tag.name[4:] }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

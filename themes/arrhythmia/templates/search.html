@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Поиск | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head('Поиск', 'По всем публикациям Arrhythmia Sound.') }}
+<div class="search stork-wrapper">
+    <input data-stork="sitesearch" type="search" autofocus placeholder="Исполнитель, альбом или жанр" aria-label="Поиск по сайту">
+    <div data-stork="sitesearch-output"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="https://files.stork-search.net/releases/v1.5.0/stork.js"></script>
+<script>stork.register("sitesearch", "{{ SITEURL }}/search-index.st")</script>
+{% endblock %}

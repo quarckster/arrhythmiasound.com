@@ -1,0 +1,10 @@
+{# items: up to 8 articles, two large cards followed by rows of three #}
+<div class="listing" data-listing>
+    <div class="pair">
+        {% for a in items[:2] %}{{ ui.card(a, 'featured' if loop.first else 'secondary') }}{% endfor %}
+    </div>
+    {% if items|length > 2 %}
+    <h2 class="feed-title">{{ feed_title or 'Лента публикаций' }}</h2>
+    <div class="cards">{% for a in items[2:] %}{{ ui.card(a) }}{% endfor %}</div>
+    {% endif %}
+</div>

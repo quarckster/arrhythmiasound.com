@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% set intro = {
+    'review': ('Все обзоры', 'Обзоры', 'Альбомы, музыкальные открытия и авторские подборки.', 'Лента обзоров'),
+    'podcast': ('Все подкасты', 'Подкасты', 'Электронная музыка, редкие записи и разговоры о звуке.', 'Все выпуски'),
+}.get(category.slug, (category.name|plain, category.name|plain, '', 'Лента публикаций')) %}
+{% block title %}{{ intro[0]|e }}{% if articles_page.number > 1 %}, страница {{ articles_page.number }}{% endif %} | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head(intro[0], intro[2], [], intro[1]) }}
+{% set kinds = [] %}{% for a in articles %}{% for k in a.view.kinds if k not in kinds %}{{ kinds.append(k) or '' }}{% endfor %}{% endfor %}
+<form class="filters" data-filters="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/{{ category|listing_name }}" hidden>
+    {% if kinds|length > 1 %}
+    <div class="pills" role="group" aria-label="Тип публикации">
+        <button type="button" data-kind="" aria-pressed="true">Все</button>
+        {% for k, name in KIND_NAMES.items() if k in kinds %}<button type="button" data-kind="{{ k }}" aria-pressed="false">{{ name }}</button>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="selects">
+        <select name="year" aria-label="Год"><option value="">Все годы</option>
+        {% for y in articles|map(attribute='view.year')|unique|sort(reverse=True) %}<option>{{ y }}</option>{% endfor %}</select>
+        <select name="sort" aria-label="Порядок"><option value="">Сначала новые</option><option value="old">Сначала старые</option></select>
+    </div>
+</form>
+{% if category.slug == 'podcast' %}
+<div class="listing" data-listing>
+    {% if articles_page.number == 1 %}
+    {% set p = home.podcast %}
+    <h2 class="feed-title feed-title--first">Избранный выпуск</h2>
+    <div class="episode-top">
+        <a class="episode-top__media" href="{{ SITEURL }}/{{ p.url }}" tabindex="-1" aria-hidden="true">
+            {%- if HOME_PODCAST_COVER %}<img src="{{ SITEURL }}{{ HOME_PODCAST_COVER }}" alt="">{% else %}{{ ui.cover(p, True) }}{% endif -%}
+        </a>
+        <div>
+            <p class="eyebrow">{{ p.view.meta|e }}</p>
+            <h3><a href="{{ SITEURL }}/{{ p.url }}">{{ p.view.title|e }}</a></h3>
+            <p>{{ HOME_PODCAST_TEXT or p.view.excerpt|e }}</p>
+            {% if p.view.player %}{{ p.view.player }}{% else %}
+            <a class="listen" href="{{ SITEURL }}/{{ p.url }}"><span class="play"></span>Открыть выпуск</a>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+    <h2 class="feed-title">{{ intro[3] }}</h2>
+    <div class="cards">{% for a in articles_page.object_list %}{{ ui.card(a) }}{% endfor %}</div>
+</div>
+{% else %}
+{% with items = articles_page.object_list, feed_title = intro[3] %}{% include 'grid.html' %}{% endwith %}
+{% endif %}
+{% include 'pagination.html' %}
+{% endblock %}

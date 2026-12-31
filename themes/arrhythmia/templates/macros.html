@@ -1,0 +1,96 @@
+{% macro icon(name) %}
+{%- if name == 'sun' -%}
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3" fill="currentColor"/><path d="M9 1.5V3M9 15V16.5M3.6975 3.6975L4.755 4.755M13.245 13.245L14.3025 14.3025M1.5 9H3M15 9H16.5M4.755 13.245L3.6975 14.3025M14.3025 3.6975L13.245 4.755"/></svg>
+{%- elif name == 'moon' -%}
+<svg width="20" height="20" viewBox="0 0 19.8 19.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.8993 10.3793C18.8055 12.1167 18.2105 13.7897 17.1862 15.1961C16.1619 16.6025 14.7521 17.682 13.1273 18.3043C11.5025 18.9266 9.7323 19.0649 8.03058 18.7026C6.32886 18.3403 4.76853 17.4928 3.53819 16.2626C2.30785 15.0323 1.46019 13.4721 1.09767 11.7704C0.73515 10.0687 0.873294 8.29845 1.4954 6.6736C2.11751 5.04875 3.19695 3.63888 4.60323 2.61442C6.00952 1.58996 7.68244 0.994773 9.41977 0.900803C9.82504 0.878788 10.0372 1.36112 9.82204 1.70436C9.10244 2.8557 8.79431 4.21696 8.94794 5.56597C9.10157 6.91498 9.70789 8.17209 10.6679 9.13215C11.628 10.0922 12.8851 10.6985 14.2341 10.8522C15.5831 11.0058 16.9444 10.6977 18.0957 9.97806C18.44 9.76291 18.9213 9.97406 18.8993 10.3793Z"/></svg>
+{%- elif name == 'link' -%}
+<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 11V1H1M11 1L1 11"/></svg>
+{%- elif name == 'arrow' -%}
+<svg width="18" height="18" viewBox="16 15 17 18" fill="currentColor" aria-hidden="true"><path d="M17.3321 31.4524L17.891 31.9525L31.2269 17.0477L30.6679 16.5476L30.109 16.0475L16.7731 30.9523L17.3321 31.4524ZM31.4168 16.506C31.3938 16.0924 31.0399 15.7758 30.6263 15.7987L23.8867 16.1732C23.4732 16.1961 23.1565 16.55 23.1795 16.9636C23.2025 17.3772 23.5564 17.6938 23.9699 17.6709L29.9607 17.338L30.2935 23.3288C30.3165 23.7424 30.6704 24.059 31.084 24.036C31.4976 24.0131 31.8142 23.6592 31.7912 23.2456L31.4168 16.506Z"/></svg>
+{%- elif name == 'button' -%}
+<svg width="19" height="14.73" viewBox="0 0 19 14.7279" fill="currentColor" aria-hidden="true"><path d="M0 7.36396V8.36396H18V7.36396V6.36396H0V7.36396ZM18.7071 8.07107C19.0976 7.68054 19.0976 7.04738 18.7071 6.65685L12.3431 0.292893C11.9526 -0.097631 11.3195 -0.097631 10.9289 0.292893C10.5384 0.683418 10.5384 1.31658 10.9289 1.70711L16.5858 7.36396L10.9289 13.0208C10.5384 13.4113 10.5384 14.0445 10.9289 14.435C11.3195 14.8256 11.9526 14.8256 12.3431 14.435L18.7071 8.07107Z"/></svg>
+{%- elif name == 'right' -%}
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.75 9H14.25M9 3.75L14.25 9L9 14.25"/></svg>
+{%- elif name == 'download' -%}
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+{%- endif -%}
+{% endmacro %}
+
+{% macro nav(class) %}
+<nav class="{{ class }}" aria-label="{{ 'Разделы' if class == 'site-nav' else 'Разделы в подвале' }}">
+    {% for title, link in MENUITEMS %}
+    <a href="{{ SITEURL }}{{ link }}"{% if output_file and ('/' ~ output_file|replace('index.html', '')) == link %} aria-current="page"{% endif %}>{{ title }}</a>
+    {% endfor %}
+</nav>
+{% endmacro %}
+
+{% macro crumbs(items, current) %}
+<nav class="crumbs" aria-label="Навигационная цепочка">
+    <a href="{{ SITEURL }}/">Главная</a> /
+    {% for title, link in items %}<a href="{{ SITEURL }}/{{ link }}">{{ title }}</a> / {% endfor %}
+    <span aria-current="page">{{ current|e }}</span>
+</nav>
+{% endmacro %}
+
+{% macro page_head(title, lead='', trail=[], current=None) %}
+<header class="page-head">
+    {{ crumbs(trail, current or title) }}
+    <h1>{{ title|e }}</h1>
+    {% if lead %}<p>{{ lead|e }}</p>{% endif %}
+</header>
+{% endmacro %}
+
+{% macro section_head(number, title, text, link='', link_title='') %}
+<header class="section-head">
+    <h2>{% if number %}<span>{{ number }} /</span>{% endif %}{{ title }}</h2>
+    <div><p>{{ text }}</p>
+    {% if link %}<a class="more" href="{{ SITEURL }}/{{ link }}">{{ link_title }}{{ icon('link') }}</a>{% endif %}</div>
+</header>
+{% endmacro %}
+
+{# Podcast covers are drawn from the episode number, everything else uses the post image #}
+{% macro cover(a, eager=False) %}
+{%- if a.view.numbered_cover -%}
+<span class="artwork artwork--{{ a.view.number|int % 3 }}" aria-hidden="true"><b>{{ a.view.number }}</b><i>ARRHYTHMIA<br>PODCAST</i></span>
+{%- elif a.view.image -%}
+<img src="{{ SITEURL }}{{ a.view.image }}" alt=""{% if not eager %} loading="lazy"{% endif %}>
+{%- else -%}
+<span class="artwork artwork--blank" aria-hidden="true"><i>ARRHYTHMIA<br>SOUND</i></span>
+{%- endif -%}
+{% endmacro %}
+
+{% macro card(a, size='') %}
+<article class="card{% if size %} card--{{ size }}{% endif %}">
+    <a href="{{ SITEURL }}/{{ a.url }}">
+        <span class="card__media">{{ cover(a, size != '') }}</span>
+        <span class="card__meta">{{ a.view.meta|e }}</span>
+        <h3>{{ a.view.title|e }}</h3>
+        <p>{{ a.view.excerpt|e }}</p>
+        <span class="card__action">
+            {%- if a.view.layout == 'podcast' %}<span class="play play--small"></span>{{ a.view.action }}
+            {%- else %}{{ a.view.action }}<span class="round">{{ icon('arrow') }}</span>{% endif -%}
+        </span>
+    </a>
+</article>
+{% endmacro %}
+
+{% macro duo(articles) %}
+<div class="duo">
+    {% for a in articles %}
+    <a class="duo__item" href="{{ SITEURL }}/{{ a.url }}">
+        <span class="duo__media">{{ cover(a) }}</span>
+        <span class="duo__meta"><span>{{ (a.view.genres[:2]|join(' / ') or a.view.label)|e }}</span><span>{{ a.view.year }}</span></span>
+        <h3>{{ a.view.title|e }}</h3>
+    </a>
+    {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro row(a) %}
+<li><a class="row" href="{{ SITEURL }}/{{ a.url }}">
+    <time datetime="{{ a.date.isoformat() }}">{{ a.date|strftime('%d.%m.%Y') }}</time>
+    <span class="row__label">{{ a.view.label|e }}</span>
+    <span class="row__title">{{ a.view.title|e }}</span>
+    <span class="round">{{ icon('arrow') }}</span>
+</a></li>
+{% endmacro %}

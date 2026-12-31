@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Рубрики | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head('Рубрики') }}
+<ol class="genres">
+    {% for category, items in categories|sort(attribute='0.name') %}
+    <li><a href="{{ SITEURL }}/{{ category.url }}"><span class="genres__n">{{ '%02d'|format(loop.index) }}</span>
+        <span class="genres__name">{{ category.name|plain|e }}</span><span class="genres__count">{{ items|length }}</span><span class="round">{{ ui.icon('arrow') }}</span></a></li>
+    {% endfor %}
+</ol>
+{% endblock %}

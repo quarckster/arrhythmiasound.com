@@ -1,8 +1,7 @@
 # arrhythmiasound.com — static site
 
 Static version of the Arrhythmia Sound WordPress blog, generated with
-[Pelican](https://getpelican.com/) and the
-[Papyrus](https://github.com/pelican-themes/papyrus) theme.
+[Pelican](https://getpelican.com/) and its own theme, `themes/arrhythmia/`.
 
 ## Layout
 
@@ -12,8 +11,11 @@ Static version of the Arrhythmia Sound WordPress blog, generated with
 | `content/pages/` | about, contacts, links, subscribe, donate, search (+ EN where WordPress had it) |
 | `content/redirects/` | hidden pages rendered as meta-refresh stubs for old URLs (see `redirects.txt`) |
 | `content/uploads/` | `wp-content/uploads` copied verbatim, served at `/uploads/` |
-| `content/extra/` | favicon, robots.txt, `custom.css` (styling for legacy WordPress markup and comments) |
-| `templates_overrides/` | patched Papyrus templates (Russian labels, WordPress-like menu, redirect template) — generated |
+| `content/extra/` | favicon, robots.txt, `custom.css` (legacy WordPress styling for Papyrus; the current theme has its own) |
+| `themes/arrhythmia/` | the theme: templates, `static/css/main.css`, `static/js/main.js`, self-hosted fonts |
+| `plugins/arrhythmia_theme.py` | build-time helper for the theme (see below) |
+| `templates_custom/` | hand-written templates of single articles with their own design |
+| `templates_overrides/` | patched Papyrus templates — generated, used only with Papyrus |
 | `wp_generated.py` | slug mappings + menu generated from the database, imported by `pelicanconf.py` |
 | `tools/sqldump2sqlite.py` | mysqldump → SQLite (only the tables we need) |
 | `tools/wp2pelican.py` | SQLite → `content/`, `wp_generated.py`, `redirects.txt`; validates URLs against the last live `sitemap.xml` |
@@ -21,7 +23,21 @@ Static version of the Arrhythmia Sound WordPress blog, generated with
 | `tools/check_links.py` | verifies every local link in `output/` resolves to a file |
 | `.github/workflows/pages.yml` | builds the site and deploys it to GitHub Pages on every push to `main` |
 
-The theme in `themes/papyrus/` is vendored from
+### Theme
+
+`plugins/arrhythmia_theme.py` turns the WordPress markup into what the templates need:
+numbered ranking entries, tracklists, download buttons, players, comments, card texts and
+the JSON lists behind the category filters. It never changes files in `content/`.
+The home page picks are the `HOME_*` settings in `pelicanconf.py`.
+
+The previous theme is still in the repository. To switch back, set in `pelicanconf.py`:
+
+```python
+THEME = "themes/papyrus"
+THEME_TEMPLATES_OVERRIDES = ["templates_custom", "templates_overrides"]
+```
+
+and remove `"arrhythmia_theme"` from `PLUGINS`. `themes/papyrus/` is vendored from
 [pelican-themes/papyrus](https://github.com/pelican-themes/papyrus) at commit
 `72a1920`, with its `.git` directory removed. Do not edit it in place: the
 site-specific changes are produced by `make overrides`.

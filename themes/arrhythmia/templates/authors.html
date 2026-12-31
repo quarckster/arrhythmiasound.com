@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Авторы | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head('Авторы') }}
+<ol class="genres">
+    {% for author, items in authors|sort(attribute='0.name') %}
+    <li><a href="{{ SITEURL }}/{{ author.url }}"><span class="genres__n">{{ '%02d'|format(loop.index) }}</span>
+        <span class="genres__name">{{ author.name|plain|e }}</span><span class="genres__count">{{ items|length }}</span><span class="round">{{ ui.icon('arrow') }}</span></a></li>
+    {% endfor %}
+</ol>
+{% endblock %}

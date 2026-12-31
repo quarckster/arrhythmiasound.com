@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Архив: {{ period|reverse|join(' ') }} | {{ SITENAME }}{% endblock %}
+{% block content %}
+{{ ui.page_head(period|reverse|join(' '), '', [('Архив', ARCHIVES_URL)]) }}
+<ul class="rows">{% for a in dates %}{{ ui.row(a) }}{% endfor %}</ul>
+{% endblock %}
